@@ -1,0 +1,8 @@
+group=condition_holdout seed=2026 loading train/validation A_CWRU
+group=condition_holdout seed=2026 evaluating initial_A on A_CWRU
+group=condition_holdout seed=2026 evaluating initial_A on B_JNU
+group=condition_holdout seed=2026 evaluating initial_A on C_UESTC
+group=condition_holdout seed=2026 evaluating initial_A on D_Ottawa
+group=condition_holdout seed=2026 evaluating initial_A on E_PU
+
+[RUN STATUS] 2026-12-05T11:37:29+08:00 observed incomplete; exact process exit cause not established; excluded from final aggregation.

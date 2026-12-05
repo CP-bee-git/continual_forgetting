@@ -1,0 +1,100 @@
+{
+  "dataset": "seu",
+  "repo": "cathysiyu/Mechanical-datasets",
+  "commit": "9732a2820f4cdf91fa7d1d0cc95442376660f5dd",
+  "expected": 10,
+  "verified": 10,
+  "failures": [],
+  "records": [
+    {
+      "path": "数据集/全量公开发布/seu/bearing/ball_20_0.csv",
+      "source_path": "gearbox/bearingset/ball_20_0.csv",
+      "bytes": 79957011,
+      "git_blob_sha1": "5c31daf260048692b52466ce5751e097840f11b5",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 133.66
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/ball_30_2.csv",
+      "source_path": "gearbox/bearingset/ball_30_2.csv",
+      "bytes": 80200560,
+      "git_blob_sha1": "d9c40a39b0a6d09b5384c2e4dc70a4d45b55d409",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 65.32
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/comb_20_0.csv",
+      "source_path": "gearbox/bearingset/comb_20_0.csv",
+      "bytes": 79868771,
+      "git_blob_sha1": "f4b34b4255fc14405fcb2019e840afcef799ef17",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 212.21
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/comb_30_2.csv",
+      "source_path": "gearbox/bearingset/comb_30_2.csv",
+      "bytes": 80269961,
+      "git_blob_sha1": "78e7a492c293b2cd1857156c35276ba02a46433d",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 95.42
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/health_20_0.csv",
+      "source_path": "gearbox/bearingset/health_20_0.csv",
+      "bytes": 80061736,
+      "git_blob_sha1": "418d32421da25a88992b92107ef91a447ecfa275",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 107.93
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/health_30_2.csv",
+      "source_path": "gearbox/bearingset/health_30_2.csv",
+      "bytes": 80208353,
+      "git_blob_sha1": "9b54d93b4a0583837cf5ef4336760a7a727d4785",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 133.46
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/inner_20_0.csv",
+      "source_path": "gearbox/bearingset/inner_20_0.csv",
+      "bytes": 80129050,
+      "git_blob_sha1": "d90f53bb6143a0ee366218878304572d0eb2a9d6",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 241.59
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/inner_30_2.csv",
+      "source_path": "gearbox/bearingset/inner_30_2.csv",
+      "bytes": 80291118,
+      "git_blob_sha1": "156ecf9446e17bc1fe7c3da169973793228c45db",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 151.87
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/outer_20_0.csv",
+      "source_path": "gearbox/bearingset/outer_20_0.csv",
+      "bytes": 79732483,
+      "git_blob_sha1": "58d10225a6b25abefff62aae46a696215abf5e27",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 79.63
+    },
+    {
+      "path": "数据集/全量公开发布/seu/bearing/outer_30_2.csv",
+      "source_path": "gearbox/bearingset/outer_30_2.csv",
+      "bytes": 80174707,
+      "git_blob_sha1": "154cdc24b50d4ed4278313ebcc41ba80737f00bd",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 85.19
+    }
+  ]
+}

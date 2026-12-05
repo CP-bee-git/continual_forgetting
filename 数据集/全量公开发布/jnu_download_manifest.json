@@ -1,0 +1,109 @@
+{
+  "dataset": "jnu",
+  "repo": "ClarkGableWang/JNU-Bearing-Dataset",
+  "commit": "75b33611b51649d1da8ff5999397899420753e5b",
+  "expected": 12,
+  "verified": 12,
+  "failures": [],
+  "records": [
+    {
+      "path": "数据集/全量公开发布/jnu/ib1000_2.csv",
+      "source_path": "ib1000_2.csv",
+      "bytes": 4329871,
+      "git_blob_sha1": "f17b83a59f1825b9b975da178da024b2c7294aa7",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 4.64
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/ib600_2.csv",
+      "source_path": "ib600_2.csv",
+      "bytes": 4360380,
+      "git_blob_sha1": "2d987ae9ff5f199167101674d1f18e150d64df00",
+      "verified": true,
+      "status": "existing_verified"
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/ib800_2.csv",
+      "source_path": "ib800_2.csv",
+      "bytes": 4385354,
+      "git_blob_sha1": "0d530492b27c92a1e5832c16a73f83face3e656b",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 6.62
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/n1000_3_2.csv",
+      "source_path": "n1000_3_2.csv",
+      "bytes": 12754576,
+      "git_blob_sha1": "8e6d84f2756c26fd9c121a6e4b363ba89f8e7f16",
+      "verified": true,
+      "status": "existing_verified"
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/n600_3_2.csv",
+      "source_path": "n600_3_2.csv",
+      "bytes": 13619397,
+      "git_blob_sha1": "c7761f31cd207e738ebb93d3bf4cc3c82f4e03c4",
+      "verified": true,
+      "status": "downloaded",
+      "seconds": 13.65
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/n800_3_2.csv",
+      "source_path": "n800_3_2.csv",
+      "bytes": 12914313,
+      "git_blob_sha1": "0a7991b444f5cdd4a9199eab10eb8b1c29a217d0",
+      "verified": true,
+      "status": "existing_verified"
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/ob1000_2.csv",
+      "source_path": "ob1000_2.csv",
+      "bytes": 4257863,
+      "git_blob_sha1": "27add71c97078b758984c6500e90cdf4ef440432",
+      "verified": true,
+      "status": "existing_verified"
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/ob600_2.csv",
+      "source_path": "ob600_2.csv",
+      "bytes": 4493623,
+      "git_blob_sha1": "68d70fd28c1aa99584a997b4334d704e09724c3b",
+      "verified": true,
+      "status": "existing_verified"
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/ob800_2.csv",
+      "source_path": "ob800_2.csv",
+      "bytes": 4300587,
+      "git_blob_sha1": "d5614285c212496489fcdb734571b925fd311b0f",
+      "verified": true,
+      "status": "existing_verified"
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/tb1000_2.csv",
+      "source_path": "tb1000_2.csv",
+      "bytes": 4225755,
+      "git_blob_sha1": "6ec7f91aa6d6115624fc8576f629bfcdd3b38af9",
+      "verified": true,
+      "status": "existing_verified"
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/tb600_2.csv",
+      "source_path": "tb600_2.csv",
+      "bytes": 4506334,
+      "git_blob_sha1": "533e20fdfdba1f63838cb3bf373e67011508fa61",
+      "verified": true,
+      "status": "existing_verified"
+    },
+    {
+      "path": "数据集/全量公开发布/jnu/tb800_2.csv",
+      "source_path": "tb800_2.csv",
+      "bytes": 4437160,
+      "git_blob_sha1": "d2fecbd53b6d85b9be6c84d8ae02d4bff35381cf",
+      "verified": true,
+      "status": "existing_verified"
+    }
+  ]
+}

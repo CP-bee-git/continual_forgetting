@@ -1,0 +1,1224 @@
+{
+  "generated_at_utc": "2026-12-04T16:56:20Z",
+  "acquisition_started_at_utc": "2026-12-04 15:43:38,366ZZ",
+  "official_index": "https://engineering.case.edu/bearingdatacenter/download-data-file",
+  "apparatus_page": "https://engineering.case.edu/bearingdatacenter/apparatus-and-procedures",
+  "source_snapshots": [
+    {
+      "path": "sources/12k-drive-end-bearing-fault-data.html",
+      "sha256": "3f04d96ea9ad46414833ea335b84dbd494cc961858e3ce4798c6b8fd9570dc2c",
+      "bytes": 39265
+    },
+    {
+      "path": "sources/12k-fan-end-bearing-fault-data.html",
+      "sha256": "b8edc2ea42cb1212b4d249f8a10521b2035750d3433d4bfb2b88c8c4b2bccdd4",
+      "bytes": 35714
+    },
+    {
+      "path": "sources/48k-drive-end-bearing-fault-data.html",
+      "sha256": "064595379e943b045c17dc21e55b786fe6212710d9d047e97aa49c347101115b",
+      "bytes": 36123
+    },
+    {
+      "path": "sources/apparatus-and-procedures.html",
+      "sha256": "ae5a61d520254b5def70b78c89c93dfb4691281533d375496523a370d0b6d283",
+      "bytes": 26507
+    },
+    {
+      "path": "sources/download-data-file.html",
+      "sha256": "3cc9f38a9467b948c0c5918af136fa1ad8f1f0c0ab76745e1a9b3964e7f16687",
+      "bytes": 24651
+    },
+    {
+      "path": "sources/normal-baseline-data.html",
+      "sha256": "79fa17b2150b28a3cdd11d05a938dd0ad16db68067d964b54e6b3d37b8fb2dd8",
+      "bytes": 24759
+    }
+  ],
+  "page_counts": {
+    "normal": 4,
+    "12k_drive": 60,
+    "48k_drive": 52,
+    "12k_fan": 45
+  },
+  "unavailable_table_cells": [
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 28,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "48k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "48k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "48k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "48k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "48k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "48k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "48k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "48k_drive",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 14,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 21,
+      "outer_race_clock": 3
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "0",
+      "table_rpm": 1797,
+      "label": "outer_race",
+      "fault_diameter_mils": 21,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 21,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "1",
+      "table_rpm": 1772,
+      "label": "outer_race",
+      "fault_diameter_mils": 21,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 21,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "2",
+      "table_rpm": 1750,
+      "label": "outer_race",
+      "fault_diameter_mils": 21,
+      "outer_race_clock": 12
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 21,
+      "outer_race_clock": 6
+    },
+    {
+      "page": "12k_fan",
+      "page_url": "https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data",
+      "condition": "3",
+      "table_rpm": 1730,
+      "label": "outer_race",
+      "fault_diameter_mils": 21,
+      "outer_race_clock": 12
+    }
+  ],
+  "official_url_count": 161,
+  "signal_readable_url_count": 149,
+  "invalid_or_mismatched_source_records": [
+    {
+      "id": "cwru-174",
+      "source_url": "https://engineering.case.edu/sites/default/files/174.mat",
+      "source_page": "48k_drive",
+      "error": "MAT id mismatch: ['X173_DE_time', 'X173_FE_time']"
+    },
+    {
+      "id": "cwru-175",
+      "source_url": "https://engineering.case.edu/sites/default/files/175.mat",
+      "source_page": "48k_drive",
+      "error": "MAT id mismatch: ['X217_DE_time']"
+    },
+    {
+      "id": "cwru-217",
+      "source_url": "https://engineering.case.edu/sites/default/files/217.mat",
+      "source_page": "48k_drive",
+      "error": "MAT id mismatch: ['X215_DE_time', 'X215_FE_time']"
+    },
+    {
+      "id": "cwru-3001",
+      "source_url": "https://engineering.case.edu/sites/default/files/3001.mat",
+      "source_page": "12k_drive",
+      "error": "MAT id mismatch: ['X056_DE_time']"
+    },
+    {
+      "id": "cwru-3002",
+      "source_url": "https://engineering.case.edu/sites/default/files/3002.mat",
+      "source_page": "12k_drive",
+      "error": "MAT id mismatch: ['X057_DE_time']"
+    },
+    {
+      "id": "cwru-3003",
+      "source_url": "https://engineering.case.edu/sites/default/files/3003.mat",
+      "source_page": "12k_drive",
+      "error": "MAT id mismatch: ['X058_DE_time']"
+    },
+    {
+      "id": "cwru-3004",
+      "source_url": "https://engineering.case.edu/sites/default/files/3004.mat",
+      "source_page": "12k_drive",
+      "error": "MAT id mismatch: ['X059_DE_time']"
+    },
+    {
+      "id": "cwru-3005",
+      "source_url": "https://engineering.case.edu/sites/default/files/3005.mat",
+      "source_page": "12k_drive",
+      "error": "MAT id mismatch: ['X048_DE_time']"
+    },
+    {
+      "id": "cwru-3006",
+      "source_url": "https://engineering.case.edu/sites/default/files/3006.mat",
+      "source_page": "12k_drive",
+      "error": "MAT id mismatch: ['X049_DE_time']"
+    },
+    {
+      "id": "cwru-3007",
+      "source_url": "https://engineering.case.edu/sites/default/files/3007.mat",
+      "source_page": "12k_drive",
+      "error": "MAT id mismatch: ['X050_DE_time']"
+    },
+    {
+      "id": "cwru-3008",
+      "source_url": "https://engineering.case.edu/sites/default/files/3008.mat",
+      "source_page": "12k_drive",
+      "error": "MAT id mismatch: ['X051_DE_time']"
+    },
+    {
+      "id": "cwru-99",
+      "source_url": "https://engineering.case.edu/sites/default/files/99.mat",
+      "source_page": "normal",
+      "error": "MAT id mismatch: ['X098_DE_time', 'X098_FE_time']"
+    }
+  ],
+  "unique_sha256_count": 149,
+  "declared_total_bytes": 688307872,
+  "raw_root": "/home/w-ubuntu/桌面/continual learning/continual_forgetting/数据集/全量公开发布/cwru/raw",
+  "label_counts": {
+    "normal": 3,
+    "inner_race": 33,
+    "ball": 36,
+    "outer_race": 77
+  },
+  "condition_counts": {
+    "3 HP": 37,
+    "0 HP": 38,
+    "1 HP": 37,
+    "2 HP": 37
+  },
+  "rate_counts_hz": {
+    "12000": 100,
+    "48000": 49
+  },
+  "channel_counts": {
+    "DE": 104,
+    "FE": 45
+  },
+  "duplicates_not_counted": [],
+  "identical_signal_different_rate_relations": [],
+  "exceptions": [
+    {
+      "id": "cwru-174",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X173_DE_time', 'X173_FE_time']"
+    },
+    {
+      "id": "cwru-175",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X217_DE_time']"
+    },
+    {
+      "id": "cwru-217",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X215_DE_time', 'X215_FE_time']"
+    },
+    {
+      "id": "cwru-3001",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X056_DE_time']"
+    },
+    {
+      "id": "cwru-3002",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X057_DE_time']"
+    },
+    {
+      "id": "cwru-3003",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X058_DE_time']"
+    },
+    {
+      "id": "cwru-3004",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X059_DE_time']"
+    },
+    {
+      "id": "cwru-3005",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X048_DE_time']"
+    },
+    {
+      "id": "cwru-3006",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X049_DE_time']"
+    },
+    {
+      "id": "cwru-3007",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X050_DE_time']"
+    },
+    {
+      "id": "cwru-3008",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X051_DE_time']"
+    },
+    {
+      "id": "cwru-99",
+      "kind": "unreadable_or_mismatched_signal",
+      "detail": "MAT id mismatch: ['X098_DE_time', 'X098_FE_time']"
+    },
+    {
+      "id": "cwru-100",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1725.0"
+    },
+    {
+      "id": "cwru-107",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1748.0"
+    },
+    {
+      "id": "cwru-108",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1721.0"
+    },
+    {
+      "id": "cwru-109",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-111",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1748.0"
+    },
+    {
+      "id": "cwru-112",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1721.0"
+    },
+    {
+      "id": "cwru-118",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-120",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1748.0"
+    },
+    {
+      "id": "cwru-121",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1722.0"
+    },
+    {
+      "id": "cwru-122",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-124",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1747.0"
+    },
+    {
+      "id": "cwru-125",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1721.0"
+    },
+    {
+      "id": "cwru-130",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-131",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1773.0"
+    },
+    {
+      "id": "cwru-133",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1725.0"
+    },
+    {
+      "id": "cwru-135",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-136",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1774.0"
+    },
+    {
+      "id": "cwru-138",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1725.0"
+    },
+    {
+      "id": "cwru-145",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1774.0"
+    },
+    {
+      "id": "cwru-146",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1751.0"
+    },
+    {
+      "id": "cwru-147",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1725.0"
+    },
+    {
+      "id": "cwru-149",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1773.0"
+    },
+    {
+      "id": "cwru-151",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1724.0"
+    },
+    {
+      "id": "cwru-158",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1773.0"
+    },
+    {
+      "id": "cwru-160",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1724.0"
+    },
+    {
+      "id": "cwru-161",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-163",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1749.0"
+    },
+    {
+      "id": "cwru-164",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1723.0"
+    },
+    {
+      "id": "cwru-169",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-170",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1774.0"
+    },
+    {
+      "id": "cwru-171",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1752.0"
+    },
+    {
+      "id": "cwru-172",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1728.0"
+    },
+    {
+      "id": "cwru-176",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1751.0"
+    },
+    {
+      "id": "cwru-177",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1726.0"
+    },
+    {
+      "id": "cwru-185",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-187",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1749.0"
+    },
+    {
+      "id": "cwru-188",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1724.0"
+    },
+    {
+      "id": "cwru-191",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1748.0"
+    },
+    {
+      "id": "cwru-192",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1725.0"
+    },
+    {
+      "id": "cwru-197",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-199",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1749.0"
+    },
+    {
+      "id": "cwru-200",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1723.0"
+    },
+    {
+      "id": "cwru-201",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-203",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1749.0"
+    },
+    {
+      "id": "cwru-204",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1723.0"
+    },
+    {
+      "id": "cwru-210",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1774.0"
+    },
+    {
+      "id": "cwru-211",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1752.0"
+    },
+    {
+      "id": "cwru-212",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1728.0"
+    },
+    {
+      "id": "cwru-213",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-214",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1774.0"
+    },
+    {
+      "id": "cwru-215",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1752.0"
+    },
+    {
+      "id": "cwru-222",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-223",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1774.0"
+    },
+    {
+      "id": "cwru-224",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1754.0"
+    },
+    {
+      "id": "cwru-225",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1729.0"
+    },
+    {
+      "id": "cwru-227",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1774.0"
+    },
+    {
+      "id": "cwru-228",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1754.0"
+    },
+    {
+      "id": "cwru-229",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1729.0"
+    },
+    {
+      "id": "cwru-234",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-235",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1771.0"
+    },
+    {
+      "id": "cwru-236",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1748.0"
+    },
+    {
+      "id": "cwru-237",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1721.0"
+    },
+    {
+      "id": "cwru-238",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-239",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1771.0"
+    },
+    {
+      "id": "cwru-240",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1747.0"
+    },
+    {
+      "id": "cwru-241",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1719.0"
+    },
+    {
+      "id": "cwru-246",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-247",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1771.0"
+    },
+    {
+      "id": "cwru-248",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1747.0"
+    },
+    {
+      "id": "cwru-249",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1719.0"
+    },
+    {
+      "id": "cwru-250",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-251",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1770.0"
+    },
+    {
+      "id": "cwru-252",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1746.0"
+    },
+    {
+      "id": "cwru-253",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1719.0"
+    },
+    {
+      "id": "cwru-258",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-259",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1771.0"
+    },
+    {
+      "id": "cwru-260",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1746.0"
+    },
+    {
+      "id": "cwru-261",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1718.0"
+    },
+    {
+      "id": "cwru-262",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-263",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1771.0"
+    },
+    {
+      "id": "cwru-264",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1746.0"
+    },
+    {
+      "id": "cwru-265",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1718.0"
+    },
+    {
+      "id": "cwru-270",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-271",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1776.0"
+    },
+    {
+      "id": "cwru-272",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1758.0"
+    },
+    {
+      "id": "cwru-273",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1737.0"
+    },
+    {
+      "id": "cwru-274",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-275",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1775.0"
+    },
+    {
+      "id": "cwru-276",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1755.0"
+    },
+    {
+      "id": "cwru-277",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1733.0"
+    },
+    {
+      "id": "cwru-278",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-279",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1732.0"
+    },
+    {
+      "id": "cwru-280",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1755.0"
+    },
+    {
+      "id": "cwru-281",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1732.0"
+    },
+    {
+      "id": "cwru-282",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1798.0"
+    },
+    {
+      "id": "cwru-283",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1777.0"
+    },
+    {
+      "id": "cwru-284",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1755.0"
+    },
+    {
+      "id": "cwru-285",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1732.0"
+    },
+    {
+      "id": "cwru-286",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-287",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1775.0"
+    },
+    {
+      "id": "cwru-288",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1755.0"
+    },
+    {
+      "id": "cwru-289",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1732.0"
+    },
+    {
+      "id": "cwru-290",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-291",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1775.0"
+    },
+    {
+      "id": "cwru-292",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1756.0"
+    },
+    {
+      "id": "cwru-293",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1734.0"
+    },
+    {
+      "id": "cwru-295",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1776.0"
+    },
+    {
+      "id": "cwru-296",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1756.0"
+    },
+    {
+      "id": "cwru-297",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1733.0"
+    },
+    {
+      "id": "cwru-299",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1776.0"
+    },
+    {
+      "id": "cwru-300",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1755.0"
+    },
+    {
+      "id": "cwru-301",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1733.0"
+    },
+    {
+      "id": "cwru-305",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1775.0"
+    },
+    {
+      "id": "cwru-306",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1755.0"
+    },
+    {
+      "id": "cwru-307",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1733.0"
+    },
+    {
+      "id": "cwru-309",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1774.0"
+    },
+    {
+      "id": "cwru-310",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    },
+    {
+      "id": "cwru-311",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1752.0"
+    },
+    {
+      "id": "cwru-312",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1728.0"
+    },
+    {
+      "id": "cwru-316",
+      "kind": "rpm_mismatch",
+      "detail": "table=1772 mat=1773.0"
+    },
+    {
+      "id": "cwru-317",
+      "kind": "rpm_mismatch",
+      "detail": "table=1750 mat=1751.0"
+    },
+    {
+      "id": "cwru-318",
+      "kind": "rpm_mismatch",
+      "detail": "table=1730 mat=1728.0"
+    },
+    {
+      "id": "cwru-97",
+      "kind": "rpm_mismatch",
+      "detail": "table=1797 mat=1796.0"
+    }
+  ],
+  "rate_evidence": {
+    "12k_fault_pages": "Official CWRU download page grouping: 12k drive-end and 12k fan-end.",
+    "48k_fault_page": "Official CWRU download page grouping: 48k drive-end.",
+    "normal": "Normal baseline page has no rate column; assigned 12,000 Hz from the official apparatus page's base acquisition rate and the conventional 97-100 normal baseline release. The MAT files contain no sampling-rate variable."
+  },
+  "channel_policy": {
+    "drive_fault": "DE preferred; FE only if DE is absent.",
+    "fan_fault": "FE preferred; DE only if FE is absent.",
+    "normal": "DE preferred as the canonical drive-side reference.",
+    "excluded": "BA and RPM variables are metadata/support channels, not selected vibration records."
+  },
+  "split_leakage_policy": "Do not split windows from one split_group across train/validation/test; exact duplicate raw files are downloaded and audited but counted once.",
+  "manifest_schema": "records.json is a list; path is relative to continual_forgetting when raw data is in the project, otherwise absolute."
+}

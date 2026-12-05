@@ -1,0 +1,15 @@
+{
+  "state": "decode_incomplete",
+  "archives": 32,
+  "verified_archives": 32,
+  "records": 2559,
+  "expected_records": 2560,
+  "decode_errors": 1,
+  "labels": {
+    "normal": 480,
+    "outer_race": 959,
+    "combined_fault": 400,
+    "inner_race": 720
+  },
+  "finished_at_unix": 1796409844
+}

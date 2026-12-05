@@ -1,0 +1,31 @@
+VALIDATING CWRU: 149 source records
+VALIDATING JNU: 12 source records
+VALIDATING UESTC: 80 source records
+VALIDATING Ottawa: 60 source records
+VALIDATING PU: 2559 source records
+VALIDATING SEU: 10 source records
+usage: build_abcdef_full_release_manifest.py [-h] [--root ROOT] --output
+                                             OUTPUT
+build_abcdef_full_release_manifest.py: error: SEU CSV has no Data section: /home/w-ubuntu/桌面/continual learning/continual_forgetting/数据集/全量公开发布/seu/bearing/ball_20_0.csv
+VALIDATING CWRU: 149 source records
+VALIDATING JNU: 12 source records
+VALIDATING UESTC: 80 source records
+VALIDATING Ottawa: 60 source records
+VALIDATING PU: 2559 source records
+VALIDATING SEU: 10 source records
+usage: build_abcdef_full_release_manifest.py [-h] [--root ROOT] --output
+                                             OUTPUT
+build_abcdef_full_release_manifest.py: error: Invalid SEU numeric Data section /home/w-ubuntu/桌面/continual learning/continual_forgetting/数据集/全量公开发布/seu/bearing/ball_30_2.csv: could not convert string '-0.17134\t0.000274\t0.002288\t0.000532\t-0.004814\t0.025063\t-0.001327\t-0.042045\t' to float64 at row 0, column 1.
+VALIDATING CWRU: 149 source records
+VALIDATING JNU: 12 source records
+VALIDATING UESTC: 80 source records
+VALIDATING Ottawa: 60 source records
+VALIDATING PU: 2559 source records
+VALIDATING SEU: 10 source records
+Wrote 2870 verified source records to /home/w-ubuntu/桌面/continual learning/continual_forgetting/数据集/abcdef_full_release_manifest.json
+CWRU: 149 labels={'normal': 3, 'inner_race': 33, 'outer_race': 77, 'ball': 36, 'combined': 0}
+JNU: 12 labels={'normal': 3, 'inner_race': 3, 'outer_race': 3, 'ball': 3, 'combined': 0}
+UESTC: 80 labels={'normal': 20, 'inner_race': 20, 'outer_race': 20, 'ball': 20, 'combined': 0}
+Ottawa: 60 labels={'normal': 12, 'inner_race': 12, 'outer_race': 12, 'ball': 12, 'combined': 12}
+PU: 2559 labels={'normal': 480, 'inner_race': 720, 'outer_race': 959, 'ball': 0, 'combined': 400}
+SEU: 10 labels={'normal': 2, 'inner_race': 2, 'outer_race': 2, 'ball': 2, 'combined': 2}

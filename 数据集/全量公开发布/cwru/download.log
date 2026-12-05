@@ -1,0 +1,542 @@
+2026-12-04 15:43:01,886Z INFO INDEX https://engineering.case.edu/bearingdatacenter/download-data-file 24651 bytes via proxy
+2026-12-04 15:43:05,780Z INFO INDEX https://engineering.case.edu/bearingdatacenter/apparatus-and-procedures 26507 bytes via proxy
+2026-12-04 15:43:08,865Z INFO INDEX https://engineering.case.edu/bearingdatacenter/normal-baseline-data 24759 bytes via proxy
+2026-12-04 15:43:11,720Z INFO INDEX https://engineering.case.edu/bearingdatacenter/12k-drive-end-bearing-fault-data 39265 bytes via proxy
+2026-12-04 15:43:36,103Z INFO INDEX https://engineering.case.edu/bearingdatacenter/48k-drive-end-bearing-fault-data 36123 bytes via proxy
+2026-12-04 15:43:38,356Z INFO INDEX https://engineering.case.edu/bearingdatacenter/12k-fan-end-bearing-fault-data 35714 bytes via proxy
+2026-12-04 15:43:38,366Z INFO TABLE {'normal': 4, '12k_drive': 60, '48k_drive': 52, '12k_fan': 45}; 161 URL entries; 43 officially unavailable cells
+2026-12-04 15:43:39,702Z INFO HEAD https://engineering.case.edu/sites/default/files/130.mat 2928192 bytes "2cae40-623949f4f4e4e" via proxy
+2026-12-04 15:43:39,979Z INFO HEAD https://engineering.case.edu/sites/default/files/118.mat 2942112 bytes "2ce4a0-62394a066cd40" via proxy
+2026-12-04 15:43:39,990Z INFO HEAD https://engineering.case.edu/sites/default/files/100.mat 7770624 bytes "769200-623932428f0da" via proxy
+2026-12-04 15:43:40,052Z INFO HEAD https://engineering.case.edu/sites/default/files/105.mat 2910768 bytes "2c6a30-623931b0d6bfe" via proxy
+2026-12-04 15:43:40,405Z INFO HEAD https://engineering.case.edu/sites/default/files/97.mat 3903344 bytes "3b8f70-6239471dbb837" via proxy
+2026-12-04 15:43:40,723Z INFO HEAD https://engineering.case.edu/sites/default/files/144.mat 2935152 bytes "2cc970-623937bf2bc1a" via proxy
+2026-12-04 15:43:41,209Z INFO HEAD https://engineering.case.edu/sites/default/files/156.mat 2935152 bytes "2cc970-62393ec9baf3b" via proxy
+2026-12-04 15:43:41,619Z INFO HEAD https://engineering.case.edu/sites/default/files/99.mat 15503928 bytes "ec9238-623934b1b2678" via proxy
+2026-12-04 15:43:41,823Z INFO HEAD https://engineering.case.edu/sites/default/files/119.mat 2914248 bytes "2c77c8-62394954965ac" via proxy
+2026-12-04 15:43:41,824Z INFO HEAD https://engineering.case.edu/sites/default/files/131.mat 2938632 bytes "2cd708-62394984d5b3b" via proxy
+2026-12-04 15:43:42,437Z INFO HEAD https://engineering.case.edu/sites/default/files/158.mat 2928192 bytes "2cae40-623933feb9297" via proxy
+2026-12-04 15:43:42,644Z INFO HEAD https://engineering.case.edu/sites/default/files/145.mat 2924712 bytes "2ca0a8-6239377c584b7" via proxy
+2026-12-04 15:43:42,771Z INFO HEAD https://engineering.case.edu/sites/default/files/98.mat 7742720 bytes "762500-623934f543131" via proxy
+2026-12-04 15:43:43,053Z INFO HEAD https://engineering.case.edu/sites/default/files/120.mat 2917752 bytes "2c8578-62394ac60548c" via proxy
+2026-12-04 15:43:43,063Z INFO HEAD https://engineering.case.edu/sites/default/files/106.mat 2928192 bytes "2cae40-62393098e5ced" via proxy
+2026-12-04 15:43:44,050Z INFO HEAD https://engineering.case.edu/sites/default/files/108.mat 2950416 bytes "2d0510-62394ad3d08ae" via proxy
+2026-12-04 15:43:44,242Z INFO HEAD https://engineering.case.edu/sites/default/files/159.mat 2935152 bytes "2cc970-62393446a8f9a" via proxy
+2026-12-04 15:43:44,398Z INFO HEAD https://engineering.case.edu/sites/default/files/146.mat 2917752 bytes "2c8578-62393d752dd48" via proxy
+2026-12-04 15:43:44,695Z INFO HEAD https://engineering.case.edu/sites/default/files/132.mat 2914248 bytes "2c77c8-623947f99d323" via proxy
+2026-12-04 15:43:44,868Z INFO HEAD https://engineering.case.edu/sites/default/files/147.mat 2935152 bytes "2cc970-62393dde9d97b" via proxy
+2026-12-04 15:43:45,714Z INFO HEAD https://engineering.case.edu/sites/default/files/185.mat 2924712 bytes "2ca0a8-62393d8373a5b" via proxy
+2026-12-04 15:43:45,919Z INFO HEAD https://engineering.case.edu/sites/default/files/169.mat 2924712 bytes "2ca0a8-623947218e080" via proxy
+2026-12-04 15:43:46,326Z INFO HEAD https://engineering.case.edu/sites/default/files/170.mat 2924712 bytes "2ca0a8-623934020372f" via proxy
+2026-12-04 15:43:46,557Z INFO HEAD https://engineering.case.edu/sites/default/files/197.mat 2924712 bytes "2ca0a8-62393f36062a8" via proxy
+2026-12-04 15:43:46,739Z INFO HEAD https://engineering.case.edu/sites/default/files/160.mat 2931672 bytes "2cbbd8-6239372adb296" via proxy
+2026-12-04 15:43:46,943Z INFO HEAD https://engineering.case.edu/sites/default/files/133.mat 2942112 bytes "2ce4a0-6239489dd7c65" via proxy
+2026-12-04 15:43:47,764Z INFO HEAD https://engineering.case.edu/sites/default/files/186.mat 2931672 bytes "2cbbd8-62393788ef726" via proxy
+2026-12-04 15:43:47,968Z INFO HEAD https://engineering.case.edu/sites/default/files/171.mat 2924712 bytes "2ca0a8-6239344167c1d" via proxy
+2026-12-04 15:43:48,295Z INFO HEAD https://engineering.case.edu/sites/default/files/199.mat 2924712 bytes "2ca0a8-623934e73f6b8" via proxy
+2026-12-04 15:43:48,376Z INFO HEAD https://engineering.case.edu/sites/default/files/198.mat 2931672 bytes "2cbbd8-623934bc729ba" via proxy
+2026-12-04 15:43:48,788Z INFO HEAD https://engineering.case.edu/sites/default/files/187.mat 2928192 bytes "2cae40-623937b7162bf" via proxy
+2026-12-04 15:43:48,991Z INFO HEAD https://engineering.case.edu/sites/default/files/121.mat 2917752 bytes "2c8578-62394b5ae2fe5" via proxy
+2026-12-04 15:43:49,315Z INFO HEAD https://engineering.case.edu/sites/default/files/107.mat 2931672 bytes "2cbbd8-6239302a7d972" via proxy
+2026-12-04 15:43:49,730Z INFO HEAD https://engineering.case.edu/sites/default/files/209.mat 2931672 bytes "2cbbd8-62393e210330d" via proxy
+2026-12-04 15:43:49,732Z INFO HEAD https://engineering.case.edu/sites/default/files/172.mat 2921232 bytes "2c9310-623934f11677f" via proxy
+2026-12-04 15:43:50,015Z INFO HEAD https://engineering.case.edu/sites/default/files/200.mat 2928192 bytes "2cae40-6239352cea2d5" via proxy
+2026-12-04 15:43:50,196Z INFO HEAD https://engineering.case.edu/sites/default/files/222.mat 2928192 bytes "2cae40-62393f03ef230" via proxy
+2026-12-04 15:43:50,197Z INFO HEAD https://engineering.case.edu/sites/default/files/188.mat 2931672 bytes "2cbbd8-623935ab9f820" via proxy
+2026-12-04 15:43:50,632Z INFO HEAD https://engineering.case.edu/sites/default/files/246.mat 2921232 bytes "2c9310-62394a39a42fe" via proxy
+2026-12-04 15:43:50,633Z INFO HEAD https://engineering.case.edu/sites/default/files/234.mat 2938632 bytes "2cd708-62393efceb7a5" via proxy
+2026-12-04 15:43:51,457Z INFO HEAD https://engineering.case.edu/sites/default/files/210.mat 2917752 bytes "2c8578-623935220cad3" via proxy
+2026-12-04 15:43:51,653Z INFO HEAD https://engineering.case.edu/sites/default/files/223.mat 2921232 bytes "2c9310-623947af25acd" via proxy
+2026-12-04 15:43:51,858Z INFO HEAD https://engineering.case.edu/sites/default/files/259.mat 2938632 bytes "2cd708-62392fb9753e4" via proxy
+2026-12-04 15:43:52,242Z INFO HEAD https://engineering.case.edu/sites/default/files/247.mat 2928192 bytes "2cae40-6239491d554d5" via proxy
+2026-12-04 15:43:52,658Z INFO HEAD https://engineering.case.edu/sites/default/files/224.mat 2931672 bytes "2cbbd8-62393d3f1cbbb" via proxy
+2026-12-04 15:43:52,658Z INFO HEAD https://engineering.case.edu/sites/default/files/211.mat 2924712 bytes "2ca0a8-6239348d8eaca" via proxy
+2026-12-04 15:43:53,291Z INFO HEAD https://engineering.case.edu/sites/default/files/260.mat 2945592 bytes "2cf238-6239327a4d1ce" via proxy
+2026-12-04 15:43:53,292Z INFO HEAD https://engineering.case.edu/sites/default/files/236.mat 2935152 bytes "2cc970-62393f0a8471a" via proxy
+2026-12-04 15:43:53,497Z INFO HEAD https://engineering.case.edu/sites/default/files/248.mat 2935152 bytes "2cc970-6239328d6b69e" via proxy
+2026-12-04 15:43:54,110Z INFO HEAD https://engineering.case.edu/sites/default/files/212.mat 2928192 bytes "2cae40-623933ccb9158" via proxy
+2026-12-04 15:43:54,316Z INFO HEAD https://engineering.case.edu/sites/default/files/235.mat 2928192 bytes "2cae40-62393e1926bc2" via proxy
+2026-12-04 15:43:54,316Z INFO HEAD https://engineering.case.edu/sites/default/files/225.mat 2931672 bytes "2cbbd8-62393e0c8f953" via proxy
+2026-12-04 15:43:54,317Z INFO HEAD https://engineering.case.edu/sites/default/files/237.mat 2928192 bytes "2cae40-623947a913b76" via proxy
+2026-12-04 15:43:54,930Z INFO HEAD https://engineering.case.edu/sites/default/files/258.mat 2924712 bytes "2ca0a8-62393144ed339" via proxy
+2026-12-04 15:43:55,128Z INFO HEAD https://engineering.case.edu/sites/default/files/3001.mat 966608 bytes "ebfd0-62393e8965abe" via proxy
+2026-12-04 15:43:55,749Z INFO HEAD https://engineering.case.edu/sites/default/files/261.mat 2921232 bytes "2c9310-623933c4e664e" via proxy
+2026-12-04 15:43:55,954Z INFO HEAD https://engineering.case.edu/sites/default/files/249.mat 2931672 bytes "2cbbd8-623933bc8daba" via proxy
+2026-12-04 15:43:55,956Z INFO HEAD https://engineering.case.edu/sites/default/files/3003.mat 971008 bytes "ed100-623946f25dae3" via proxy
+2026-12-04 15:43:55,957Z INFO HEAD https://engineering.case.edu/sites/default/files/3005.mat 966608 bytes "ebfd0-62393dadab4a2" via proxy
+2026-12-04 15:43:56,362Z INFO HEAD https://engineering.case.edu/sites/default/files/3006.mat 971008 bytes "ed100-623937a0a48d8" via proxy
+2026-12-04 15:43:57,389Z INFO HEAD https://engineering.case.edu/sites/default/files/3007.mat 968072 bytes "ec588-6239379ec4153" via proxy
+2026-12-04 15:43:57,390Z INFO HEAD https://engineering.case.edu/sites/default/files/3002.mat 971008 bytes "ed100-62393f56f6120" via proxy
+2026-12-04 15:43:57,398Z INFO HEAD https://engineering.case.edu/sites/default/files/122.mat 3916160 bytes "3bc180-62394cedf40d0" via proxy
+2026-12-04 15:43:57,799Z INFO HEAD https://engineering.case.edu/sites/default/files/109.mat 3903344 bytes "3b8f70-62394b4f455a9" via proxy
+2026-12-04 15:43:57,800Z INFO HEAD https://engineering.case.edu/sites/default/files/3004.mat 972480 bytes "ed6c0-62393d9f190e7" via proxy
+2026-12-04 15:43:58,003Z INFO HEAD https://engineering.case.edu/sites/default/files/3008.mat 968072 bytes "ec588-62393597903de" via proxy
+2026-12-04 15:43:58,207Z INFO HEAD https://engineering.case.edu/sites/default/files/135.mat 3896944 bytes "3b7670-62394b587b837" via proxy
+2026-12-04 15:43:58,208Z INFO HEAD https://engineering.case.edu/sites/default/files/148.mat 1993968 bytes "1e6cf0-62393727ca7de" via proxy
+2026-12-04 15:43:59,028Z INFO HEAD https://engineering.case.edu/sites/default/files/161.mat 2079840 bytes "1fbc60-6239361862975" via proxy
+2026-12-04 15:43:59,028Z INFO HEAD https://engineering.case.edu/sites/default/files/123.mat 7798480 bytes "76fed0-62394c2f55d70" via proxy
+2026-12-04 15:43:59,234Z INFO HEAD https://engineering.case.edu/sites/default/files/149.mat 7761344 bytes "766dc0-6239361db69bb" via proxy
+2026-12-04 15:43:59,640Z INFO HEAD https://engineering.case.edu/sites/default/files/162.mat 7724208 bytes "75dcb0-6239356ca2f54" via proxy
+2026-12-04 15:44:00,243Z INFO HEAD https://engineering.case.edu/sites/default/files/110.mat 7779920 bytes "76b650-6239316e247df" via proxy
+2026-12-04 15:44:00,384Z INFO HEAD https://engineering.case.edu/sites/default/files/124.mat 7789200 bytes "76da90-623949fd25942" via proxy
+2026-12-04 15:44:00,668Z INFO HEAD https://engineering.case.edu/sites/default/files/136.mat 7789200 bytes "76da90-62394cf3cc25e" via proxy
+2026-12-04 15:44:01,704Z INFO HEAD https://engineering.case.edu/sites/default/files/125.mat 7817056 bytes "774760-623949828a0dd" via proxy
+2026-12-04 15:44:01,894Z INFO HEAD https://engineering.case.edu/sites/default/files/138.mat 7807760 bytes "772310-623931694b85d" via proxy
+2026-12-04 15:44:01,895Z INFO HEAD https://engineering.case.edu/sites/default/files/112.mat 7770624 bytes "769200-62393126e726b" via proxy
+2026-12-04 15:44:02,098Z INFO HEAD https://engineering.case.edu/sites/default/files/151.mat 7779920 bytes "76b650-62393779387cf" via proxy
+2026-12-04 15:44:02,713Z INFO HEAD https://engineering.case.edu/sites/default/files/111.mat 7770624 bytes "769200-623931ad596fc" via proxy
+2026-12-04 15:44:02,714Z INFO HEAD https://engineering.case.edu/sites/default/files/163.mat 7733504 bytes "760100-623935c956759" via proxy
+2026-12-04 15:44:03,327Z INFO HEAD https://engineering.case.edu/sites/default/files/164.mat 7752064 bytes "764980-623934097c8a1" via proxy
+2026-12-04 15:44:03,328Z INFO HEAD https://engineering.case.edu/sites/default/files/137.mat 7789200 bytes "76da90-62394c1666093" via proxy
+2026-12-04 15:44:03,328Z INFO HEAD https://engineering.case.edu/sites/default/files/174.mat 1020944 bytes "f9410-6239372de193d" via proxy
+2026-12-04 15:44:03,547Z INFO HEAD https://engineering.case.edu/sites/default/files/189.mat 3986672 bytes "3cd4f0-6239357ef8541" via proxy
+2026-12-04 15:44:04,760Z INFO HEAD https://engineering.case.edu/sites/default/files/201.mat 3922576 bytes "3bda90-623935e44b5ac" via proxy
+2026-12-04 15:44:04,761Z INFO HEAD https://engineering.case.edu/sites/default/files/176.mat 7807760 bytes "772310-6239356e66219" via proxy
+2026-12-04 15:44:04,761Z INFO HEAD https://engineering.case.edu/sites/default/files/202.mat 7752064 bytes "764980-623937524f870" via proxy
+2026-12-04 15:44:04,771Z INFO HEAD https://engineering.case.edu/sites/default/files/191.mat 7798480 bytes "76fed0-62393d87aee6d" via proxy
+2026-12-04 15:44:05,170Z INFO HEAD https://engineering.case.edu/sites/default/files/175.mat 17849704 bytes "1105d68-62393616f616a" via proxy
+2026-12-04 15:44:05,180Z INFO HEAD https://engineering.case.edu/sites/default/files/190.mat 7779920 bytes "76b650-62393dcede93c" via proxy
+2026-12-04 15:44:05,554Z INFO HEAD https://engineering.case.edu/sites/default/files/203.mat 7789200 bytes "76da90-623935f5e47e0" via proxy
+2026-12-04 15:44:05,554Z INFO HEAD https://engineering.case.edu/sites/default/files/150.mat 7770624 bytes "769200-623937c2efdec" via proxy
+2026-12-04 15:44:06,620Z INFO HEAD https://engineering.case.edu/sites/default/files/213.mat 3909760 bytes "3ba880-6239347c893e2" via proxy
+2026-12-04 15:44:06,621Z INFO HEAD https://engineering.case.edu/sites/default/files/177.mat 7761344 bytes "766dc0-623935c20eedf" via proxy
+2026-12-04 15:44:06,621Z INFO HEAD https://engineering.case.edu/sites/default/files/204.mat 7817056 bytes "774760-6239351be5f75" via proxy
+2026-12-04 15:44:06,622Z INFO HEAD https://engineering.case.edu/sites/default/files/192.mat 7789200 bytes "76da90-62393782a70b6" via proxy
+2026-12-04 15:44:07,013Z INFO HEAD https://engineering.case.edu/sites/default/files/238.mat 3941808 bytes "3c25b0-623935243bc28" via proxy
+2026-12-04 15:44:07,014Z INFO HEAD https://engineering.case.edu/sites/default/files/262.mat 2089120 bytes "1fe0a0-6239327210b56" via proxy
+2026-12-04 15:44:07,233Z INFO HEAD https://engineering.case.edu/sites/default/files/250.mat 2058944 bytes "1f6ac0-623947ba4ce80" via proxy
+2026-12-04 15:44:07,629Z INFO HEAD https://engineering.case.edu/sites/default/files/226.mat 3903344 bytes "3b8f70-62393d18c21b5" via proxy
+2026-12-04 15:44:08,038Z INFO HEAD https://engineering.case.edu/sites/default/files/214.mat 7761344 bytes "766dc0-6239352995e15" via proxy
+2026-12-04 15:44:08,039Z INFO HEAD https://engineering.case.edu/sites/default/files/227.mat 7789200 bytes "76da90-6239375931bd1" via proxy
+2026-12-04 15:44:08,047Z INFO HEAD https://engineering.case.edu/sites/default/files/251.mat 7835616 bytes "778fe0-623948f4c6772" via proxy
+2026-12-04 15:44:08,446Z INFO HEAD https://engineering.case.edu/sites/default/files/263.mat 7779920 bytes "76b650-623931d2deb02" via proxy
+2026-12-04 15:44:08,447Z INFO HEAD https://engineering.case.edu/sites/default/files/215.mat 7863472 bytes "77fcb0-623935f2234ef" via proxy
+2026-12-04 15:44:08,694Z INFO HEAD https://engineering.case.edu/sites/default/files/228.mat 7798480 bytes "76fed0-623935305992d" via proxy
+2026-12-04 15:44:08,698Z INFO HEAD https://engineering.case.edu/sites/default/files/239.mat 7826336 bytes "776ba0-6239348a5effb" via proxy
+2026-12-04 15:44:09,027Z INFO HEAD https://engineering.case.edu/sites/default/files/240.mat 7807760 bytes "772310-62394d2ada2cf" via proxy
+2026-12-04 15:44:09,882Z INFO HEAD https://engineering.case.edu/sites/default/files/264.mat 7789200 bytes "76da90-62393142ceb85" via proxy
+2026-12-04 15:44:10,086Z INFO HEAD https://engineering.case.edu/sites/default/files/241.mat 7826336 bytes "776ba0-62394ba208e74" via proxy
+2026-12-04 15:44:10,391Z INFO HEAD https://engineering.case.edu/sites/default/files/229.mat 7789200 bytes "76da90-623935e17026d" via proxy
+2026-12-04 15:44:10,391Z INFO HEAD https://engineering.case.edu/sites/default/files/265.mat 7779920 bytes "76b650-62392fc6c6acd" via proxy
+2026-12-04 15:44:10,392Z INFO HEAD https://engineering.case.edu/sites/default/files/252.mat 7798480 bytes "76fed0-62394a46ebda7" via proxy
+2026-12-04 15:44:10,494Z INFO HEAD https://engineering.case.edu/sites/default/files/253.mat 7752064 bytes "764980-623949135b18d" via proxy
+2026-12-04 15:44:10,780Z INFO HEAD https://engineering.case.edu/sites/default/files/278.mat 2937304 bytes "2cd1d8-623947b1cba7b" via proxy
+2026-12-04 15:44:11,498Z INFO HEAD https://engineering.case.edu/sites/default/files/282.mat 2908440 bytes "2c6118-62394bd4932a9" via proxy
+2026-12-04 15:44:11,775Z INFO HEAD https://engineering.case.edu/sites/default/files/298.mat 2904024 bytes "2c4fd8-623931c0ee63e" via proxy
+2026-12-04 15:44:11,929Z INFO HEAD https://engineering.case.edu/sites/default/files/279.mat 2912832 bytes "2c7240-623949079a4d0" via proxy
+2026-12-04 15:44:11,930Z INFO HEAD https://engineering.case.edu/sites/default/files/294.mat 2908440 bytes "2c6118-62394b8f0e7e6" via proxy
+2026-12-04 15:44:12,094Z INFO HEAD https://engineering.case.edu/sites/default/files/302.mat 2908440 bytes "2c6118-623932314dce0" via proxy
+2026-12-04 15:44:12,100Z INFO HEAD https://engineering.case.edu/sites/default/files/295.mat 2917248 bytes "2c8380-62394a6de6649" via proxy
+2026-12-04 15:44:12,443Z INFO HEAD https://engineering.case.edu/sites/default/files/217.mat 15689680 bytes "ef67d0-623935fbfe437" via proxy
+2026-12-04 15:44:13,363Z INFO HEAD https://engineering.case.edu/sites/default/files/299.mat 2908440 bytes "2c6118-62393150afb4a" via proxy
+2026-12-04 15:44:13,364Z INFO HEAD https://engineering.case.edu/sites/default/files/283.mat 2899632 bytes "2c3eb0-62394d1b17fc7" via proxy
+2026-12-04 15:44:13,567Z INFO HEAD https://engineering.case.edu/sites/default/files/280.mat 2912832 bytes "2c7240-62394b87ed4b4" via proxy
+2026-12-04 15:44:13,567Z INFO HEAD https://engineering.case.edu/sites/default/files/300.mat 2926056 bytes "2ca5e8-623932bc50160" via proxy
+2026-12-04 15:44:13,570Z INFO HEAD https://engineering.case.edu/sites/default/files/296.mat 2908440 bytes "2c6118-62394bdbeb0db" via proxy
+2026-12-04 15:44:13,771Z INFO HEAD https://engineering.case.edu/sites/default/files/305.mat 2904024 bytes "2c4fd8-6239305ed6025" via proxy
+2026-12-04 15:44:13,772Z INFO HEAD https://engineering.case.edu/sites/default/files/284.mat 2921664 bytes "2c94c0-62394934f5a7f" via proxy
+2026-12-04 15:44:13,976Z INFO HEAD https://engineering.case.edu/sites/default/files/306.mat 2921664 bytes "2c94c0-6239317bed103" via proxy
+2026-12-04 15:44:15,410Z INFO HEAD https://engineering.case.edu/sites/default/files/274.mat 2912832 bytes "2c7240-62393283cdfb2" via proxy
+2026-12-04 15:44:15,410Z INFO HEAD https://engineering.case.edu/sites/default/files/307.mat 2908440 bytes "2c6118-6239319c309a2" via proxy
+2026-12-04 15:44:15,410Z INFO HEAD https://engineering.case.edu/sites/default/files/297.mat 2926056 bytes "2ca5e8-62394d15346a1" via proxy
+2026-12-04 15:44:15,410Z INFO HEAD https://engineering.case.edu/sites/default/files/281.mat 2917248 bytes "2c8380-62394a7a03797" via proxy
+2026-12-04 15:44:15,411Z INFO HEAD https://engineering.case.edu/sites/default/files/286.mat 2930472 bytes "2cb728-623948d8c67ae" via proxy
+2026-12-04 15:44:15,411Z INFO HEAD https://engineering.case.edu/sites/default/files/301.mat 2921664 bytes "2c94c0-62393312c9996" via proxy
+2026-12-04 15:44:15,411Z INFO HEAD https://engineering.case.edu/sites/default/files/285.mat 2908440 bytes "2c6118-62394a23fac39" via proxy
+2026-12-04 15:44:15,411Z INFO HEAD https://engineering.case.edu/sites/default/files/313.mat 2904024 bytes "2c4fd8-6239319b4157f" via proxy
+2026-12-04 15:44:16,845Z INFO HEAD https://engineering.case.edu/sites/default/files/277.mat 2928496 bytes "2caf70-623931d0d051c" via proxy
+2026-12-04 15:44:16,846Z INFO HEAD https://engineering.case.edu/sites/default/files/276.mat 2912832 bytes "2c7240-62393275f3d41" via proxy
+2026-12-04 15:44:17,048Z INFO HEAD https://engineering.case.edu/sites/default/files/288.mat 2934864 bytes "2cc850-623931dca428f" via proxy
+2026-12-04 15:44:17,048Z INFO HEAD https://engineering.case.edu/sites/default/files/311.mat 2904024 bytes "2c4fd8-62393051a2da2" via proxy
+2026-12-04 15:44:17,049Z INFO HEAD https://engineering.case.edu/sites/default/files/287.mat 2921664 bytes "2c94c0-623947c5c7a24" via proxy
+2026-12-04 15:44:17,049Z INFO HEAD https://engineering.case.edu/sites/default/files/310.mat 2917248 bytes "2c8380-6239307b6fcd0" via proxy
+2026-12-04 15:44:17,253Z INFO HEAD https://engineering.case.edu/sites/default/files/275.mat 2912832 bytes "2c7240-623933c087403" via proxy
+2026-12-04 15:44:17,869Z INFO HEAD https://engineering.case.edu/sites/default/files/309.mat 2908440 bytes "2c6118-62394c86cfef9" via proxy
+2026-12-04 15:44:18,276Z INFO HEAD https://engineering.case.edu/sites/default/files/312.mat 2904024 bytes "2c4fd8-6239317de72af" via proxy
+2026-12-04 15:44:19,506Z INFO HEAD https://engineering.case.edu/sites/default/files/290.mat 2912832 bytes "2c7240-6239492c4b252" via proxy
+2026-12-04 15:44:19,507Z INFO HEAD https://engineering.case.edu/sites/default/files/316.mat 2895216 bytes "2c2d70-6239322b02b75" via proxy
+2026-12-04 15:44:19,508Z INFO HEAD https://engineering.case.edu/sites/default/files/315.mat 2895216 bytes "2c2d70-6239338a8c5f3" via proxy
+2026-12-04 15:44:19,509Z INFO HEAD https://engineering.case.edu/sites/default/files/289.mat 2908440 bytes "2c6118-6239325ff1c79" via proxy
+2026-12-04 15:44:20,274Z INFO HEAD https://engineering.case.edu/sites/default/files/270.mat 2908440 bytes "2c6118-623931404a6e8" via proxy
+2026-12-04 15:44:20,735Z INFO HEAD https://engineering.case.edu/sites/default/files/271.mat 2908440 bytes "2c6118-62392fd406c5d" via proxy
+2026-12-04 15:44:21,149Z INFO HEAD https://engineering.case.edu/sites/default/files/293.mat 2899632 bytes "2c3eb0-623947cab4610" via proxy
+2026-12-04 15:44:21,150Z INFO HEAD https://engineering.case.edu/sites/default/files/291.mat 2912832 bytes "2c7240-62394a2702e38" via proxy
+2026-12-04 15:44:21,351Z INFO HEAD https://engineering.case.edu/sites/default/files/317.mat 2895216 bytes "2c2d70-623932046f71c" via proxy
+2026-12-04 15:44:21,554Z INFO HEAD https://engineering.case.edu/sites/default/files/318.mat 2912832 bytes "2c7240-62394818ab68f" via proxy
+2026-12-04 15:44:21,764Z INFO HEAD https://engineering.case.edu/sites/default/files/273.mat 2908440 bytes "2c6118-623931c916c66" via proxy
+2026-12-04 15:44:21,963Z INFO HEAD https://engineering.case.edu/sites/default/files/272.mat 2904024 bytes "2c4fd8-6239314b1233e" via proxy
+2026-12-04 15:44:22,987Z INFO HEAD https://engineering.case.edu/sites/default/files/292.mat 2917248 bytes "2c8380-623948d428d62" via proxy
+2026-12-04 15:44:22,993Z INFO DOWNLOAD 161 official files, 688307872 bytes to /home/w-ubuntu/桌面/continual learning/continual_forgetting/数据集/全量公开发布/cwru/raw
+2026-12-04 15:44:23,008Z INFO GET https://engineering.case.edu/sites/default/files/97.mat 0/3903344 bytes via proxy
+2026-12-04 15:44:23,009Z INFO GET https://engineering.case.edu/sites/default/files/98.mat 0/7742720 bytes via proxy
+2026-12-04 15:44:23,010Z INFO GET https://engineering.case.edu/sites/default/files/100.mat 0/7770624 bytes via proxy
+2026-12-04 15:44:23,011Z INFO GET https://engineering.case.edu/sites/default/files/105.mat 0/2910768 bytes via proxy
+2026-12-04 15:44:23,011Z INFO GET https://engineering.case.edu/sites/default/files/130.mat 0/2928192 bytes via proxy
+2026-12-04 15:44:23,012Z INFO GET https://engineering.case.edu/sites/default/files/99.mat 0/15503928 bytes via proxy
+2026-12-04 15:44:23,013Z INFO GET https://engineering.case.edu/sites/default/files/118.mat 0/2942112 bytes via proxy
+2026-12-04 15:44:23,013Z INFO GET https://engineering.case.edu/sites/default/files/144.mat 0/2935152 bytes via proxy
+2026-12-04 15:44:34,734Z INFO PUBLISHED 97.mat 3903344 bytes sha256=16bf48babcf1c7ac224bc1a81cd9eafdb27e42d5cf559761907e067e8eeadf3c via proxy
+2026-12-04 15:44:34,737Z INFO GET https://engineering.case.edu/sites/default/files/156.mat 0/2935152 bytes via proxy
+2026-12-04 15:44:53,359Z INFO PUBLISHED 144.mat 2935152 bytes sha256=f1f51d8c3b66e90fcdd8de15be95c2d4d3e9bac018dbba57f3006e930eec6b22 via proxy
+2026-12-04 15:44:53,363Z INFO GET https://engineering.case.edu/sites/default/files/106.mat 0/2928192 bytes via proxy
+2026-12-04 15:45:15,015Z INFO PUBLISHED 106.mat 2928192 bytes sha256=e5cec7cdd138e6cd1deb9ed8634e5aaa9bc1bd7094ddc075bff606580eb6e883 via proxy
+2026-12-04 15:45:15,017Z INFO GET https://engineering.case.edu/sites/default/files/119.mat 0/2914248 bytes via proxy
+2026-12-04 15:45:29,168Z INFO PUBLISHED 118.mat 2942112 bytes sha256=b00628f8dd8d1d930af77fa465d1e5cdb385fe259489053f91f3680bda7f640e via proxy
+2026-12-04 15:45:29,171Z INFO GET https://engineering.case.edu/sites/default/files/131.mat 0/2938632 bytes via proxy
+2026-12-04 15:45:35,039Z INFO PUBLISHED 130.mat 2928192 bytes sha256=35a095307d0971477049b343a1b5981dde465a58fb7f233ad89b035068c1717d via proxy
+2026-12-04 15:45:35,042Z INFO GET https://engineering.case.edu/sites/default/files/145.mat 0/2924712 bytes via proxy
+2026-12-04 15:45:36,995Z INFO PUBLISHED 131.mat 2938632 bytes sha256=7883f7b83beadc54b2f301767f9145ce07055707182fb0278fdf0a6bb53ce3cb via proxy
+2026-12-04 15:45:36,998Z INFO GET https://engineering.case.edu/sites/default/files/158.mat 0/2928192 bytes via proxy
+2026-12-04 15:45:42,312Z INFO PUBLISHED 105.mat 2910768 bytes sha256=f80b0ea04fd06b372a0eaec7c056543ea37e4bb4727a5b173d2a5bacd2aa9cab via proxy
+2026-12-04 15:45:42,317Z INFO GET https://engineering.case.edu/sites/default/files/107.mat 0/2931672 bytes via proxy
+2026-12-04 15:45:46,739Z INFO PUBLISHED 158.mat 2928192 bytes sha256=9ca1d5954e2ab970d3e8e87d069a1a468151f177071b4b7dc6f9ca1acfd0dfcd via proxy
+2026-12-04 15:45:46,743Z INFO GET https://engineering.case.edu/sites/default/files/120.mat 0/2917752 bytes via proxy
+2026-12-04 15:46:08,954Z INFO PUBLISHED 107.mat 2931672 bytes sha256=111ba8996a115684661a13c913bd74d8029a59294492f88aec7b03e175fdd388 via proxy
+2026-12-04 15:46:08,957Z INFO GET https://engineering.case.edu/sites/default/files/132.mat 0/2914248 bytes via proxy
+2026-12-04 15:46:16,127Z INFO PUBLISHED 120.mat 2917752 bytes sha256=e0b7a584c49af52335ff0904a97d4afcf02d045625c582de63a7c85ce10b489c via proxy
+2026-12-04 15:46:16,130Z INFO GET https://engineering.case.edu/sites/default/files/146.mat 0/2917752 bytes via proxy
+2026-12-04 15:46:16,682Z INFO PUBLISHED 145.mat 2924712 bytes sha256=2ea3b3e021ec0024a6b85573035e4ca76856180c875fed7740a2ee7216ad84a2 via proxy
+2026-12-04 15:46:16,687Z INFO GET https://engineering.case.edu/sites/default/files/159.mat 0/2935152 bytes via proxy
+2026-12-04 15:46:27,616Z INFO PUBLISHED 159.mat 2935152 bytes sha256=a0544e211cda781e06c70a29fbbc34ff871625dd9929917cfb5367b8bc59d236 via proxy
+2026-12-04 15:46:27,619Z INFO GET https://engineering.case.edu/sites/default/files/108.mat 0/2950416 bytes via proxy
+2026-12-04 15:46:29,581Z INFO PUBLISHED 156.mat 2935152 bytes sha256=d6ebef8850c114f136018381f6d3fa1c700073a784fffac72c0c8a3e21a227e3 via proxy
+2026-12-04 15:46:29,586Z INFO GET https://engineering.case.edu/sites/default/files/121.mat 0/2917752 bytes via proxy
+2026-12-04 15:46:36,204Z INFO PUBLISHED 146.mat 2917752 bytes sha256=1be984f637243ce8e0bf801a6a82b0b024abd6d0f71aa9d759330ccc898d7b7b via proxy
+2026-12-04 15:46:36,211Z INFO GET https://engineering.case.edu/sites/default/files/133.mat 0/2942112 bytes via proxy
+2026-12-04 15:46:40,142Z INFO PUBLISHED 108.mat 2950416 bytes sha256=d415f0e65128bfa0b118c2051c988fb0dc6ce3e4c8aa45fdc5ad1d0967462e7d via proxy
+2026-12-04 15:46:40,149Z INFO GET https://engineering.case.edu/sites/default/files/147.mat 0/2935152 bytes via proxy
+2026-12-04 15:46:40,949Z INFO PUBLISHED 121.mat 2917752 bytes sha256=52f686e984ba8e9b04a047a57416271cdb322cee57ee105dce58926a24b966cb via proxy
+2026-12-04 15:46:40,952Z INFO GET https://engineering.case.edu/sites/default/files/160.mat 0/2931672 bytes via proxy
+2026-12-04 15:46:44,020Z INFO PUBLISHED 133.mat 2942112 bytes sha256=53f076cb0d905cf46bffaee7736abce8224ffed777deed03c0c863d762a90c71 via proxy
+2026-12-04 15:46:44,024Z INFO GET https://engineering.case.edu/sites/default/files/169.mat 0/2924712 bytes via proxy
+2026-12-04 15:46:44,455Z INFO PUBLISHED 119.mat 2914248 bytes sha256=bc72d9df7668219e004a0f711232b23ec0aed393eb9bd8f9f5483426f6b51330 via proxy
+2026-12-04 15:46:44,461Z INFO GET https://engineering.case.edu/sites/default/files/185.mat 0/2924712 bytes via proxy
+2026-12-04 15:46:47,837Z INFO PUBLISHED 132.mat 2914248 bytes sha256=17a69ed5d2270b42532e678e35bbe2fa04a2cc413cf2bf9e88c7692de8662d18 via proxy
+2026-12-04 15:46:47,845Z INFO GET https://engineering.case.edu/sites/default/files/197.mat 0/2924712 bytes via proxy
+2026-12-04 15:46:50,607Z INFO PUBLISHED 169.mat 2924712 bytes sha256=f5448673725c4ea2735fe7d3fe4b16ad82b217eac6b62c4bf351c4549b0a5229 via proxy
+2026-12-04 15:46:50,610Z INFO GET https://engineering.case.edu/sites/default/files/170.mat 0/2924712 bytes via proxy
+2026-12-04 15:46:57,521Z INFO PUBLISHED 170.mat 2924712 bytes sha256=bcb73a5208b67265468232a2e342f53719850901671d0ee28494f3af97621f46 via proxy
+2026-12-04 15:46:57,525Z INFO GET https://engineering.case.edu/sites/default/files/186.mat 0/2931672 bytes via proxy
+2026-12-04 15:47:00,162Z INFO PUBLISHED 185.mat 2924712 bytes sha256=5bea2c60f177215ba3ec4ae287faf745d7e14aed1a12efe9e37b27c27044bafc via proxy
+2026-12-04 15:47:00,165Z INFO GET https://engineering.case.edu/sites/default/files/198.mat 0/2931672 bytes via proxy
+2026-12-04 15:47:04,282Z INFO PUBLISHED 147.mat 2935152 bytes sha256=cb8a4440866359a664200b5cf774c567accdbf12a56a4854d137a4638cfe43fb via proxy
+2026-12-04 15:47:04,285Z INFO GET https://engineering.case.edu/sites/default/files/171.mat 0/2924712 bytes via proxy
+2026-12-04 15:47:16,629Z INFO PUBLISHED 171.mat 2924712 bytes sha256=63d0fdc1a68e64610ddfaf56a9c224d6137ab7b5c0d318eea1d542b9e5ffc029 via proxy
+2026-12-04 15:47:16,632Z INFO GET https://engineering.case.edu/sites/default/files/187.mat 0/2928192 bytes via proxy
+2026-12-04 15:47:37,015Z INFO PUBLISHED 100.mat 7770624 bytes sha256=88a5990cb541320e91505a1d72139e1993500ffe6e292a451011667f4138ca78 via proxy
+2026-12-04 15:47:37,018Z INFO GET https://engineering.case.edu/sites/default/files/199.mat 0/2924712 bytes via proxy
+2026-12-04 15:47:42,282Z INFO PUBLISHED 197.mat 2924712 bytes sha256=fa571b47cd942f9514a920b403fb7c053cd442bb2963a360a96d0f61432f03e9 via proxy
+2026-12-04 15:47:42,288Z INFO GET https://engineering.case.edu/sites/default/files/172.mat 0/2921232 bytes via proxy
+2026-12-04 15:47:47,510Z INFO PUBLISHED 160.mat 2931672 bytes sha256=e3385b0ba00274a35405205622b9513cbd0b2a3e62116d50adf477a1def0e8d2 via proxy
+2026-12-04 15:47:47,512Z INFO GET https://engineering.case.edu/sites/default/files/188.mat 0/2931672 bytes via proxy
+2026-12-04 15:47:57,063Z INFO PUBLISHED 187.mat 2928192 bytes sha256=0f1338cce89beb5c8d8e5e154579bc576354e7c7d1617ebd1759662c6f3100b2 via proxy
+2026-12-04 15:47:57,069Z INFO GET https://engineering.case.edu/sites/default/files/200.mat 0/2928192 bytes via proxy
+2026-12-04 15:48:06,008Z INFO PUBLISHED 186.mat 2931672 bytes sha256=1b3b6f3ad38e891feaa8026fe957b34f62f9082785089cc74f6878acdfe88ec5 via proxy
+2026-12-04 15:48:06,019Z INFO GET https://engineering.case.edu/sites/default/files/209.mat 0/2931672 bytes via proxy
+2026-12-04 15:48:36,172Z INFO PUBLISHED 188.mat 2931672 bytes sha256=1981614324d653c2522bea68fd4fd87e337495b117d12596db67abd1e10e7443 via proxy
+2026-12-04 15:48:36,178Z INFO GET https://engineering.case.edu/sites/default/files/222.mat 0/2928192 bytes via proxy
+2026-12-04 15:48:48,243Z INFO PUBLISHED 172.mat 2921232 bytes sha256=f75170ceef70d5da475671de0d2e52a0acd9b3883ad422b6deaf2907d888ba24 via proxy
+2026-12-04 15:48:48,249Z INFO GET https://engineering.case.edu/sites/default/files/234.mat 0/2938632 bytes via proxy
+2026-12-04 15:49:24,289Z INFO PUBLISHED 198.mat 2931672 bytes sha256=dbd58e4585ca8f8332c708b15936987ec0990ca701359fd2483dae2719df5b49 via proxy
+2026-12-04 15:49:24,296Z INFO GET https://engineering.case.edu/sites/default/files/246.mat 0/2921232 bytes via proxy
+2026-12-04 15:49:40,743Z INFO PUBLISHED 200.mat 2928192 bytes sha256=2526483d2701220a700df8e6c9db0c527641b0887225907f4096610dd7120f4b via proxy
+2026-12-04 15:49:40,750Z INFO GET https://engineering.case.edu/sites/default/files/258.mat 0/2924712 bytes via proxy
+2026-12-04 15:49:47,540Z INFO PUBLISHED 199.mat 2924712 bytes sha256=ca4e6407fdb68845a6973da6028477911a62d018580063749fe956441be95cf2 via proxy
+2026-12-04 15:49:47,545Z INFO GET https://engineering.case.edu/sites/default/files/210.mat 0/2917752 bytes via proxy
+2026-12-04 15:50:11,469Z INFO PUBLISHED 210.mat 2917752 bytes sha256=596692397e77e129a00f7b7a61c4c3ffd6c7a59979b89039e7f70a7431cce1c7 via proxy
+2026-12-04 15:50:11,472Z INFO GET https://engineering.case.edu/sites/default/files/223.mat 0/2921232 bytes via proxy
+2026-12-04 15:50:32,986Z INFO PUBLISHED 98.mat 7742720 bytes sha256=37e6612c05e65c415dcfa2ab27a3fda648a5863160fa898b884a14743044e045 via proxy
+2026-12-04 15:50:33,006Z INFO GET https://engineering.case.edu/sites/default/files/235.mat 0/2928192 bytes via proxy
+2026-12-04 15:50:51,546Z INFO PUBLISHED 209.mat 2931672 bytes sha256=9f723d6d9d2eba714c6dc50f99321dffa73d8b1e4d3605675b2c2251511eff80 via proxy
+2026-12-04 15:50:51,550Z INFO GET https://engineering.case.edu/sites/default/files/247.mat 0/2928192 bytes via proxy
+2026-12-04 15:51:20,020Z INFO PUBLISHED 234.mat 2938632 bytes sha256=ebcbdb96612e8085bbdbf81f0e5e8e8a8d1a693d1ec559c4894f7792771aa9b2 via proxy
+2026-12-04 15:51:20,027Z INFO GET https://engineering.case.edu/sites/default/files/259.mat 0/2938632 bytes via proxy
+2026-12-04 15:51:21,730Z INFO PUBLISHED 246.mat 2921232 bytes sha256=9e02c5e5785f51cc9a60bf31ccb14e6869ff7d452e4aedefa325aa8a6d9da4e9 via proxy
+2026-12-04 15:51:21,734Z INFO GET https://engineering.case.edu/sites/default/files/211.mat 0/2924712 bytes via proxy
+2026-12-04 15:51:29,718Z INFO PUBLISHED 259.mat 2938632 bytes sha256=7d9f99e3a85d10d9c9548d09a2990f5dd35dd8a634d2f71ac1192a03ffadf1f2 via proxy
+2026-12-04 15:51:29,722Z INFO GET https://engineering.case.edu/sites/default/files/224.mat 0/2931672 bytes via proxy
+2026-12-04 15:51:44,030Z INFO PUBLISHED 222.mat 2928192 bytes sha256=fcc0ee740fa123b1f4683f555458891719efb2857afd9fdee63e8fde0ed14469 via proxy
+2026-12-04 15:51:44,033Z INFO GET https://engineering.case.edu/sites/default/files/236.mat 0/2935152 bytes via proxy
+2026-12-04 15:51:56,094Z INFO PUBLISHED 224.mat 2931672 bytes sha256=8a16894c2ff4d6bcdb9f4c345c0d5f13737b3bd6d15015d6b566c86e7a3ee7b7 via proxy
+2026-12-04 15:51:56,098Z INFO GET https://engineering.case.edu/sites/default/files/248.mat 0/2935152 bytes via proxy
+2026-12-04 15:51:57,452Z INFO PUBLISHED 258.mat 2924712 bytes sha256=0b9c84acca45c3ee6ecbd697eb186a903293809625fda231a18da8c588e34383 via proxy
+2026-12-04 15:51:58,315Z INFO GET https://engineering.case.edu/sites/default/files/260.mat 0/2945592 bytes via proxy
+2026-12-04 15:51:58,644Z INFO PUBLISHED 223.mat 2921232 bytes sha256=7287410fd2217e3b332c5ab4732a68963be046d7d17bd40efa41cabe6a0514e5 via proxy
+2026-12-04 15:51:58,647Z INFO GET https://engineering.case.edu/sites/default/files/212.mat 0/2928192 bytes via proxy
+2026-12-04 15:52:18,083Z INFO PUBLISHED 260.mat 2945592 bytes sha256=75b92225df9bdc8053809d9732fec4a5eac27e770bb78f9796998f8b7f6a15df via proxy
+2026-12-04 15:52:18,085Z INFO GET https://engineering.case.edu/sites/default/files/225.mat 0/2931672 bytes via proxy
+2026-12-04 15:52:26,040Z INFO PUBLISHED 248.mat 2935152 bytes sha256=d3418e8f9884493548bdddb5406f84a4fd0e73ec153b8f3dfd4633525685ff10 via proxy
+2026-12-04 15:52:26,044Z INFO GET https://engineering.case.edu/sites/default/files/237.mat 0/2928192 bytes via proxy
+2026-12-04 15:52:46,895Z INFO PUBLISHED 225.mat 2931672 bytes sha256=ece92fa141af03473fdfca80d00d9112472a20340224514e79979c6ddc97a6cf via proxy
+2026-12-04 15:52:46,902Z INFO GET https://engineering.case.edu/sites/default/files/249.mat 0/2931672 bytes via proxy
+2026-12-04 15:53:02,066Z INFO PUBLISHED 249.mat 2931672 bytes sha256=2468c6faf7d93483ffba1f2a10b17820f024d5a34037256e7ee38dfde541e974 via proxy
+2026-12-04 15:53:02,071Z INFO GET https://engineering.case.edu/sites/default/files/261.mat 0/2921232 bytes via proxy
+2026-12-04 15:53:12,656Z INFO PUBLISHED 235.mat 2928192 bytes sha256=667e4bf1f213f92d10dca71d494ad002d8fd22bfd8004b31a4c71ccf0d764b66 via proxy
+2026-12-04 15:53:12,659Z INFO GET https://engineering.case.edu/sites/default/files/3001.mat 0/966608 bytes via proxy
+2026-12-04 15:53:13,265Z INFO PUBLISHED 247.mat 2928192 bytes sha256=83ed7f952bd0e1c412ca490e1757a36c4f91ffdef75ce359daaeec4a5b0466fa via proxy
+2026-12-04 15:53:13,272Z INFO GET https://engineering.case.edu/sites/default/files/3005.mat 0/966608 bytes via proxy
+2026-12-04 15:53:22,677Z INFO PUBLISHED 211.mat 2924712 bytes sha256=8296a02ee489c2d16cbd9fc278ca2e29b22475cec70ebe840558c78b6b743dc1 via proxy
+2026-12-04 15:53:22,682Z INFO GET https://engineering.case.edu/sites/default/files/3002.mat 0/971008 bytes via proxy
+2026-12-04 15:53:27,729Z INFO PUBLISHED 3001.mat 966608 bytes sha256=2e7400f922b75888dbee1fc3ab8c7cd770822127aa97353b7b622de103e79d46 via proxy
+2026-12-04 15:53:27,740Z INFO GET https://engineering.case.edu/sites/default/files/3006.mat 0/971008 bytes via proxy
+2026-12-04 15:53:33,282Z INFO PUBLISHED 3002.mat 971008 bytes sha256=13556b993e01d95a48c6693f592bbea4da2252c99eb94d2f4a0961d8b3af033a via proxy
+2026-12-04 15:53:33,286Z INFO GET https://engineering.case.edu/sites/default/files/3003.mat 0/971008 bytes via proxy
+2026-12-04 15:53:36,422Z INFO PUBLISHED 3005.mat 966608 bytes sha256=37f3f8e0268a9cd7df8ff5e15e326be06ab099b2291a2282041d01bb89a7c924 via proxy
+2026-12-04 15:53:36,460Z INFO GET https://engineering.case.edu/sites/default/files/3007.mat 0/968072 bytes via proxy
+2026-12-04 15:53:37,995Z INFO PUBLISHED 3006.mat 971008 bytes sha256=b642c57602deaeecfa33291d9179a2d2c2d997e0c23b44598a3cdecb9533d3f1 via proxy
+2026-12-04 15:53:37,997Z INFO GET https://engineering.case.edu/sites/default/files/3004.mat 0/972480 bytes via proxy
+2026-12-04 15:53:57,252Z INFO PUBLISHED 3007.mat 968072 bytes sha256=9b1ce8c46b4df3c3a8ab5f18a3fceaa78b0c17904716abc1bf6066c7235a226c via proxy
+2026-12-04 15:53:57,262Z INFO GET https://engineering.case.edu/sites/default/files/3008.mat 0/968072 bytes via proxy
+2026-12-04 15:54:03,373Z INFO PUBLISHED 236.mat 2935152 bytes sha256=c411d6d9826cba8073430555dc833e05fcbe4c38535f3eb7f03c525ea6797589 via proxy
+2026-12-04 15:54:03,377Z INFO GET https://engineering.case.edu/sites/default/files/109.mat 0/3903344 bytes via proxy
+2026-12-04 15:54:03,378Z INFO PUBLISHED 3003.mat 971008 bytes sha256=ef7ebceaee0a1da63c6da18f227e3582d6c626dbce2d84a06674872645cb8272 via proxy
+2026-12-04 15:54:03,381Z INFO GET https://engineering.case.edu/sites/default/files/122.mat 0/3916160 bytes via proxy
+2026-12-04 15:54:04,786Z INFO PUBLISHED 3008.mat 968072 bytes sha256=ac958f7b5a1c00469849e6104a1869d75231cddd0742a39d36475fce589ee475 via proxy
+2026-12-04 15:54:04,794Z INFO GET https://engineering.case.edu/sites/default/files/135.mat 0/3896944 bytes via proxy
+2026-12-04 15:54:08,799Z INFO PUBLISHED 3004.mat 972480 bytes sha256=5c0a940bcef2b4850c826f3480f493ea69c68a09b79a70e79c7fa5cb39020c32 via proxy
+2026-12-04 15:54:08,809Z INFO GET https://engineering.case.edu/sites/default/files/148.mat 0/1993968 bytes via proxy
+2026-12-04 15:54:25,467Z INFO PUBLISHED 135.mat 3896944 bytes sha256=5a1c3ceec1f2b58af9e01051e425aa9d31dd018f58a8d31cda25bbdb1ac6dca9 via proxy
+2026-12-04 15:54:25,469Z INFO GET https://engineering.case.edu/sites/default/files/161.mat 0/2079840 bytes via proxy
+2026-12-04 15:55:08,497Z INFO PUBLISHED 212.mat 2928192 bytes sha256=bfe13761f545a26b217db897a12d27e16fec74306aa86ade8dbdc8ebe587c253 via proxy
+2026-12-04 15:55:08,510Z INFO GET https://engineering.case.edu/sites/default/files/110.mat 0/7779920 bytes via proxy
+2026-12-04 15:55:28,587Z INFO PUBLISHED 99.mat 15503928 bytes sha256=4b97e6b5361f45efb6951dc3b1aebcdb3b89cb69d0f96d6f5c297dd9f45eee75 via proxy
+2026-12-04 15:55:28,590Z INFO GET https://engineering.case.edu/sites/default/files/123.mat 0/7798480 bytes via proxy
+2026-12-04 15:55:31,070Z INFO PUBLISHED 148.mat 1993968 bytes sha256=917d93670a6de924298c8e393d079495bfb2f8d6dd3ade60871b1aede9f9bef4 via proxy
+2026-12-04 15:55:31,078Z INFO GET https://engineering.case.edu/sites/default/files/136.mat 0/7789200 bytes via proxy
+2026-12-04 15:55:42,604Z INFO PUBLISHED 109.mat 3903344 bytes sha256=daddef5f784879becdf8fefbe2453f11c3cfc8d061a2a671da2f546d1bb48460 via proxy
+2026-12-04 15:55:42,609Z INFO GET https://engineering.case.edu/sites/default/files/149.mat 0/7761344 bytes via proxy
+2026-12-04 15:55:48,526Z INFO PUBLISHED 261.mat 2921232 bytes sha256=d89e31d7ba9f08e183e9acdea10f814a89837e38e6762a7dde4d871a976437a1 via proxy
+2026-12-04 15:55:48,533Z INFO GET https://engineering.case.edu/sites/default/files/162.mat 0/7724208 bytes via proxy
+2026-12-04 15:55:49,541Z INFO PUBLISHED 161.mat 2079840 bytes sha256=bd426b6fb9501b5d29de17dd85a1e31b06031c4b018b5bb6ce1ec87895d60ce2 via proxy
+2026-12-04 15:55:49,549Z INFO GET https://engineering.case.edu/sites/default/files/111.mat 0/7770624 bytes via proxy
+2026-12-04 15:55:50,113Z INFO PUBLISHED 237.mat 2928192 bytes sha256=233d1edb2daa963658369119e389e30f02aca551dd7bb028ab33e7ba63edfd20 via proxy
+2026-12-04 15:55:50,119Z INFO GET https://engineering.case.edu/sites/default/files/124.mat 0/7789200 bytes via proxy
+2026-12-04 15:56:29,228Z INFO PUBLISHED 110.mat 7779920 bytes sha256=9e2bc579af6f4e6d9d26bf63b7ed84ecba7775740d56a3737cc8f04f73c22d1a via proxy
+2026-12-04 15:56:29,231Z INFO GET https://engineering.case.edu/sites/default/files/137.mat 0/7789200 bytes via proxy
+2026-12-04 15:56:41,134Z INFO PUBLISHED 136.mat 7789200 bytes sha256=37f259eebbc92afa8bd1b445d02af14e83608a48cd7a3cf5c323515ddc2d0f24 via proxy
+2026-12-04 15:56:41,137Z INFO GET https://engineering.case.edu/sites/default/files/150.mat 0/7770624 bytes via proxy
+2026-12-04 15:56:46,987Z INFO PUBLISHED 122.mat 3916160 bytes sha256=f392129bf3b43360b964d4e5b3479d0797d1647af8359934b0f56b9abab4739a via proxy
+2026-12-04 15:56:46,993Z INFO GET https://engineering.case.edu/sites/default/files/163.mat 0/7733504 bytes via proxy
+2026-12-04 15:58:23,354Z WARNING 123.mat via proxy attempt 1: Short body: 6446808/7798480; keeping partial
+2026-12-04 15:58:24,354Z INFO GET https://engineering.case.edu/sites/default/files/123.mat 6446808/7798480 bytes via direct
+2026-12-04 15:58:28,437Z INFO PUBLISHED 163.mat 7733504 bytes sha256=77e38a8b8e67d82012700607d47e79718dd039f230853e8652a21778b1d2e374 via proxy
+2026-12-04 15:58:28,440Z INFO GET https://engineering.case.edu/sites/default/files/112.mat 0/7770624 bytes via proxy
+2026-12-04 15:59:09,549Z INFO PUBLISHED 137.mat 7789200 bytes sha256=a81b621153e426aa32848be8157c42bcd81065a28ac7655a9a6597f3889fa3ef via proxy
+2026-12-04 15:59:09,560Z INFO GET https://engineering.case.edu/sites/default/files/125.mat 0/7817056 bytes via proxy
+2026-12-04 15:59:17,969Z INFO PUBLISHED 112.mat 7770624 bytes sha256=1775db11999f268c6ccf04b3ee19857f90a3636f4a582f1abd9a627f991e72d4 via proxy
+2026-12-04 15:59:17,972Z INFO GET https://engineering.case.edu/sites/default/files/138.mat 0/7807760 bytes via proxy
+2026-12-04 15:59:31,744Z INFO PUBLISHED 124.mat 7789200 bytes sha256=88719243f1b7dbe795c108acaf67ca0115c51517ac35a3fe3460eb07917b2a9a via proxy
+2026-12-04 15:59:31,746Z INFO GET https://engineering.case.edu/sites/default/files/151.mat 0/7779920 bytes via proxy
+2026-12-04 16:00:19,494Z INFO PUBLISHED 150.mat 7770624 bytes sha256=7dcfad2d179ad9272704e0cdf9f118452ebdf4e6ba73c571f9ffd7ae71272bc2 via proxy
+2026-12-04 16:00:19,514Z INFO GET https://engineering.case.edu/sites/default/files/164.mat 0/7752064 bytes via proxy
+2026-12-04 16:01:13,118Z WARNING 151.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:01:13,181Z WARNING 123.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:01:13,699Z WARNING 111.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:01:13,700Z WARNING 149.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:01:13,840Z WARNING 164.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:01:13,907Z WARNING 162.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:01:14,065Z WARNING 125.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:01:14,084Z WARNING 138.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:01:14,146Z INFO GET https://engineering.case.edu/sites/default/files/151.mat 2719278/7779920 bytes via direct
+2026-12-04 16:01:14,699Z INFO GET https://engineering.case.edu/sites/default/files/111.mat 6077998/7770624 bytes via direct
+2026-12-04 16:01:14,700Z INFO GET https://engineering.case.edu/sites/default/files/149.mat 7748728/7761344 bytes via direct
+2026-12-04 16:01:14,840Z INFO GET https://engineering.case.edu/sites/default/files/164.mat 1080771/7752064 bytes via direct
+2026-12-04 16:01:14,908Z INFO GET https://engineering.case.edu/sites/default/files/162.mat 7444525/7724208 bytes via direct
+2026-12-04 16:01:15,065Z INFO GET https://engineering.case.edu/sites/default/files/125.mat 7077422/7817056 bytes via direct
+2026-12-04 16:01:15,084Z INFO GET https://engineering.case.edu/sites/default/files/138.mat 4161069/7807760 bytes via direct
+2026-12-04 16:01:15,182Z INFO GET https://engineering.case.edu/sites/default/files/123.mat 7249099/7798480 bytes via proxy
+2026-12-04 16:01:19,468Z INFO PUBLISHED 149.mat 7761344 bytes sha256=6b94cdfeedfbd21c58e201c33f6d9af9f2eb9692445dbf6910b3755efc6e15c9 via direct
+2026-12-04 16:01:19,470Z INFO GET https://engineering.case.edu/sites/default/files/174.mat 0/1020944 bytes via proxy
+2026-12-04 16:01:22,175Z INFO PUBLISHED 123.mat 7798480 bytes sha256=a1932ec4bad2460238088ca523fdcec6498e562e91f86255863d3987d9fcd558 via proxy
+2026-12-04 16:01:22,178Z INFO GET https://engineering.case.edu/sites/default/files/189.mat 0/3986672 bytes via proxy
+2026-12-04 16:01:25,815Z INFO PUBLISHED 174.mat 1020944 bytes sha256=ca7113a900d9217aa5632e0dad4f8791caed4d314321daa011719e1bc99f3026 via proxy
+2026-12-04 16:01:25,825Z INFO GET https://engineering.case.edu/sites/default/files/201.mat 0/3922576 bytes via proxy
+2026-12-04 16:01:57,725Z WARNING 162.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:01:59,726Z INFO GET https://engineering.case.edu/sites/default/files/162.mat 7464688/7724208 bytes via proxy
+2026-12-04 16:02:02,573Z INFO PUBLISHED 162.mat 7724208 bytes sha256=c61dfb2600ac9cbadea425d45c72025ed7432a1b99f1989c6870b714d8fd92c9 via proxy
+2026-12-04 16:02:02,576Z INFO GET https://engineering.case.edu/sites/default/files/175.mat 0/17849704 bytes via proxy
+2026-12-04 16:02:11,984Z WARNING 138.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:02:13,985Z INFO GET https://engineering.case.edu/sites/default/files/138.mat 4209695/7807760 bytes via proxy
+2026-12-04 16:02:18,188Z WARNING 125.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:02:20,189Z INFO GET https://engineering.case.edu/sites/default/files/125.mat 7142433/7817056 bytes via proxy
+2026-12-04 16:02:43,828Z INFO PUBLISHED 138.mat 7807760 bytes sha256=b43eeb67badeb129047ddd3658bf673815dc4bd445facb4217eb04653bb2e11d via proxy
+2026-12-04 16:02:43,831Z INFO GET https://engineering.case.edu/sites/default/files/190.mat 0/7779920 bytes via proxy
+2026-12-04 16:02:53,558Z INFO PUBLISHED 189.mat 3986672 bytes sha256=6fd84310f781e1ab54a9a746b8626c73a863f2b02cea4c86229ca2444cb20a9a via proxy
+2026-12-04 16:02:53,562Z INFO GET https://engineering.case.edu/sites/default/files/202.mat 0/7752064 bytes via proxy
+2026-12-04 16:03:19,138Z INFO PUBLISHED 125.mat 7817056 bytes sha256=2607d0c291ed9a6138aed3eed7015e133f1cf866ac5cdf2251921f08d058f362 via proxy
+2026-12-04 16:03:19,141Z INFO GET https://engineering.case.edu/sites/default/files/176.mat 0/7807760 bytes via proxy
+2026-12-04 16:03:34,506Z WARNING 151.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:03:36,506Z INFO GET https://engineering.case.edu/sites/default/files/151.mat 3210273/7779920 bytes via proxy
+2026-12-04 16:03:44,132Z INFO PUBLISHED 151.mat 7779920 bytes sha256=e0339d60f58930fe419981f412965b8bd597aabe7a7b03dac0aa2f0459235496 via proxy
+2026-12-04 16:03:44,135Z INFO GET https://engineering.case.edu/sites/default/files/191.mat 0/7798480 bytes via proxy
+2026-12-04 16:04:09,709Z WARNING 164.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:04:11,709Z INFO GET https://engineering.case.edu/sites/default/files/164.mat 1670069/7752064 bytes via proxy
+2026-12-04 16:04:14,757Z INFO PUBLISHED 201.mat 3922576 bytes sha256=6c27615a61f19f05f65cf2cc2aa4bca5bda051c9d93a708d0ee8baf5138834fa via proxy
+2026-12-04 16:04:14,761Z INFO GET https://engineering.case.edu/sites/default/files/203.mat 0/7789200 bytes via proxy
+2026-12-04 16:04:34,216Z INFO PUBLISHED 164.mat 7752064 bytes sha256=baf59b7f7052bde9c64af8e83a8453ae3f207029f790efd45556e112c673be7a via proxy
+2026-12-04 16:04:34,218Z INFO GET https://engineering.case.edu/sites/default/files/177.mat 0/7761344 bytes via proxy
+2026-12-04 16:04:53,794Z WARNING 175.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:04:54,794Z INFO GET https://engineering.case.edu/sites/default/files/175.mat 1211947/17849704 bytes via direct
+2026-12-04 16:05:49,805Z WARNING 203.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:05:50,806Z INFO GET https://engineering.case.edu/sites/default/files/203.mat 1867322/7789200 bytes via direct
+2026-12-04 16:06:39,372Z WARNING 111.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:06:41,372Z INFO GET https://engineering.case.edu/sites/default/files/111.mat 7224352/7770624 bytes via proxy
+2026-12-04 16:06:49,899Z INFO PUBLISHED 176.mat 7807760 bytes sha256=569c7b292018e7e88cf4b375b091433c7566b9503545188979e93f6428427247 via proxy
+2026-12-04 16:06:49,902Z INFO GET https://engineering.case.edu/sites/default/files/192.mat 0/7789200 bytes via proxy
+2026-12-04 16:06:51,945Z INFO PUBLISHED 111.mat 7770624 bytes sha256=a2e64a397a990efb91ba55252a84796f755bda3eb097c4b47cc0730a08dab309 via proxy
+2026-12-04 16:06:51,948Z INFO GET https://engineering.case.edu/sites/default/files/204.mat 0/7817056 bytes via proxy
+2026-12-04 16:09:34,361Z WARNING 203.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:09:36,362Z INFO GET https://engineering.case.edu/sites/default/files/203.mat 2554925/7789200 bytes via proxy
+2026-12-04 16:09:38,402Z WARNING 175.mat via direct attempt 2: The read operation timed out
+2026-12-04 16:09:40,403Z INFO GET https://engineering.case.edu/sites/default/files/175.mat 2423343/17849704 bytes via proxy
+2026-12-04 16:10:11,824Z WARNING 192.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:10:12,824Z INFO GET https://engineering.case.edu/sites/default/files/192.mat 7159353/7789200 bytes via direct
+2026-12-04 16:11:52,498Z INFO PUBLISHED 190.mat 7779920 bytes sha256=ae5fb00ce1eeefa5e21013197b186c0496f52820bdff00b385c58dfcb64a5b2f via proxy
+2026-12-04 16:11:52,526Z INFO GET https://engineering.case.edu/sites/default/files/213.mat 0/3909760 bytes via proxy
+2026-12-04 16:12:15,854Z INFO PUBLISHED 192.mat 7789200 bytes sha256=099b7f3399d0ea81aedfab20667a9517059441c10f2a9d52130687cc9643e2c7 via direct
+2026-12-04 16:12:15,857Z INFO GET https://engineering.case.edu/sites/default/files/226.mat 0/3903344 bytes via proxy
+2026-12-04 16:13:08,365Z WARNING 202.mat via proxy attempt 1: The read operation timed out
+2026-12-04 16:13:09,365Z INFO GET https://engineering.case.edu/sites/default/files/202.mat 6351545/7752064 bytes via direct
+2026-12-04 16:13:28,117Z INFO PUBLISHED 177.mat 7761344 bytes sha256=5cffc5aa2b1e5cc65a97ebcfaa369b886ad8db8b8840e0e0095e97b8b9be4c16 via proxy
+2026-12-04 16:13:28,120Z INFO GET https://engineering.case.edu/sites/default/files/238.mat 0/3941808 bytes via proxy
+2026-12-04 16:13:35,855Z INFO PUBLISHED 191.mat 7798480 bytes sha256=bb39df077745821a3917e432ab1bc2f5d7c4e01a6e2338d1271b6994ec68dc7f via proxy
+2026-12-04 16:13:35,858Z INFO GET https://engineering.case.edu/sites/default/files/250.mat 0/2058944 bytes via proxy
+2026-12-04 16:13:50,071Z WARNING 203.mat via proxy attempt 3: The read operation timed out
+2026-12-04 16:13:51,107Z INFO PUBLISHED 204.mat 7817056 bytes sha256=f3b1736698a580c2ea44cce78045833a9e76476d9153da8af5275c2e30e38a10 via proxy
+2026-12-04 16:13:51,110Z INFO GET https://engineering.case.edu/sites/default/files/262.mat 0/2089120 bytes via proxy
+2026-12-04 16:13:54,071Z INFO GET https://engineering.case.edu/sites/default/files/203.mat 6388256/7789200 bytes via direct
+2026-12-04 16:14:09,940Z INFO PUBLISHED 250.mat 2058944 bytes sha256=0c4a4f6eab7745dac244a118aed50b7a2c57f95759aa91ed2f2428fb8b2c538d via proxy
+2026-12-04 16:14:09,946Z INFO GET https://engineering.case.edu/sites/default/files/214.mat 0/7761344 bytes via proxy
+2026-12-04 16:14:22,840Z INFO PUBLISHED 214.mat 7761344 bytes sha256=a8fe29f358b7f9c140f38e0cd7fbafdd7441c44e30a5b704ecb9be64cbb841ed via proxy
+2026-12-04 16:14:22,842Z INFO GET https://engineering.case.edu/sites/default/files/227.mat 0/7789200 bytes via proxy
+2026-12-04 16:14:42,266Z INFO PUBLISHED 226.mat 3903344 bytes sha256=fc78f08085760f2e17bcf7efe486b3a278e108093cd184acf278daecad6765e4 via proxy
+2026-12-04 16:14:42,269Z INFO GET https://engineering.case.edu/sites/default/files/239.mat 0/7826336 bytes via proxy
+2026-12-04 16:14:55,793Z INFO PUBLISHED 262.mat 2089120 bytes sha256=aacd79e77bc712768ed7062e6c893257e2f8daf95ef0da40a80532d657c5d461 via proxy
+2026-12-04 16:14:55,800Z INFO GET https://engineering.case.edu/sites/default/files/251.mat 0/7835616 bytes via proxy
+2026-12-04 16:14:58,749Z WARNING 203.mat via direct attempt 4: The read operation timed out
+2026-12-04 16:15:06,749Z INFO GET https://engineering.case.edu/sites/default/files/203.mat 6518803/7789200 bytes via proxy
+2026-12-04 16:15:15,198Z INFO PUBLISHED 203.mat 7789200 bytes sha256=3cad2848f4c96cde04fc06ca0f541ad663298ecb50eb7fc74e25b72ab29e1c5a via proxy
+2026-12-04 16:15:15,202Z INFO GET https://engineering.case.edu/sites/default/files/263.mat 0/7779920 bytes via proxy
+2026-12-04 16:15:29,846Z INFO PUBLISHED 263.mat 7779920 bytes sha256=7f9b92bb538bbddadc0a000dec739dc814e329a5a5183f4dabe30bf13b3f57ad via proxy
+2026-12-04 16:15:29,848Z INFO GET https://engineering.case.edu/sites/default/files/215.mat 0/7863472 bytes via proxy
+2026-12-04 16:15:42,848Z INFO PUBLISHED 213.mat 3909760 bytes sha256=6afb81f36a9efcdd370a52166d71c13cb42278c7de22752c81d4b2a22fa133f0 via proxy
+2026-12-04 16:15:42,851Z INFO GET https://engineering.case.edu/sites/default/files/228.mat 0/7798480 bytes via proxy
+2026-12-04 16:15:45,398Z INFO PUBLISHED 215.mat 7863472 bytes sha256=1e3d65088782a29aa70004896db4b9836499dd12edd3c58fb496f4befca6f746 via proxy
+2026-12-04 16:15:45,400Z INFO GET https://engineering.case.edu/sites/default/files/240.mat 0/7807760 bytes via proxy
+2026-12-04 16:16:28,465Z INFO PUBLISHED 238.mat 3941808 bytes sha256=63209a4057f199beb42beedf5b4481987fdb3ac746c46777dd385d689bc481df via proxy
+2026-12-04 16:16:28,468Z INFO GET https://engineering.case.edu/sites/default/files/252.mat 0/7798480 bytes via proxy
+2026-12-04 16:16:56,975Z INFO PUBLISHED 239.mat 7826336 bytes sha256=4ba7dc55258359577a68f6de5c0ff6675776d2b2c30d691dd4d71640e34834af via proxy
+2026-12-04 16:16:56,978Z INFO GET https://engineering.case.edu/sites/default/files/264.mat 0/7789200 bytes via proxy
+2026-12-04 16:16:58,980Z INFO PUBLISHED 251.mat 7835616 bytes sha256=5d88b77ea2d24a5f9ee1c9cb52a85fcb8b925c81534f2c1021cde21c1b3bc53b via proxy
+2026-12-04 16:16:58,983Z INFO GET https://engineering.case.edu/sites/default/files/217.mat 0/15689680 bytes via proxy
+2026-12-04 16:17:15,395Z INFO PUBLISHED 202.mat 7752064 bytes sha256=16f1a7eadbd6703a7a1ab1a32f8d7b97b6b85c1b31b1e760c123a9e175d8ae63 via direct
+2026-12-04 16:17:15,399Z INFO GET https://engineering.case.edu/sites/default/files/229.mat 0/7789200 bytes via proxy
+2026-12-04 16:17:54,016Z INFO PUBLISHED 229.mat 7789200 bytes sha256=4fc20e3eeef375dc1a8ac577f04b4b0e0fa9e319ec51a61f7a02e756b0069499 via proxy
+2026-12-04 16:17:54,019Z INFO GET https://engineering.case.edu/sites/default/files/241.mat 0/7826336 bytes via proxy
+2026-12-04 16:18:13,097Z INFO PUBLISHED 227.mat 7789200 bytes sha256=c5c7aa64243ecd1428999aae4be29ba5d4de9235fee9731352c6cce7de604675 via proxy
+2026-12-04 16:18:13,123Z INFO GET https://engineering.case.edu/sites/default/files/253.mat 0/7752064 bytes via proxy
+2026-12-04 16:19:04,320Z INFO PUBLISHED 264.mat 7789200 bytes sha256=0a2c21b416386a7d7f7e69ca4b863172359eeca37276d092ffb2e72377b75a7c via proxy
+2026-12-04 16:19:04,323Z INFO GET https://engineering.case.edu/sites/default/files/265.mat 0/7779920 bytes via proxy
+2026-12-04 16:19:04,439Z INFO PUBLISHED 241.mat 7826336 bytes sha256=cb64eed96d401837c25df63598b7d1a00868368e1ed503a8dcef1e5226ec9caa via proxy
+2026-12-04 16:19:04,442Z INFO GET https://engineering.case.edu/sites/default/files/278.mat 0/2937304 bytes via proxy
+2026-12-04 16:19:07,110Z INFO PUBLISHED 228.mat 7798480 bytes sha256=ea819eb0404f76ccdbe6074463469bda8fbbe04b7c0c75cf1443d2b5ac3484f6 via proxy
+2026-12-04 16:19:07,113Z INFO GET https://engineering.case.edu/sites/default/files/282.mat 0/2908440 bytes via proxy
+2026-12-04 16:19:08,656Z INFO PUBLISHED 278.mat 2937304 bytes sha256=1ad584953158dcdf4eb1ceba71dee781e5596163aad37a2619b0649213f9e3dd via proxy
+2026-12-04 16:19:08,659Z INFO GET https://engineering.case.edu/sites/default/files/294.mat 0/2908440 bytes via proxy
+2026-12-04 16:19:13,863Z INFO PUBLISHED 240.mat 7807760 bytes sha256=c5d8b4db09880b660da88865fff0e81afef0f5ad68bdf0ad7b75c722ae3e7e1c via proxy
+2026-12-04 16:19:13,866Z INFO GET https://engineering.case.edu/sites/default/files/298.mat 0/2904024 bytes via proxy
+2026-12-04 16:19:17,035Z INFO PUBLISHED 294.mat 2908440 bytes sha256=6b774ffb83a046a6a4402221c2bc02c84c8e4494ea8457452e366ccc048c7d5e via proxy
+2026-12-04 16:19:17,038Z INFO GET https://engineering.case.edu/sites/default/files/302.mat 0/2908440 bytes via proxy
+2026-12-04 16:19:17,952Z INFO PUBLISHED 298.mat 2904024 bytes sha256=a954b389feafb8c60e3ba1d04226d0511a340aad8fce082ab920c564b2012423 via proxy
+2026-12-04 16:19:17,955Z INFO GET https://engineering.case.edu/sites/default/files/279.mat 0/2912832 bytes via proxy
+2026-12-04 16:19:18,288Z INFO PUBLISHED 265.mat 7779920 bytes sha256=de8e9f58f73b75c0a4be6df43435ccc67fa7bce5e237eeed0d90ccedf283c479 via proxy
+2026-12-04 16:19:18,292Z INFO GET https://engineering.case.edu/sites/default/files/283.mat 0/2899632 bytes via proxy
+2026-12-04 16:19:19,642Z INFO PUBLISHED 282.mat 2908440 bytes sha256=e7447bf84ff363c0e49f651f76b502ab34b58653d53156faa852033cef8da947 via proxy
+2026-12-04 16:19:19,646Z INFO GET https://engineering.case.edu/sites/default/files/295.mat 0/2917248 bytes via proxy
+2026-12-04 16:19:24,438Z INFO PUBLISHED 279.mat 2912832 bytes sha256=6bfa8b958280248fbec06b0d543f532b3571e03550f6ac466de59cc215264595 via proxy
+2026-12-04 16:19:24,442Z INFO GET https://engineering.case.edu/sites/default/files/299.mat 0/2908440 bytes via proxy
+2026-12-04 16:19:26,479Z INFO PUBLISHED 283.mat 2899632 bytes sha256=ec58fd361b56b645ce3811352ec4ae947fbdfc053cede581738129d02ea8928b via proxy
+2026-12-04 16:19:26,483Z INFO GET https://engineering.case.edu/sites/default/files/305.mat 0/2904024 bytes via proxy
+2026-12-04 16:19:32,741Z INFO PUBLISHED 295.mat 2917248 bytes sha256=13f7052f2422f19858f4136aa645dcfefc28f474c6b7e54b6ffcc4abedee8e26 via proxy
+2026-12-04 16:19:32,745Z INFO GET https://engineering.case.edu/sites/default/files/280.mat 0/2912832 bytes via proxy
+2026-12-04 16:19:37,315Z INFO PUBLISHED 299.mat 2908440 bytes sha256=503fc5bd97d151ee053eb89562a4e2f2b24095b15c798600b66e17c87a48a29e via proxy
+2026-12-04 16:19:37,318Z INFO GET https://engineering.case.edu/sites/default/files/284.mat 0/2921664 bytes via proxy
+2026-12-04 16:19:37,571Z INFO PUBLISHED 280.mat 2912832 bytes sha256=9ba0712567e9bc2a43ccb8d37e8f1c594cf671babcee7313150ae145a15c365d via proxy
+2026-12-04 16:19:37,574Z INFO GET https://engineering.case.edu/sites/default/files/296.mat 0/2908440 bytes via proxy
+2026-12-04 16:19:47,189Z INFO PUBLISHED 284.mat 2921664 bytes sha256=f6179084903e78126b7728f267125f0d387f79eb69742145fc1047fdfc938d8b via proxy
+2026-12-04 16:19:47,191Z INFO GET https://engineering.case.edu/sites/default/files/300.mat 0/2926056 bytes via proxy
+2026-12-04 16:19:47,748Z INFO PUBLISHED 302.mat 2908440 bytes sha256=c82d3ac43ed7d4e5dc41d6e0498e43754f7326f1c80d983afbfec2a8dfc3299e via proxy
+2026-12-04 16:19:47,754Z INFO GET https://engineering.case.edu/sites/default/files/306.mat 0/2921664 bytes via proxy
+2026-12-04 16:19:51,443Z INFO PUBLISHED 296.mat 2908440 bytes sha256=00785405cb36ab8c96a63b43d77e5016477e276154f7bd0a5f74f13825030150 via proxy
+2026-12-04 16:19:51,446Z INFO GET https://engineering.case.edu/sites/default/files/281.mat 0/2917248 bytes via proxy
+2026-12-04 16:19:54,027Z INFO PUBLISHED 300.mat 2926056 bytes sha256=0b4ac23bbd279760fe3b8873ea257eab562718b5de44c4c617d309fb792550a1 via proxy
+2026-12-04 16:19:54,030Z INFO GET https://engineering.case.edu/sites/default/files/285.mat 0/2908440 bytes via proxy
+2026-12-04 16:19:58,462Z INFO PUBLISHED 305.mat 2904024 bytes sha256=1e31694e7b03e57f45bcd49dddbfb1a36b6e7237c32505c9333a3f2bb3ef10ed via proxy
+2026-12-04 16:19:58,464Z INFO GET https://engineering.case.edu/sites/default/files/297.mat 0/2926056 bytes via proxy
+2026-12-04 16:19:58,606Z INFO PUBLISHED 281.mat 2917248 bytes sha256=0f1a41d62797039139cf27c6f8b823fe87de44dfb4b2ef03fc6e0ef4d3734992 via proxy
+2026-12-04 16:19:58,608Z INFO GET https://engineering.case.edu/sites/default/files/301.mat 0/2921664 bytes via proxy
+2026-12-04 16:20:00,215Z INFO PUBLISHED 306.mat 2921664 bytes sha256=66ff410ca987b3561a121cb67d154a85057760bc6a72f30bafda8ee163712fd4 via proxy
+2026-12-04 16:20:00,218Z INFO GET https://engineering.case.edu/sites/default/files/307.mat 0/2908440 bytes via proxy
+2026-12-04 16:20:02,898Z INFO PUBLISHED 301.mat 2921664 bytes sha256=c709cd9f9ddf4a074850bce3384b14fad7f210b188da32d23cc6e6ab68f7a616 via proxy
+2026-12-04 16:20:02,901Z INFO GET https://engineering.case.edu/sites/default/files/274.mat 0/2912832 bytes via proxy
+2026-12-04 16:20:03,641Z INFO PUBLISHED 297.mat 2926056 bytes sha256=858c409a74f0dcbd31af28f79175daf5e494fe194269909c18c579851aaf3c1d via proxy
+2026-12-04 16:20:03,644Z INFO GET https://engineering.case.edu/sites/default/files/286.mat 0/2930472 bytes via proxy
+2026-12-04 16:20:04,654Z INFO PUBLISHED 307.mat 2908440 bytes sha256=8e5a47da86128668332fa6d17736515fcb1101c4e5a1e890cdb11e662a0573ca via proxy
+2026-12-04 16:20:04,656Z INFO GET https://engineering.case.edu/sites/default/files/313.mat 0/2904024 bytes via proxy
+2026-12-04 16:20:07,388Z INFO PUBLISHED 274.mat 2912832 bytes sha256=f39ea799aeffceb012dbfb7b58fbe52c80df4cdab64da9ad96eed03e5118e9a6 via proxy
+2026-12-04 16:20:07,390Z INFO GET https://engineering.case.edu/sites/default/files/310.mat 0/2917248 bytes via proxy
+2026-12-04 16:20:07,631Z INFO PUBLISHED 286.mat 2930472 bytes sha256=ffef67be62c7f4395c3c0d69684ee7b7772d5c6f6c4f5f67b6791fa66d2489ea via proxy
+2026-12-04 16:20:07,634Z INFO GET https://engineering.case.edu/sites/default/files/275.mat 0/2912832 bytes via proxy
+2026-12-04 16:20:08,795Z INFO PUBLISHED 285.mat 2908440 bytes sha256=0536eee89c111af8c4ecbf8dd580bc63a35df480795d837d1e9a0d036c62ed4b via proxy
+2026-12-04 16:20:08,798Z INFO GET https://engineering.case.edu/sites/default/files/287.mat 0/2921664 bytes via proxy
+2026-12-04 16:20:13,695Z INFO PUBLISHED 275.mat 2912832 bytes sha256=6677df8434d4dc6f5130bdd4c07e25be562b5b93a49ff867a724f424fb11c577 via proxy
+2026-12-04 16:20:13,698Z INFO GET https://engineering.case.edu/sites/default/files/309.mat 0/2908440 bytes via proxy
+2026-12-04 16:20:15,571Z INFO PUBLISHED 313.mat 2904024 bytes sha256=74adda10ce37f133a16d1caf62f2a2c17434a56c18db5af2612eaf127897bc1f via proxy
+2026-12-04 16:20:15,573Z INFO GET https://engineering.case.edu/sites/default/files/276.mat 0/2912832 bytes via proxy
+2026-12-04 16:20:17,400Z INFO PUBLISHED 175.mat 17849704 bytes sha256=18302e96425ad163db699da3a2ca63d8f6ef4dfc99172e97ab21a8a77a83ac17 via proxy
+2026-12-04 16:20:17,404Z INFO GET https://engineering.case.edu/sites/default/files/288.mat 0/2934864 bytes via proxy
+2026-12-04 16:20:20,154Z INFO PUBLISHED 310.mat 2917248 bytes sha256=09e94ad346b84bbeb4cd172d5d66aacd08857369b23547a540cd266f71a18c17 via proxy
+2026-12-04 16:20:20,157Z INFO GET https://engineering.case.edu/sites/default/files/311.mat 0/2904024 bytes via proxy
+2026-12-04 16:20:22,326Z INFO PUBLISHED 309.mat 2908440 bytes sha256=af7f88db380cc666a06d14c465f7e2bb9b6c5db53daf2fbcfc966654f01577ce via proxy
+2026-12-04 16:20:22,329Z INFO GET https://engineering.case.edu/sites/default/files/277.mat 0/2928496 bytes via proxy
+2026-12-04 16:20:22,410Z INFO PUBLISHED 253.mat 7752064 bytes sha256=9039c52a922d6fd8a15192d4615401b15e6752b85b47d3b5ec2168f13f878c99 via proxy
+2026-12-04 16:20:22,413Z INFO GET https://engineering.case.edu/sites/default/files/289.mat 0/2908440 bytes via proxy
+2026-12-04 16:20:23,086Z INFO PUBLISHED 311.mat 2904024 bytes sha256=8b5f2efba1c9d45cc88b9ced3bb02a2963ecbcc4ed15034f91e1295bf19db4fb via proxy
+2026-12-04 16:20:23,089Z INFO GET https://engineering.case.edu/sites/default/files/312.mat 0/2904024 bytes via proxy
+2026-12-04 16:20:24,876Z INFO PUBLISHED 288.mat 2934864 bytes sha256=1c16e412208b2f7d43779ba6654fdc76781bd118071a27442338cae781a22bd5 via proxy
+2026-12-04 16:20:24,879Z INFO GET https://engineering.case.edu/sites/default/files/270.mat 0/2908440 bytes via proxy
+2026-12-04 16:20:27,822Z INFO PUBLISHED 289.mat 2908440 bytes sha256=5fb1247048f7773b2bc023afed156f7708d6a03fe78f7aa33f0a202beef6b2de via proxy
+2026-12-04 16:20:27,826Z INFO GET https://engineering.case.edu/sites/default/files/290.mat 0/2912832 bytes via proxy
+2026-12-04 16:20:28,483Z INFO PUBLISHED 277.mat 2928496 bytes sha256=6abdf2d5dc823f50d95814c488735ca2083def087233608e2f2cd718782985a6 via proxy
+2026-12-04 16:20:28,486Z INFO GET https://engineering.case.edu/sites/default/files/315.mat 0/2895216 bytes via proxy
+2026-12-04 16:20:32,275Z INFO PUBLISHED 287.mat 2921664 bytes sha256=11838a991ec50b1f34f786ca8431e0ef1ff81df072a66e9740e6488da5be8627 via proxy
+2026-12-04 16:20:32,278Z INFO GET https://engineering.case.edu/sites/default/files/271.mat 0/2908440 bytes via proxy
+2026-12-04 16:20:35,098Z INFO PUBLISHED 276.mat 2912832 bytes sha256=d1558eb6bd464e2a9e515bb4b2251814d53d61ab9c1f67ba25fbffe8dad47b5d via proxy
+2026-12-04 16:20:35,101Z INFO GET https://engineering.case.edu/sites/default/files/291.mat 0/2912832 bytes via proxy
+2026-12-04 16:20:36,213Z INFO PUBLISHED 312.mat 2904024 bytes sha256=e4f22d6012d316f62f9a46add474af6f956a8365a3eb2115904be0a9abc29f7f via proxy
+2026-12-04 16:20:36,217Z INFO GET https://engineering.case.edu/sites/default/files/316.mat 0/2895216 bytes via proxy
+2026-12-04 16:20:36,575Z INFO PUBLISHED 290.mat 2912832 bytes sha256=53146773c3f3b844a6aaaf57fbbe4a821c4e887bb9ad20af49c4bf904e4d9096 via proxy
+2026-12-04 16:20:36,579Z INFO GET https://engineering.case.edu/sites/default/files/272.mat 0/2904024 bytes via proxy
+2026-12-04 16:20:36,917Z INFO PUBLISHED 271.mat 2908440 bytes sha256=2362b0f50519001004b6167b6344deae2c1387121c532366855ce0df51c1a872 via proxy
+2026-12-04 16:20:36,920Z INFO GET https://engineering.case.edu/sites/default/files/292.mat 0/2917248 bytes via proxy
+2026-12-04 16:20:39,718Z INFO PUBLISHED 315.mat 2895216 bytes sha256=e1f6acfe79b622a24bf2ed3d092b83342c9a280a0e443df480c7220a49fff392 via proxy
+2026-12-04 16:20:39,722Z INFO GET https://engineering.case.edu/sites/default/files/317.mat 0/2895216 bytes via proxy
+2026-12-04 16:20:42,113Z INFO PUBLISHED 291.mat 2912832 bytes sha256=1511ae3611d67c9cfa697ba2b204332ab52337a95e22eba9ebde172e3385d69d via proxy
+2026-12-04 16:20:42,128Z INFO PUBLISHED 270.mat 2908440 bytes sha256=fd7c20f53af7ccaf7ab6b08b885fbe4bf27ce44d9739af2725dc94c8130af953 via proxy
+2026-12-04 16:20:42,218Z INFO GET https://engineering.case.edu/sites/default/files/273.mat 0/2908440 bytes via proxy
+2026-12-04 16:20:42,230Z INFO GET https://engineering.case.edu/sites/default/files/293.mat 0/2899632 bytes via proxy
+2026-12-04 16:20:43,082Z INFO PUBLISHED 316.mat 2895216 bytes sha256=4b0730d494cdf33b8aea1ab2195be5fcd408f37c0fe12d0a2644c88bc59657ff via proxy
+2026-12-04 16:20:43,100Z INFO GET https://engineering.case.edu/sites/default/files/318.mat 0/2912832 bytes via proxy
+2026-12-04 16:20:44,972Z INFO PUBLISHED 292.mat 2917248 bytes sha256=09d10a867b780b4d214453a31c6c85963b7a5c67eb51a70e382902f37b202123 via proxy
+2026-12-04 16:20:47,109Z INFO PUBLISHED 293.mat 2899632 bytes sha256=9133e6cdc952670aca0a1a5576c24b1075c7701c956f43083bc38a3505af0271 via proxy
+2026-12-04 16:20:47,280Z INFO PUBLISHED 317.mat 2895216 bytes sha256=ed46ca719883b337f75cffcf5d0024386f26c1591dd4163892b48f02d25b40e0 via proxy
+2026-12-04 16:20:47,482Z INFO PUBLISHED 272.mat 2904024 bytes sha256=7b9b455d79d696d1fc5762ef058a6363cb153dabdf404100cb4247af767acbd1 via proxy
+2026-12-04 16:20:51,856Z INFO PUBLISHED 273.mat 2908440 bytes sha256=990bd16b90bf70650f102962331b066242792f285612d5081c2ba80053b2e637 via proxy
+2026-12-04 16:20:58,542Z INFO PUBLISHED 318.mat 2912832 bytes sha256=307d56daeffb9e45a0aee649031e83b4165adb8a32cefabb925e540ca51aad8e via proxy
+2026-12-04 16:21:07,661Z INFO PUBLISHED 252.mat 7798480 bytes sha256=5f41f6ad32cfab90259a82bf814434a88e55f548eeac9ceb8eeae25bf43c57b4 via proxy
+2026-12-04 16:21:36,741Z INFO PUBLISHED 217.mat 15689680 bytes sha256=fb5b067c04b4c8449cbdd4ac4e376d7eb0804b9203efcab513e42aaf2f6a2cf7 via proxy
+2026-12-04 16:23:53,103Z INFO TABLE {'normal': 4, '12k_drive': 60, '48k_drive': 52, '12k_fan': 45}; 161 URL entries; 43 officially unavailable cells
+2026-12-04 16:25:18,330Z INFO TABLE {'normal': 4, '12k_drive': 60, '48k_drive': 52, '12k_fan': 45}; 161 URL entries; 43 officially unavailable cells
+2026-12-04 16:44:03,623Z INFO TABLE {'normal': 4, '12k_drive': 60, '48k_drive': 52, '12k_fan': 45}; 161 URL entries; 43 officially unavailable cells
+2026-12-04 16:56:19,685Z INFO TABLE {'normal': 4, '12k_drive': 60, '48k_drive': 52, '12k_fan': 45}; 161 URL entries; 43 officially unavailable cells
+2026-12-04 16:56:20,033Z INFO MANIFEST 149 unique records; labels={'normal': 3, 'inner_race': 33, 'ball': 36, 'outer_race': 77}; rates={12000: 100, 48000: 49}; duplicates=0; exceptions=135

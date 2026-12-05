@@ -1,0 +1,105 @@
+{
+  "scope": "all locally available official source records; one unreadable official PU member is explicitly excluded",
+  "complete": false,
+  "admitted_with_declared_exclusions": true,
+  "integrity_exclusions": [
+    {
+      "id": "N15_M01_F10_KA08_2",
+      "dataset": "PU",
+      "kind": "unreadable_official_mat_member",
+      "archive": "KA08.rar",
+      "archive_sha256": "aa5c16a379859f67018e23818d671bd12a5c820eb75d02d3a037a16b8a06fd7f",
+      "member": "KA08/N15_M01_F10_KA08_2.mat",
+      "member_sha256": "e137cbb2368caa8bd56889eff8609d2569d2c196a85107e16aa4740437f2ccb3",
+      "reason": "Expecting matrix here"
+    }
+  ],
+  "datasets": {
+    "A_CWRU": {
+      "expected_records": 149,
+      "verified_records": 149,
+      "source_expected_records": 149,
+      "source_integrity_exclusions": 0,
+      "status": "verified",
+      "source": "pinned/local source manifest",
+      "natural_label_counts": {
+        "normal": 3,
+        "inner_race": 33,
+        "ball": 36,
+        "outer_race": 77
+      }
+    },
+    "B_JNU": {
+      "expected_records": 12,
+      "verified_records": 12,
+      "source_expected_records": 12,
+      "source_integrity_exclusions": 0,
+      "status": "verified",
+      "source": "pinned/local source manifest",
+      "natural_label_counts": {
+        "inner_race": 3,
+        "normal": 3,
+        "outer_race": 3,
+        "ball": 3
+      }
+    },
+    "C_UESTC": {
+      "expected_records": 80,
+      "verified_records": 80,
+      "source_expected_records": 80,
+      "source_integrity_exclusions": 0,
+      "status": "verified",
+      "source": "pinned/local source manifest",
+      "natural_label_counts": {
+        "ball": 20,
+        "inner_race": 20,
+        "normal": 20,
+        "outer_race": 20
+      }
+    },
+    "D_Ottawa": {
+      "expected_records": 60,
+      "verified_records": 60,
+      "source_expected_records": 60,
+      "source_integrity_exclusions": 0,
+      "status": "verified",
+      "source": "pinned/local source manifest",
+      "natural_label_counts": {
+        "normal": 12,
+        "inner_race": 12,
+        "outer_race": 12,
+        "ball": 12,
+        "combined": 12
+      }
+    },
+    "E_PU": {
+      "expected_records": 2559,
+      "verified_records": 2559,
+      "source_expected_records": 2560,
+      "source_integrity_exclusions": 1,
+      "status": "verified_with_declared_source_exclusion",
+      "source": "pinned/local source manifest",
+      "natural_label_counts": {
+        "normal": 480,
+        "outer_race": 959,
+        "combined": 400,
+        "inner_race": 720
+      }
+    },
+    "F_SEU": {
+      "expected_records": 10,
+      "verified_records": 10,
+      "source_expected_records": 10,
+      "source_integrity_exclusions": 0,
+      "status": "verified",
+      "source": "pinned/local source manifest",
+      "natural_label_counts": {
+        "ball": 2,
+        "combined": 2,
+        "normal": 2,
+        "inner_race": 2,
+        "outer_race": 2
+      }
+    }
+  }
+}

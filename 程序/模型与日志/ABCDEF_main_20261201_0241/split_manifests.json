@@ -1,0 +1,7832 @@
+{
+  "A_CWRU": {
+    "task": "A_CWRU",
+    "records": [
+      {
+        "path": "\u6570\u636e\u96c6/cwru/raw/12k_DE/97.mat",
+        "label": "normal",
+        "native_rate_hz": 12000,
+        "target_rate_hz": 12000,
+        "native_samples": 243938,
+        "native_boundaries": {
+          "train": [
+            0,
+            170756
+          ],
+          "validation": [
+            170756,
+            207347
+          ],
+          "test": [
+            207347,
+            243938
+          ]
+        },
+        "windows": {
+          "train": 330,
+          "validation": 68,
+          "test": 68
+        }
+      },
+      {
+        "path": "\u6570\u636e\u96c6/cwru/raw/12k_DE/105.mat",
+        "label": "inner_race",
+        "native_rate_hz": 12000,
+        "target_rate_hz": 12000,
+        "native_samples": 121265,
+        "native_boundaries": {
+          "train": [
+            0,
+            84885
+          ],
+          "validation": [
+            84885,
+            103075
+          ],
+          "test": [
+            103075,
+            121265
+          ]
+        },
+        "windows": {
+          "train": 162,
+          "validation": 32,
+          "test": 32
+        }
+      },
+      {
+        "path": "\u6570\u636e\u96c6/cwru/raw/12k_DE/130.mat",
+        "label": "outer_race",
+        "native_rate_hz": 12000,
+        "target_rate_hz": 12000,
+        "native_samples": 121991,
+        "native_boundaries": {
+          "train": [
+            0,
+            85393
+          ],
+          "validation": [
+            85393,
+            103692
+          ],
+          "test": [
+            103692,
+            121991
+          ]
+        },
+        "windows": {
+          "train": 163,
+          "validation": 32,
+          "test": 32
+        }
+      }
+    ],
+    "window": 2048,
+    "stride": 512,
+    "counts": {
+      "train": {
+        "normal": 330,
+        "inner_race": 162,
+        "outer_race": 163
+      },
+      "validation": {
+        "normal": 68,
+        "inner_race": 32,
+        "outer_race": 32
+      },
+      "test": {
+        "normal": 68,
+        "inner_race": 32,
+        "outer_race": 32
+      }
+    }
+  },
+  "B_JNU": {
+    "task": "B_JNU",
+    "records": [
+      {
+        "path": "\u6570\u636e\u96c6/external/jnu/raw/n600_3_2.csv",
+        "label": "normal",
+        "native_rate_hz": 50000,
+        "target_rate_hz": 12000,
+        "native_samples": 1501500,
+        "native_boundaries": {
+          "train": [
+            0,
+            1051050
+          ],
+          "validation": [
+            1051050,
+            1276275
+          ],
+          "test": [
+            1276275,
+            1501500
+          ]
+        },
+        "windows": {
+          "train": 489,
+          "validation": 102,
+          "test": 102
+        }
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/jnu/raw/ib600_2.csv",
+        "label": "inner_race",
+        "native_rate_hz": 50000,
+        "target_rate_hz": 12000,
+        "native_samples": 500500,
+        "native_boundaries": {
+          "train": [
+            0,
+            350350
+          ],
+          "validation": [
+            350350,
+            425425
+          ],
+          "test": [
+            425425,
+            500500
+          ]
+        },
+        "windows": {
+          "train": 161,
+          "validation": 32,
+          "test": 32
+        }
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/jnu/raw/ob600_2.csv",
+        "label": "outer_race",
+        "native_rate_hz": 50000,
+        "target_rate_hz": 12000,
+        "native_samples": 500500,
+        "native_boundaries": {
+          "train": [
+            0,
+            350350
+          ],
+          "validation": [
+            350350,
+            425425
+          ],
+          "test": [
+            425425,
+            500500
+          ]
+        },
+        "windows": {
+          "train": 161,
+          "validation": 32,
+          "test": 32
+        }
+      }
+    ],
+    "window": 2048,
+    "stride": 512,
+    "counts": {
+      "train": {
+        "normal": 489,
+        "inner_race": 161,
+        "outer_race": 161
+      },
+      "validation": {
+        "normal": 102,
+        "inner_race": 32,
+        "outer_race": 32
+      },
+      "test": {
+        "normal": 102,
+        "inner_race": 32,
+        "outer_race": 32
+      }
+    }
+  },
+  "C_UESTC": {
+    "task": "C_UESTC",
+    "records": [
+      {
+        "path": "\u6570\u636e\u96c6/external/uestc/raw/N_800_1.mat",
+        "label": "normal",
+        "native_rate_hz": 20000,
+        "target_rate_hz": 12000,
+        "native_samples": 262144,
+        "native_boundaries": {
+          "train": [
+            0,
+            183500
+          ],
+          "validation": [
+            183500,
+            222822
+          ],
+          "test": [
+            222822,
+            262144
+          ]
+        },
+        "windows": {
+          "train": 212,
+          "validation": 43,
+          "test": 43
+        }
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/uestc/raw/I_800_1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 20000,
+        "target_rate_hz": 12000,
+        "native_samples": 262144,
+        "native_boundaries": {
+          "train": [
+            0,
+            183500
+          ],
+          "validation": [
+            183500,
+            222822
+          ],
+          "test": [
+            222822,
+            262144
+          ]
+        },
+        "windows": {
+          "train": 212,
+          "validation": 43,
+          "test": 43
+        }
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/uestc/raw/O_800_1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 20000,
+        "target_rate_hz": 12000,
+        "native_samples": 262144,
+        "native_boundaries": {
+          "train": [
+            0,
+            183500
+          ],
+          "validation": [
+            183500,
+            222822
+          ],
+          "test": [
+            222822,
+            262144
+          ]
+        },
+        "windows": {
+          "train": 212,
+          "validation": 43,
+          "test": 43
+        }
+      }
+    ],
+    "window": 2048,
+    "stride": 512,
+    "counts": {
+      "train": {
+        "normal": 212,
+        "inner_race": 212,
+        "outer_race": 212
+      },
+      "validation": {
+        "normal": 43,
+        "inner_race": 43,
+        "outer_race": 43
+      },
+      "test": {
+        "normal": 43,
+        "inner_race": 43,
+        "outer_race": 43
+      }
+    }
+  },
+  "D_Ottawa": {
+    "task": "D_Ottawa",
+    "records": [
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-A-1.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "A",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-A-2.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "A",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-A-3.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "A",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-B-1.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "B",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-B-2.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "B",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-B-3.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "B",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-C-1.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "C",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-C-2.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "C",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-C-3.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "C",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-D-1.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "D",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-D-2.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "D",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-D-3.mat",
+        "label": "normal",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "D",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-A-1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "A",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-A-2.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "A",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-A-3.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "A",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-B-1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "B",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-B-2.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "B",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-B-3.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "B",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-C-1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "C",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-C-2.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "C",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-C-3.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "C",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-D-1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "D",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-D-2.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "D",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-D-3.mat",
+        "label": "inner_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "D",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-A-1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "A",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-A-2.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "A",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-A-3.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "A",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-B-1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "B",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-B-2.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "B",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-B-3.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "B",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-C-1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "C",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-C-2.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "C",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-C-3.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "C",
+        "trial": 3
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-D-1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "train": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "train": 231
+        },
+        "speed_profile": "D",
+        "trial": 1
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-D-2.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "validation": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "validation": 231
+        },
+        "speed_profile": "D",
+        "trial": 2
+      },
+      {
+        "path": "\u6570\u636e\u96c6/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-D-3.mat",
+        "label": "outer_race",
+        "native_rate_hz": 200000,
+        "target_rate_hz": 12000,
+        "native_samples": 2000000,
+        "native_boundaries": {
+          "test": [
+            0,
+            2000000
+          ]
+        },
+        "windows": {
+          "test": 231
+        },
+        "speed_profile": "D",
+        "trial": 3
+      }
+    ],
+    "window": 2048,
+    "stride": 512,
+    "counts": {
+      "train": {
+        "normal": 924,
+        "inner_race": 924,
+        "outer_race": 924
+      },
+      "validation": {
+        "normal": 924,
+        "inner_race": 924,
+        "outer_race": 924
+      },
+      "test": {
+        "normal": 924,
+        "inner_race": 924,
+        "outer_race": 924
+      }
+    }
+  },
+  "E_PU": {
+    "task": "E_PU",
+    "records": [
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_1.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_10.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_11.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_12.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256855,
+        "native_boundaries": {
+          "train": [
+            0,
+            179798
+          ],
+          "validation": [
+            179798,
+            218326
+          ],
+          "test": [
+            218326,
+            256855
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_13.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_14.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256003,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217602
+          ],
+          "test": [
+            217602,
+            256003
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_15.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256088,
+        "native_boundaries": {
+          "train": [
+            0,
+            179261
+          ],
+          "validation": [
+            179261,
+            217674
+          ],
+          "test": [
+            217674,
+            256088
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_16.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 261915,
+        "native_boundaries": {
+          "train": [
+            0,
+            183340
+          ],
+          "validation": [
+            183340,
+            222627
+          ],
+          "test": [
+            222627,
+            261915
+          ]
+        },
+        "windows": {
+          "train": 64,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_17.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256003,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217602
+          ],
+          "test": [
+            217602,
+            256003
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_18.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_19.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_2.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256089,
+        "native_boundaries": {
+          "train": [
+            0,
+            179262
+          ],
+          "validation": [
+            179262,
+            217675
+          ],
+          "test": [
+            217675,
+            256089
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_20.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_3.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256096,
+        "native_boundaries": {
+          "train": [
+            0,
+            179267
+          ],
+          "validation": [
+            179267,
+            217681
+          ],
+          "test": [
+            217681,
+            256096
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_4.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_5.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_6.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_7.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256276,
+        "native_boundaries": {
+          "train": [
+            0,
+            179393
+          ],
+          "validation": [
+            179393,
+            217834
+          ],
+          "test": [
+            217834,
+            256276
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_8.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256089,
+        "native_boundaries": {
+          "train": [
+            0,
+            179262
+          ],
+          "validation": [
+            179262,
+            217675
+          ],
+          "test": [
+            217675,
+            256089
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N09_M07_F10_K005_9.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_K005_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_1.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_10.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_11.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_12.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_13.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_14.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_15.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_16.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_17.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_18.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 260010,
+        "native_boundaries": {
+          "train": [
+            0,
+            182007
+          ],
+          "validation": [
+            182007,
+            221008
+          ],
+          "test": [
+            221008,
+            260010
+          ]
+        },
+        "windows": {
+          "train": 63,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_19.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256288,
+        "native_boundaries": {
+          "train": [
+            0,
+            179401
+          ],
+          "validation": [
+            179401,
+            217844
+          ],
+          "test": [
+            217844,
+            256288
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_2.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_20.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_3.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_4.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 261802,
+        "native_boundaries": {
+          "train": [
+            0,
+            183261
+          ],
+          "validation": [
+            183261,
+            222531
+          ],
+          "test": [
+            222531,
+            261802
+          ]
+        },
+        "windows": {
+          "train": 64,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_5.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 261042,
+        "native_boundaries": {
+          "train": [
+            0,
+            182729
+          ],
+          "validation": [
+            182729,
+            221885
+          ],
+          "test": [
+            221885,
+            261042
+          ]
+        },
+        "windows": {
+          "train": 63,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_6.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 261761,
+        "native_boundaries": {
+          "train": [
+            0,
+            183232
+          ],
+          "validation": [
+            183232,
+            222496
+          ],
+          "test": [
+            222496,
+            261761
+          ]
+        },
+        "windows": {
+          "train": 64,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_7.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256697,
+        "native_boundaries": {
+          "train": [
+            0,
+            179687
+          ],
+          "validation": [
+            179687,
+            218192
+          ],
+          "test": [
+            218192,
+            256697
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_8.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M01_F10_K005_9.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 257207,
+        "native_boundaries": {
+          "train": [
+            0,
+            180044
+          ],
+          "validation": [
+            180044,
+            218625
+          ],
+          "test": [
+            218625,
+            257207
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_K005_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_1.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 261015,
+        "native_boundaries": {
+          "train": [
+            0,
+            182710
+          ],
+          "validation": [
+            182710,
+            221862
+          ],
+          "test": [
+            221862,
+            261015
+          ]
+        },
+        "windows": {
+          "train": 63,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_10.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_11.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_12.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_13.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 257707,
+        "native_boundaries": {
+          "train": [
+            0,
+            180394
+          ],
+          "validation": [
+            180394,
+            219050
+          ],
+          "test": [
+            219050,
+            257707
+          ]
+        },
+        "windows": {
+          "train": 63,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_14.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_15.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_16.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_17.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_18.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_19.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_2.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_20.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_3.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_4.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_5.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 260879,
+        "native_boundaries": {
+          "train": [
+            0,
+            182615
+          ],
+          "validation": [
+            182615,
+            221747
+          ],
+          "test": [
+            221747,
+            260879
+          ]
+        },
+        "windows": {
+          "train": 63,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_6.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256003,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217602
+          ],
+          "test": [
+            217602,
+            256003
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_7.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256167,
+        "native_boundaries": {
+          "train": [
+            0,
+            179316
+          ],
+          "validation": [
+            179316,
+            217741
+          ],
+          "test": [
+            217741,
+            256167
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_8.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F04_K005_9.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_K005_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_1.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_10.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256924,
+        "native_boundaries": {
+          "train": [
+            0,
+            179846
+          ],
+          "validation": [
+            179846,
+            218385
+          ],
+          "test": [
+            218385,
+            256924
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_11.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256003,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217602
+          ],
+          "test": [
+            217602,
+            256003
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_12.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_13.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_14.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_15.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_16.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_17.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_18.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256088,
+        "native_boundaries": {
+          "train": [
+            0,
+            179261
+          ],
+          "validation": [
+            179261,
+            217674
+          ],
+          "test": [
+            217674,
+            256088
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_19.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256783,
+        "native_boundaries": {
+          "train": [
+            0,
+            179748
+          ],
+          "validation": [
+            179748,
+            218265
+          ],
+          "test": [
+            218265,
+            256783
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_2.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_20.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256005,
+        "native_boundaries": {
+          "train": [
+            0,
+            179203
+          ],
+          "validation": [
+            179203,
+            217604
+          ],
+          "test": [
+            217604,
+            256005
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_3.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 257205,
+        "native_boundaries": {
+          "train": [
+            0,
+            180043
+          ],
+          "validation": [
+            180043,
+            218624
+          ],
+          "test": [
+            218624,
+            257205
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_4.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256699,
+        "native_boundaries": {
+          "train": [
+            0,
+            179689
+          ],
+          "validation": [
+            179689,
+            218194
+          ],
+          "test": [
+            218194,
+            256699
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_5.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256002,
+        "native_boundaries": {
+          "train": [
+            0,
+            179201
+          ],
+          "validation": [
+            179201,
+            217601
+          ],
+          "test": [
+            217601,
+            256002
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_6.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_7.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256528,
+        "native_boundaries": {
+          "train": [
+            0,
+            179569
+          ],
+          "validation": [
+            179569,
+            218048
+          ],
+          "test": [
+            218048,
+            256528
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_8.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256943,
+        "native_boundaries": {
+          "train": [
+            0,
+            179860
+          ],
+          "validation": [
+            179860,
+            218401
+          ],
+          "test": [
+            218401,
+            256943
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/K005/N15_M07_F10_K005_9.mat",
+        "label": "normal",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256003,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217602
+          ],
+          "test": [
+            217602,
+            256003
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_K005_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256087,
+        "native_boundaries": {
+          "train": [
+            0,
+            179260
+          ],
+          "validation": [
+            179260,
+            217673
+          ],
+          "test": [
+            217673,
+            256087
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_10.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 260166,
+        "native_boundaries": {
+          "train": [
+            0,
+            182116
+          ],
+          "validation": [
+            182116,
+            221141
+          ],
+          "test": [
+            221141,
+            260166
+          ]
+        },
+        "windows": {
+          "train": 63,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_11.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 260758,
+        "native_boundaries": {
+          "train": [
+            0,
+            182530
+          ],
+          "validation": [
+            182530,
+            221644
+          ],
+          "test": [
+            221644,
+            260758
+          ]
+        },
+        "windows": {
+          "train": 63,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_12.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_13.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_14.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256075,
+        "native_boundaries": {
+          "train": [
+            0,
+            179252
+          ],
+          "validation": [
+            179252,
+            217663
+          ],
+          "test": [
+            217663,
+            256075
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_15.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 262172,
+        "native_boundaries": {
+          "train": [
+            0,
+            183520
+          ],
+          "validation": [
+            183520,
+            222846
+          ],
+          "test": [
+            222846,
+            262172
+          ]
+        },
+        "windows": {
+          "train": 64,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_16.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 261934,
+        "native_boundaries": {
+          "train": [
+            0,
+            183353
+          ],
+          "validation": [
+            183353,
+            222643
+          ],
+          "test": [
+            222643,
+            261934
+          ]
+        },
+        "windows": {
+          "train": 64,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_17.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_18.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_19.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_2.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256088,
+        "native_boundaries": {
+          "train": [
+            0,
+            179261
+          ],
+          "validation": [
+            179261,
+            217674
+          ],
+          "test": [
+            217674,
+            256088
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_20.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_3.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_4.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256086,
+        "native_boundaries": {
+          "train": [
+            0,
+            179260
+          ],
+          "validation": [
+            179260,
+            217673
+          ],
+          "test": [
+            217673,
+            256086
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_5.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_6.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256077,
+        "native_boundaries": {
+          "train": [
+            0,
+            179253
+          ],
+          "validation": [
+            179253,
+            217665
+          ],
+          "test": [
+            217665,
+            256077
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_7.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_8.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256082,
+        "native_boundaries": {
+          "train": [
+            0,
+            179257
+          ],
+          "validation": [
+            179257,
+            217669
+          ],
+          "test": [
+            217669,
+            256082
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N09_M07_F10_KI04_9.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KI04_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256732,
+        "native_boundaries": {
+          "train": [
+            0,
+            179712
+          ],
+          "validation": [
+            179712,
+            218222
+          ],
+          "test": [
+            218222,
+            256732
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_10.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_11.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_12.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_13.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_14.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_15.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_16.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_17.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256085,
+        "native_boundaries": {
+          "train": [
+            0,
+            179259
+          ],
+          "validation": [
+            179259,
+            217672
+          ],
+          "test": [
+            217672,
+            256085
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_18.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_19.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_2.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_20.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_3.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_4.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_5.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_6.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_7.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_8.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M01_F10_KI04_9.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KI04_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256004,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217603
+          ],
+          "test": [
+            217603,
+            256004
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_10.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256083,
+        "native_boundaries": {
+          "train": [
+            0,
+            179258
+          ],
+          "validation": [
+            179258,
+            217670
+          ],
+          "test": [
+            217670,
+            256083
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_11.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256092,
+        "native_boundaries": {
+          "train": [
+            0,
+            179264
+          ],
+          "validation": [
+            179264,
+            217678
+          ],
+          "test": [
+            217678,
+            256092
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_12.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256090,
+        "native_boundaries": {
+          "train": [
+            0,
+            179263
+          ],
+          "validation": [
+            179263,
+            217676
+          ],
+          "test": [
+            217676,
+            256090
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_13.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256091,
+        "native_boundaries": {
+          "train": [
+            0,
+            179263
+          ],
+          "validation": [
+            179263,
+            217677
+          ],
+          "test": [
+            217677,
+            256091
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_14.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_15.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_16.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_17.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256088,
+        "native_boundaries": {
+          "train": [
+            0,
+            179261
+          ],
+          "validation": [
+            179261,
+            217674
+          ],
+          "test": [
+            217674,
+            256088
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_18.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256002,
+        "native_boundaries": {
+          "train": [
+            0,
+            179201
+          ],
+          "validation": [
+            179201,
+            217601
+          ],
+          "test": [
+            217601,
+            256002
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_19.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 261419,
+        "native_boundaries": {
+          "train": [
+            0,
+            182993
+          ],
+          "validation": [
+            182993,
+            222206
+          ],
+          "test": [
+            222206,
+            261419
+          ]
+        },
+        "windows": {
+          "train": 64,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_2.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256082,
+        "native_boundaries": {
+          "train": [
+            0,
+            179257
+          ],
+          "validation": [
+            179257,
+            217669
+          ],
+          "test": [
+            217669,
+            256082
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_20.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256092,
+        "native_boundaries": {
+          "train": [
+            0,
+            179264
+          ],
+          "validation": [
+            179264,
+            217678
+          ],
+          "test": [
+            217678,
+            256092
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_3.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_4.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256940,
+        "native_boundaries": {
+          "train": [
+            0,
+            179858
+          ],
+          "validation": [
+            179858,
+            218399
+          ],
+          "test": [
+            218399,
+            256940
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_5.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256396,
+        "native_boundaries": {
+          "train": [
+            0,
+            179477
+          ],
+          "validation": [
+            179477,
+            217936
+          ],
+          "test": [
+            217936,
+            256396
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_6.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256622,
+        "native_boundaries": {
+          "train": [
+            0,
+            179635
+          ],
+          "validation": [
+            179635,
+            218128
+          ],
+          "test": [
+            218128,
+            256622
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_7.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_8.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F04_KI04_9.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256359,
+        "native_boundaries": {
+          "train": [
+            0,
+            179451
+          ],
+          "validation": [
+            179451,
+            217905
+          ],
+          "test": [
+            217905,
+            256359
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KI04_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_1.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_10.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_11.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_12.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_13.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_14.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256081,
+        "native_boundaries": {
+          "train": [
+            0,
+            179256
+          ],
+          "validation": [
+            179256,
+            217668
+          ],
+          "test": [
+            217668,
+            256081
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_15.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256083,
+        "native_boundaries": {
+          "train": [
+            0,
+            179258
+          ],
+          "validation": [
+            179258,
+            217670
+          ],
+          "test": [
+            217670,
+            256083
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_16.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_17.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 257488,
+        "native_boundaries": {
+          "train": [
+            0,
+            180241
+          ],
+          "validation": [
+            180241,
+            218864
+          ],
+          "test": [
+            218864,
+            257488
+          ]
+        },
+        "windows": {
+          "train": 63,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_18.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_19.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256003,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217602
+          ],
+          "test": [
+            217602,
+            256003
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_2.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_20.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256135,
+        "native_boundaries": {
+          "train": [
+            0,
+            179294
+          ],
+          "validation": [
+            179294,
+            217714
+          ],
+          "test": [
+            217714,
+            256135
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_3.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_4.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256813,
+        "native_boundaries": {
+          "train": [
+            0,
+            179769
+          ],
+          "validation": [
+            179769,
+            218291
+          ],
+          "test": [
+            218291,
+            256813
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_5.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256089,
+        "native_boundaries": {
+          "train": [
+            0,
+            179262
+          ],
+          "validation": [
+            179262,
+            217675
+          ],
+          "test": [
+            217675,
+            256089
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_6.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_7.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_8.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256844,
+        "native_boundaries": {
+          "train": [
+            0,
+            179790
+          ],
+          "validation": [
+            179790,
+            218317
+          ],
+          "test": [
+            218317,
+            256844
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KI04/N15_M07_F10_KI04_9.mat",
+        "label": "inner_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256081,
+        "native_boundaries": {
+          "train": [
+            0,
+            179256
+          ],
+          "validation": [
+            179256,
+            217668
+          ],
+          "test": [
+            217668,
+            256081
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KI04_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_10.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_11.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256078,
+        "native_boundaries": {
+          "train": [
+            0,
+            179254
+          ],
+          "validation": [
+            179254,
+            217666
+          ],
+          "test": [
+            217666,
+            256078
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_12.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_13.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256003,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217602
+          ],
+          "test": [
+            217602,
+            256003
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_14.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256097,
+        "native_boundaries": {
+          "train": [
+            0,
+            179267
+          ],
+          "validation": [
+            179267,
+            217682
+          ],
+          "test": [
+            217682,
+            256097
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_15.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256096,
+        "native_boundaries": {
+          "train": [
+            0,
+            179267
+          ],
+          "validation": [
+            179267,
+            217681
+          ],
+          "test": [
+            217681,
+            256096
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_16.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_17.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256082,
+        "native_boundaries": {
+          "train": [
+            0,
+            179257
+          ],
+          "validation": [
+            179257,
+            217669
+          ],
+          "test": [
+            217669,
+            256082
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_18.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256082,
+        "native_boundaries": {
+          "train": [
+            0,
+            179257
+          ],
+          "validation": [
+            179257,
+            217669
+          ],
+          "test": [
+            217669,
+            256082
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_19.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_2.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256078,
+        "native_boundaries": {
+          "train": [
+            0,
+            179254
+          ],
+          "validation": [
+            179254,
+            217666
+          ],
+          "test": [
+            217666,
+            256078
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_20.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256079,
+        "native_boundaries": {
+          "train": [
+            0,
+            179255
+          ],
+          "validation": [
+            179255,
+            217667
+          ],
+          "test": [
+            217667,
+            256079
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_3.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_4.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_5.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_6.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256089,
+        "native_boundaries": {
+          "train": [
+            0,
+            179262
+          ],
+          "validation": [
+            179262,
+            217675
+          ],
+          "test": [
+            217675,
+            256089
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_7.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256949,
+        "native_boundaries": {
+          "train": [
+            0,
+            179864
+          ],
+          "validation": [
+            179864,
+            218406
+          ],
+          "test": [
+            218406,
+            256949
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_8.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256002,
+        "native_boundaries": {
+          "train": [
+            0,
+            179201
+          ],
+          "validation": [
+            179201,
+            217601
+          ],
+          "test": [
+            217601,
+            256002
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N09_M07_F10_KA04_9.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N09_M07_F10",
+        "record_id": "N09_M07_F10_KA04_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256332,
+        "native_boundaries": {
+          "train": [
+            0,
+            179432
+          ],
+          "validation": [
+            179432,
+            217882
+          ],
+          "test": [
+            217882,
+            256332
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_10.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_11.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_12.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256004,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217603
+          ],
+          "test": [
+            217603,
+            256004
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_13.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256094,
+        "native_boundaries": {
+          "train": [
+            0,
+            179265
+          ],
+          "validation": [
+            179265,
+            217679
+          ],
+          "test": [
+            217679,
+            256094
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_14.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_15.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_16.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 262735,
+        "native_boundaries": {
+          "train": [
+            0,
+            183914
+          ],
+          "validation": [
+            183914,
+            223324
+          ],
+          "test": [
+            223324,
+            262735
+          ]
+        },
+        "windows": {
+          "train": 64,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_17.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 255999,
+        "native_boundaries": {
+          "train": [
+            0,
+            179199
+          ],
+          "validation": [
+            179199,
+            217599
+          ],
+          "test": [
+            217599,
+            255999
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_18.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256772,
+        "native_boundaries": {
+          "train": [
+            0,
+            179740
+          ],
+          "validation": [
+            179740,
+            218256
+          ],
+          "test": [
+            218256,
+            256772
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_19.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256089,
+        "native_boundaries": {
+          "train": [
+            0,
+            179262
+          ],
+          "validation": [
+            179262,
+            217675
+          ],
+          "test": [
+            217675,
+            256089
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_2.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256002,
+        "native_boundaries": {
+          "train": [
+            0,
+            179201
+          ],
+          "validation": [
+            179201,
+            217601
+          ],
+          "test": [
+            217601,
+            256002
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_20.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_3.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_4.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256083,
+        "native_boundaries": {
+          "train": [
+            0,
+            179258
+          ],
+          "validation": [
+            179258,
+            217670
+          ],
+          "test": [
+            217670,
+            256083
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_5.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_6.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_7.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256004,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217603
+          ],
+          "test": [
+            217603,
+            256004
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_8.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M01_F10_KA04_9.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256084,
+        "native_boundaries": {
+          "train": [
+            0,
+            179258
+          ],
+          "validation": [
+            179258,
+            217671
+          ],
+          "test": [
+            217671,
+            256084
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M01_F10",
+        "record_id": "N15_M01_F10_KA04_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256475,
+        "native_boundaries": {
+          "train": [
+            0,
+            179532
+          ],
+          "validation": [
+            179532,
+            218003
+          ],
+          "test": [
+            218003,
+            256475
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_10.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_11.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256524,
+        "native_boundaries": {
+          "train": [
+            0,
+            179566
+          ],
+          "validation": [
+            179566,
+            218045
+          ],
+          "test": [
+            218045,
+            256524
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_12.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_13.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_14.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_15.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256081,
+        "native_boundaries": {
+          "train": [
+            0,
+            179256
+          ],
+          "validation": [
+            179256,
+            217668
+          ],
+          "test": [
+            217668,
+            256081
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_16.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256084,
+        "native_boundaries": {
+          "train": [
+            0,
+            179258
+          ],
+          "validation": [
+            179258,
+            217671
+          ],
+          "test": [
+            217671,
+            256084
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_17.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_18.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256088,
+        "native_boundaries": {
+          "train": [
+            0,
+            179261
+          ],
+          "validation": [
+            179261,
+            217674
+          ],
+          "test": [
+            217674,
+            256088
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_19.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_2.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256123,
+        "native_boundaries": {
+          "train": [
+            0,
+            179286
+          ],
+          "validation": [
+            179286,
+            217704
+          ],
+          "test": [
+            217704,
+            256123
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_20.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256081,
+        "native_boundaries": {
+          "train": [
+            0,
+            179256
+          ],
+          "validation": [
+            179256,
+            217668
+          ],
+          "test": [
+            217668,
+            256081
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_3.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_4.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_5.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_6.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256081,
+        "native_boundaries": {
+          "train": [
+            0,
+            179256
+          ],
+          "validation": [
+            179256,
+            217668
+          ],
+          "test": [
+            217668,
+            256081
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_7.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256086,
+        "native_boundaries": {
+          "train": [
+            0,
+            179260
+          ],
+          "validation": [
+            179260,
+            217673
+          ],
+          "test": [
+            217673,
+            256086
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_8.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F04_KA04_9.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256002,
+        "native_boundaries": {
+          "train": [
+            0,
+            179201
+          ],
+          "validation": [
+            179201,
+            217601
+          ],
+          "test": [
+            217601,
+            256002
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F04",
+        "record_id": "N15_M07_F04_KA04_9"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_1.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256004,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217603
+          ],
+          "test": [
+            217603,
+            256004
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_1"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_10.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_10"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_11.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256002,
+        "native_boundaries": {
+          "train": [
+            0,
+            179201
+          ],
+          "validation": [
+            179201,
+            217601
+          ],
+          "test": [
+            217601,
+            256002
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_11"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_12.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256000,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256000
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_12"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_13.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_13"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_14.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256097,
+        "native_boundaries": {
+          "train": [
+            0,
+            179267
+          ],
+          "validation": [
+            179267,
+            217682
+          ],
+          "test": [
+            217682,
+            256097
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_14"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_15.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256093,
+        "native_boundaries": {
+          "train": [
+            0,
+            179265
+          ],
+          "validation": [
+            179265,
+            217679
+          ],
+          "test": [
+            217679,
+            256093
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_15"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_16.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256086,
+        "native_boundaries": {
+          "train": [
+            0,
+            179260
+          ],
+          "validation": [
+            179260,
+            217673
+          ],
+          "test": [
+            217673,
+            256086
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_16"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_17.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_17"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_18.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_18"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_19.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_19"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_2.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 262062,
+        "native_boundaries": {
+          "train": [
+            0,
+            183443
+          ],
+          "validation": [
+            183443,
+            222752
+          ],
+          "test": [
+            222752,
+            262062
+          ]
+        },
+        "windows": {
+          "train": 64,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_20.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_20"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_3.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 257144,
+        "native_boundaries": {
+          "train": [
+            0,
+            180000
+          ],
+          "validation": [
+            180000,
+            218572
+          ],
+          "test": [
+            218572,
+            257144
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_3"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_4.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256088,
+        "native_boundaries": {
+          "train": [
+            0,
+            179261
+          ],
+          "validation": [
+            179261,
+            217674
+          ],
+          "test": [
+            217674,
+            256088
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_4"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_5.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_5"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_6.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256002,
+        "native_boundaries": {
+          "train": [
+            0,
+            179201
+          ],
+          "validation": [
+            179201,
+            217601
+          ],
+          "test": [
+            217601,
+            256002
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_6"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_7.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256125,
+        "native_boundaries": {
+          "train": [
+            0,
+            179287
+          ],
+          "validation": [
+            179287,
+            217706
+          ],
+          "test": [
+            217706,
+            256125
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_7"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_8.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256003,
+        "native_boundaries": {
+          "train": [
+            0,
+            179202
+          ],
+          "validation": [
+            179202,
+            217602
+          ],
+          "test": [
+            217602,
+            256003
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_8"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/pu/extracted/KA04/N15_M07_F10_KA04_9.mat",
+        "label": "outer_race",
+        "native_rate_hz": 64000,
+        "target_rate_hz": 12000,
+        "native_samples": 256001,
+        "native_boundaries": {
+          "train": [
+            0,
+            179200
+          ],
+          "validation": [
+            179200,
+            217600
+          ],
+          "test": [
+            217600,
+            256001
+          ]
+        },
+        "windows": {
+          "train": 62,
+          "validation": 11,
+          "test": 11
+        },
+        "condition": "N15_M07_F10",
+        "record_id": "N15_M07_F10_KA04_9"
+      }
+    ],
+    "window": 2048,
+    "stride": 512,
+    "counts": {
+      "train": {
+        "normal": 4971,
+        "inner_race": 4969,
+        "outer_race": 4964
+      },
+      "validation": {
+        "normal": 880,
+        "inner_race": 880,
+        "outer_race": 880
+      },
+      "test": {
+        "normal": 880,
+        "inner_race": 880,
+        "outer_race": 880
+      }
+    }
+  },
+  "F_SEU": {
+    "task": "F_SEU",
+    "records": [
+      {
+        "path": "\u6570\u636e\u96c6/external/seu/health_30_2.csv",
+        "label": "normal",
+        "native_rate_hz": 5120,
+        "target_rate_hz": 12000,
+        "native_samples": 1048560,
+        "native_boundaries": {
+          "train": [
+            0,
+            733992
+          ],
+          "validation": [
+            733992,
+            891276
+          ],
+          "test": [
+            891276,
+            1048560
+          ]
+        },
+        "windows": {
+          "train": 3356,
+          "validation": 716,
+          "test": 716
+        },
+        "condition": "30_2 (source identifier; not rewritten as rpm)",
+        "record_id": "health_30_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/seu/inner_30_2.csv",
+        "label": "inner_race",
+        "native_rate_hz": 5120,
+        "target_rate_hz": 12000,
+        "native_samples": 1048560,
+        "native_boundaries": {
+          "train": [
+            0,
+            733992
+          ],
+          "validation": [
+            733992,
+            891276
+          ],
+          "test": [
+            891276,
+            1048560
+          ]
+        },
+        "windows": {
+          "train": 3356,
+          "validation": 716,
+          "test": 716
+        },
+        "condition": "30_2 (source identifier; not rewritten as rpm)",
+        "record_id": "inner_30_2"
+      },
+      {
+        "path": "\u6570\u636e\u96c6/external/seu/outer_30_2.csv",
+        "label": "outer_race",
+        "native_rate_hz": 5120,
+        "target_rate_hz": 12000,
+        "native_samples": 1048560,
+        "native_boundaries": {
+          "train": [
+            0,
+            733992
+          ],
+          "validation": [
+            733992,
+            891276
+          ],
+          "test": [
+            891276,
+            1048560
+          ]
+        },
+        "windows": {
+          "train": 3356,
+          "validation": 716,
+          "test": 716
+        },
+        "condition": "30_2 (source identifier; not rewritten as rpm)",
+        "record_id": "outer_30_2"
+      }
+    ],
+    "window": 2048,
+    "stride": 512,
+    "counts": {
+      "train": {
+        "normal": 3356,
+        "inner_race": 3356,
+        "outer_race": 3356
+      },
+      "validation": {
+        "normal": 716,
+        "inner_race": 716,
+        "outer_race": 716
+      },
+      "test": {
+        "normal": 716,
+        "inner_race": 716,
+        "outer_race": 716
+      }
+    }
+  }
+}

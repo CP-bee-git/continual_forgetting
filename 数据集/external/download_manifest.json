@@ -1,0 +1,29 @@
+[
+  {
+    "dataset": "seu",
+    "path": "数据集/external/seu/health_30_2.csv",
+    "bytes": 80208353,
+    "checksum_algorithm": "git-blob-sha1",
+    "checksum": "9b54d93b4a0583837cf5ef4336760a7a727d4785",
+    "source": "https://api.github.com/repos/cathysiyu/Mechanical-datasets/git/blobs/9b54d93b4a0583837cf5ef4336760a7a727d4785",
+    "verified": true
+  },
+  {
+    "dataset": "seu",
+    "path": "数据集/external/seu/inner_30_2.csv",
+    "bytes": 80291118,
+    "checksum_algorithm": "git-blob-sha1",
+    "checksum": "156ecf9446e17bc1fe7c3da169973793228c45db",
+    "source": "https://api.github.com/repos/cathysiyu/Mechanical-datasets/git/blobs/156ecf9446e17bc1fe7c3da169973793228c45db",
+    "verified": true
+  },
+  {
+    "dataset": "seu",
+    "path": "数据集/external/seu/outer_30_2.csv",
+    "bytes": 80174707,
+    "checksum_algorithm": "git-blob-sha1",
+    "checksum": "154cdc24b50d4ed4278313ebcc41ba80737f00bd",
+    "source": "https://api.github.com/repos/cathysiyu/Mechanical-datasets/git/blobs/154cdc24b50d4ed4278313ebcc41ba80737f00bd",
+    "verified": true
+  }
+]

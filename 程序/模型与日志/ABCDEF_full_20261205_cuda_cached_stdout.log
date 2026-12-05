@@ -1,0 +1,41 @@
+group=condition_holdout loading test split A_CWRU
+group=condition_holdout loading test split B_JNU
+group=condition_holdout loading test split C_UESTC
+group=condition_holdout loading test split D_Ottawa
+group=condition_holdout loading test split E_PU
+group=condition_holdout loading test split F_SEU
+group=condition_holdout seed=2026 loading train/validation A_CWRU
+group=condition_holdout seed=2026 evaluating initial_A on A_CWRU
+group=condition_holdout seed=2026 evaluating initial_A on B_JNU
+group=condition_holdout seed=2026 evaluating initial_A on C_UESTC
+group=condition_holdout seed=2026 evaluating initial_A on D_Ottawa
+group=condition_holdout seed=2026 evaluating initial_A on E_PU
+group=condition_holdout seed=2026 evaluating initial_A on F_SEU
+group=condition_holdout seed=2026 initial_A accuracy={"A_CWRU": 0.939, "B_JNU": 0.463, "C_UESTC": 0.1166, "D_Ottawa": 0.1192, "E_PU": 0.2918, "F_SEU": 0.1716}
+group=condition_holdout seed=2026 loading train/validation B_JNU
+group=condition_holdout seed=2026 evaluating after_B on A_CWRU
+group=condition_holdout seed=2026 evaluating after_B on B_JNU
+group=condition_holdout seed=2026 evaluating after_B on C_UESTC
+group=condition_holdout seed=2026 evaluating after_B on D_Ottawa
+group=condition_holdout seed=2026 evaluating after_B on E_PU
+group=condition_holdout seed=2026 evaluating after_B on F_SEU
+group=condition_holdout seed=2026 after_B accuracy={"A_CWRU": 0.4249, "B_JNU": 0.3223, "C_UESTC": 0.2709, "D_Ottawa": 0.211, "E_PU": 0.1042, "F_SEU": 0.2327}
+group=condition_holdout seed=2026 loading train/validation C_UESTC
+group=condition_holdout seed=2026 evaluating after_C on A_CWRU
+group=condition_holdout seed=2026 evaluating after_C on B_JNU
+group=condition_holdout seed=2026 evaluating after_C on C_UESTC
+group=condition_holdout seed=2026 evaluating after_C on D_Ottawa
+group=condition_holdout seed=2026 evaluating after_C on E_PU
+group=condition_holdout seed=2026 evaluating after_C on F_SEU
+group=condition_holdout seed=2026 after_C accuracy={"A_CWRU": 0.2279, "B_JNU": 0.4508, "C_UESTC": 0.9996, "D_Ottawa": 0.1619, "E_PU": 0.1342, "F_SEU": 0.2}
+group=condition_holdout seed=2026 loading train/validation D_Ottawa
+group=condition_holdout seed=2026 evaluating after_D on A_CWRU
+group=condition_holdout seed=2026 evaluating after_D on B_JNU
+group=condition_holdout seed=2026 evaluating after_D on C_UESTC
+group=condition_holdout seed=2026 evaluating after_D on D_Ottawa
+group=condition_holdout seed=2026 evaluating after_D on E_PU
+group=condition_holdout seed=2026 evaluating after_D on F_SEU
+group=condition_holdout seed=2026 after_D accuracy={"A_CWRU": 0.1656, "B_JNU": 0.5908, "C_UESTC": 0.2611, "D_Ottawa": 0.9048, "E_PU": 0.1238, "F_SEU": 0.0155}
+group=condition_holdout seed=2026 loading train/validation E_PU
+
+[RUN STATUS] 2026-12-05T11:58:58+08:00 interrupted; last complete stage after_D, condition_holdout seed 2026; cause not established. Excluded from final aggregation.

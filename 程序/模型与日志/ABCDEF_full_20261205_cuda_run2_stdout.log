@@ -1,0 +1,301 @@
+group=condition_holdout loading test split A_CWRU
+group=condition_holdout loading test split B_JNU
+group=condition_holdout loading test split C_UESTC
+group=condition_holdout loading test split D_Ottawa
+group=condition_holdout loading test split E_PU
+group=condition_holdout loading test split F_SEU
+group=condition_holdout seed=2026 loading train/validation A_CWRU
+group=condition_holdout seed=2026 evaluating initial_A on A_CWRU
+group=condition_holdout seed=2026 evaluating initial_A on B_JNU
+group=condition_holdout seed=2026 evaluating initial_A on C_UESTC
+group=condition_holdout seed=2026 evaluating initial_A on D_Ottawa
+group=condition_holdout seed=2026 evaluating initial_A on E_PU
+group=condition_holdout seed=2026 evaluating initial_A on F_SEU
+group=condition_holdout seed=2026 initial_A accuracy={"A_CWRU": 0.9215, "B_JNU": 0.3553, "C_UESTC": 0.1134, "D_Ottawa": 0.0696, "E_PU": 0.2934, "F_SEU": 0.2646}
+group=condition_holdout seed=2026 loading train/validation B_JNU
+group=condition_holdout seed=2026 evaluating after_B on A_CWRU
+group=condition_holdout seed=2026 evaluating after_B on B_JNU
+group=condition_holdout seed=2026 evaluating after_B on C_UESTC
+group=condition_holdout seed=2026 evaluating after_B on D_Ottawa
+group=condition_holdout seed=2026 evaluating after_B on E_PU
+group=condition_holdout seed=2026 evaluating after_B on F_SEU
+group=condition_holdout seed=2026 after_B accuracy={"A_CWRU": 0.5157, "B_JNU": 0.3295, "C_UESTC": 0.2707, "D_Ottawa": 0.198, "E_PU": 0.3226, "F_SEU": 0.2345}
+group=condition_holdout seed=2026 loading train/validation C_UESTC
+group=condition_holdout seed=2026 evaluating after_C on A_CWRU
+group=condition_holdout seed=2026 evaluating after_C on B_JNU
+group=condition_holdout seed=2026 evaluating after_C on C_UESTC
+group=condition_holdout seed=2026 evaluating after_C on D_Ottawa
+group=condition_holdout seed=2026 evaluating after_C on E_PU
+group=condition_holdout seed=2026 evaluating after_C on F_SEU
+group=condition_holdout seed=2026 after_C accuracy={"A_CWRU": 0.259, "B_JNU": 0.4214, "C_UESTC": 0.9995, "D_Ottawa": 0.1639, "E_PU": 0.1519, "F_SEU": 0.194}
+group=condition_holdout seed=2026 loading train/validation D_Ottawa
+group=condition_holdout seed=2026 evaluating after_D on A_CWRU
+group=condition_holdout seed=2026 evaluating after_D on B_JNU
+group=condition_holdout seed=2026 evaluating after_D on C_UESTC
+group=condition_holdout seed=2026 evaluating after_D on D_Ottawa
+group=condition_holdout seed=2026 evaluating after_D on E_PU
+group=condition_holdout seed=2026 evaluating after_D on F_SEU
+group=condition_holdout seed=2026 after_D accuracy={"A_CWRU": 0.1463, "B_JNU": 0.5937, "C_UESTC": 0.2838, "D_Ottawa": 0.9088, "E_PU": 0.1287, "F_SEU": 0.0282}
+group=condition_holdout seed=2026 loading train/validation E_PU
+group=condition_holdout seed=2026 evaluating after_E on A_CWRU
+group=condition_holdout seed=2026 evaluating after_E on B_JNU
+group=condition_holdout seed=2026 evaluating after_E on C_UESTC
+group=condition_holdout seed=2026 evaluating after_E on D_Ottawa
+group=condition_holdout seed=2026 evaluating after_E on E_PU
+group=condition_holdout seed=2026 evaluating after_E on F_SEU
+group=condition_holdout seed=2026 after_E accuracy={"A_CWRU": 0.1829, "B_JNU": 0.2283, "C_UESTC": 0.3083, "D_Ottawa": 0.3195, "E_PU": 0.5439, "F_SEU": 0.2032}
+group=condition_holdout seed=2026 loading train/validation F_SEU
+group=condition_holdout seed=2026 evaluating after_F on A_CWRU
+group=condition_holdout seed=2026 evaluating after_F on B_JNU
+group=condition_holdout seed=2026 evaluating after_F on C_UESTC
+group=condition_holdout seed=2026 evaluating after_F on D_Ottawa
+group=condition_holdout seed=2026 evaluating after_F on E_PU
+group=condition_holdout seed=2026 evaluating after_F on F_SEU
+group=condition_holdout seed=2026 after_F accuracy={"A_CWRU": 0.1946, "B_JNU": 0.1321, "C_UESTC": 0.0082, "D_Ottawa": 0.0343, "E_PU": 0.2248, "F_SEU": 0.7971}
+group=condition_holdout seed=2027 loading train/validation A_CWRU
+group=condition_holdout seed=2027 evaluating initial_A on A_CWRU
+group=condition_holdout seed=2027 evaluating initial_A on B_JNU
+group=condition_holdout seed=2027 evaluating initial_A on C_UESTC
+group=condition_holdout seed=2027 evaluating initial_A on D_Ottawa
+group=condition_holdout seed=2027 evaluating initial_A on E_PU
+group=condition_holdout seed=2027 evaluating initial_A on F_SEU
+group=condition_holdout seed=2027 initial_A accuracy={"A_CWRU": 0.9284, "B_JNU": 0.2814, "C_UESTC": 0.2591, "D_Ottawa": 0.1157, "E_PU": 0.3739, "F_SEU": 0.2547}
+group=condition_holdout seed=2027 loading train/validation B_JNU
+group=condition_holdout seed=2027 evaluating after_B on A_CWRU
+group=condition_holdout seed=2027 evaluating after_B on B_JNU
+group=condition_holdout seed=2027 evaluating after_B on C_UESTC
+group=condition_holdout seed=2027 evaluating after_B on D_Ottawa
+group=condition_holdout seed=2027 evaluating after_B on E_PU
+group=condition_holdout seed=2027 evaluating after_B on F_SEU
+group=condition_holdout seed=2027 after_B accuracy={"A_CWRU": 0.4919, "B_JNU": 0.3869, "C_UESTC": 0.3267, "D_Ottawa": 0.1726, "E_PU": 0.3742, "F_SEU": 0.2936}
+group=condition_holdout seed=2027 loading train/validation C_UESTC
+group=condition_holdout seed=2027 evaluating after_C on A_CWRU
+group=condition_holdout seed=2027 evaluating after_C on B_JNU
+group=condition_holdout seed=2027 evaluating after_C on C_UESTC
+group=condition_holdout seed=2027 evaluating after_C on D_Ottawa
+group=condition_holdout seed=2027 evaluating after_C on E_PU
+group=condition_holdout seed=2027 evaluating after_C on F_SEU
+group=condition_holdout seed=2027 after_C accuracy={"A_CWRU": 0.381, "B_JNU": 0.5628, "C_UESTC": 0.968, "D_Ottawa": 0.1405, "E_PU": 0.1637, "F_SEU": 0.1925}
+group=condition_holdout seed=2027 loading train/validation D_Ottawa
+group=condition_holdout seed=2027 evaluating after_D on A_CWRU
+group=condition_holdout seed=2027 evaluating after_D on B_JNU
+group=condition_holdout seed=2027 evaluating after_D on C_UESTC
+group=condition_holdout seed=2027 evaluating after_D on D_Ottawa
+group=condition_holdout seed=2027 evaluating after_D on E_PU
+group=condition_holdout seed=2027 evaluating after_D on F_SEU
+group=condition_holdout seed=2027 after_D accuracy={"A_CWRU": 0.128, "B_JNU": 0.5162, "C_UESTC": 0.2832, "D_Ottawa": 0.9022, "E_PU": 0.1812, "F_SEU": 0.0214}
+group=condition_holdout seed=2027 loading train/validation E_PU
+group=condition_holdout seed=2027 evaluating after_E on A_CWRU
+group=condition_holdout seed=2027 evaluating after_E on B_JNU
+group=condition_holdout seed=2027 evaluating after_E on C_UESTC
+group=condition_holdout seed=2027 evaluating after_E on D_Ottawa
+group=condition_holdout seed=2027 evaluating after_E on E_PU
+group=condition_holdout seed=2027 evaluating after_E on F_SEU
+group=condition_holdout seed=2027 after_E accuracy={"A_CWRU": 0.2673, "B_JNU": 0.2577, "C_UESTC": 0.5145, "D_Ottawa": 0.2098, "E_PU": 0.6063, "F_SEU": 0.2003}
+group=condition_holdout seed=2027 loading train/validation F_SEU
+group=condition_holdout seed=2027 evaluating after_F on A_CWRU
+group=condition_holdout seed=2027 evaluating after_F on B_JNU
+group=condition_holdout seed=2027 evaluating after_F on C_UESTC
+group=condition_holdout seed=2027 evaluating after_F on D_Ottawa
+group=condition_holdout seed=2027 evaluating after_F on E_PU
+group=condition_holdout seed=2027 evaluating after_F on F_SEU
+group=condition_holdout seed=2027 after_F accuracy={"A_CWRU": 0.4327, "B_JNU": 0.0653, "C_UESTC": 0.1844, "D_Ottawa": 0.189, "E_PU": 0.3426, "F_SEU": 0.7872}
+group=condition_holdout seed=2028 loading train/validation A_CWRU
+group=condition_holdout seed=2028 evaluating initial_A on A_CWRU
+group=condition_holdout seed=2028 evaluating initial_A on B_JNU
+group=condition_holdout seed=2028 evaluating initial_A on C_UESTC
+group=condition_holdout seed=2028 evaluating initial_A on D_Ottawa
+group=condition_holdout seed=2028 evaluating initial_A on E_PU
+group=condition_holdout seed=2028 evaluating initial_A on F_SEU
+group=condition_holdout seed=2028 initial_A accuracy={"A_CWRU": 0.9002, "B_JNU": 0.2283, "C_UESTC": 0.1779, "D_Ottawa": 0.1691, "E_PU": 0.3199, "F_SEU": 0.213}
+group=condition_holdout seed=2028 loading train/validation B_JNU
+group=condition_holdout seed=2028 evaluating after_B on A_CWRU
+group=condition_holdout seed=2028 evaluating after_B on B_JNU
+group=condition_holdout seed=2028 evaluating after_B on C_UESTC
+group=condition_holdout seed=2028 evaluating after_B on D_Ottawa
+group=condition_holdout seed=2028 evaluating after_B on E_PU
+group=condition_holdout seed=2028 evaluating after_B on F_SEU
+group=condition_holdout seed=2028 after_B accuracy={"A_CWRU": 0.4942, "B_JNU": 0.3173, "C_UESTC": 0.278, "D_Ottawa": 0.1997, "E_PU": 0.3754, "F_SEU": 0.2005}
+group=condition_holdout seed=2028 loading train/validation C_UESTC
+group=condition_holdout seed=2028 evaluating after_C on A_CWRU
+group=condition_holdout seed=2028 evaluating after_C on B_JNU
+group=condition_holdout seed=2028 evaluating after_C on C_UESTC
+group=condition_holdout seed=2028 evaluating after_C on D_Ottawa
+group=condition_holdout seed=2028 evaluating after_C on E_PU
+group=condition_holdout seed=2028 evaluating after_C on F_SEU
+group=condition_holdout seed=2028 after_C accuracy={"A_CWRU": 0.2995, "B_JNU": 0.5104, "C_UESTC": 0.9953, "D_Ottawa": 0.1397, "E_PU": 0.1009, "F_SEU": 0.1987}
+group=condition_holdout seed=2028 loading train/validation D_Ottawa
+group=condition_holdout seed=2028 evaluating after_D on A_CWRU
+group=condition_holdout seed=2028 evaluating after_D on B_JNU
+group=condition_holdout seed=2028 evaluating after_D on C_UESTC
+group=condition_holdout seed=2028 evaluating after_D on D_Ottawa
+group=condition_holdout seed=2028 evaluating after_D on E_PU
+group=condition_holdout seed=2028 evaluating after_D on F_SEU
+group=condition_holdout seed=2028 after_D accuracy={"A_CWRU": 0.1349, "B_JNU": 0.575, "C_UESTC": 0.3348, "D_Ottawa": 0.901, "E_PU": 0.1799, "F_SEU": 0.0137}
+group=condition_holdout seed=2028 loading train/validation E_PU
+group=condition_holdout seed=2028 evaluating after_E on A_CWRU
+group=condition_holdout seed=2028 evaluating after_E on B_JNU
+group=condition_holdout seed=2028 evaluating after_E on C_UESTC
+group=condition_holdout seed=2028 evaluating after_E on D_Ottawa
+group=condition_holdout seed=2028 evaluating after_E on E_PU
+group=condition_holdout seed=2028 evaluating after_E on F_SEU
+group=condition_holdout seed=2028 after_E accuracy={"A_CWRU": 0.1792, "B_JNU": 0.285, "C_UESTC": 0.3768, "D_Ottawa": 0.2384, "E_PU": 0.61, "F_SEU": 0.2}
+group=condition_holdout seed=2028 loading train/validation F_SEU
+group=condition_holdout seed=2028 evaluating after_F on A_CWRU
+group=condition_holdout seed=2028 evaluating after_F on B_JNU
+group=condition_holdout seed=2028 evaluating after_F on C_UESTC
+group=condition_holdout seed=2028 evaluating after_F on D_Ottawa
+group=condition_holdout seed=2028 evaluating after_F on E_PU
+group=condition_holdout seed=2028 evaluating after_F on F_SEU
+group=condition_holdout seed=2028 after_F accuracy={"A_CWRU": 0.3619, "B_JNU": 0.1637, "C_UESTC": 0.4829, "D_Ottawa": 0.0987, "E_PU": 0.0038, "F_SEU": 0.7638}
+group=shared_topic loading test split A_CWRU
+group=shared_topic loading test split B_JNU
+group=shared_topic loading test split C_UESTC
+group=shared_topic loading test split D_Ottawa
+group=shared_topic loading test split E_PU
+group=shared_topic loading test split F_SEU
+group=shared_topic seed=2026 loading train/validation A_CWRU
+group=shared_topic seed=2026 evaluating initial_A on A_CWRU
+group=shared_topic seed=2026 evaluating initial_A on B_JNU
+group=shared_topic seed=2026 evaluating initial_A on C_UESTC
+group=shared_topic seed=2026 evaluating initial_A on D_Ottawa
+group=shared_topic seed=2026 evaluating initial_A on E_PU
+group=shared_topic seed=2026 evaluating initial_A on F_SEU
+group=shared_topic seed=2026 initial_A accuracy={"A_CWRU": 0.848, "B_JNU": 0.1062, "C_UESTC": 0.315, "D_Ottawa": 0.0563, "E_PU": 0.2652, "F_SEU": 0.2982}
+group=shared_topic seed=2026 loading train/validation B_JNU
+group=shared_topic seed=2026 evaluating after_B on A_CWRU
+group=shared_topic seed=2026 evaluating after_B on B_JNU
+group=shared_topic seed=2026 evaluating after_B on C_UESTC
+group=shared_topic seed=2026 evaluating after_B on D_Ottawa
+group=shared_topic seed=2026 evaluating after_B on E_PU
+group=shared_topic seed=2026 evaluating after_B on F_SEU
+group=shared_topic seed=2026 after_B accuracy={"A_CWRU": 0.351, "B_JNU": 0.369, "C_UESTC": 0.3054, "D_Ottawa": 0.1255, "E_PU": 0.3648, "F_SEU": 0.1995}
+group=shared_topic seed=2026 loading train/validation C_UESTC
+group=shared_topic seed=2026 evaluating after_C on A_CWRU
+group=shared_topic seed=2026 evaluating after_C on B_JNU
+group=shared_topic seed=2026 evaluating after_C on C_UESTC
+group=shared_topic seed=2026 evaluating after_C on D_Ottawa
+group=shared_topic seed=2026 evaluating after_C on E_PU
+group=shared_topic seed=2026 evaluating after_C on F_SEU
+group=shared_topic seed=2026 after_C accuracy={"A_CWRU": 0.4436, "B_JNU": 0.3589, "C_UESTC": 0.9984, "D_Ottawa": 0.1591, "E_PU": 0.023, "F_SEU": 0.2273}
+group=shared_topic seed=2026 loading train/validation D_Ottawa
+group=shared_topic seed=2026 evaluating after_D on A_CWRU
+group=shared_topic seed=2026 evaluating after_D on B_JNU
+group=shared_topic seed=2026 evaluating after_D on C_UESTC
+group=shared_topic seed=2026 evaluating after_D on D_Ottawa
+group=shared_topic seed=2026 evaluating after_D on E_PU
+group=shared_topic seed=2026 evaluating after_D on F_SEU
+group=shared_topic seed=2026 after_D accuracy={"A_CWRU": 0.2439, "B_JNU": 0.6202, "C_UESTC": 0.3846, "D_Ottawa": 0.9463, "E_PU": 0.1603, "F_SEU": 0.0083}
+group=shared_topic seed=2026 loading train/validation E_PU
+group=shared_topic seed=2026 evaluating after_E on A_CWRU
+group=shared_topic seed=2026 evaluating after_E on B_JNU
+group=shared_topic seed=2026 evaluating after_E on C_UESTC
+group=shared_topic seed=2026 evaluating after_E on D_Ottawa
+group=shared_topic seed=2026 evaluating after_E on E_PU
+group=shared_topic seed=2026 evaluating after_E on F_SEU
+group=shared_topic seed=2026 after_E accuracy={"A_CWRU": 0.1174, "B_JNU": 0.1493, "C_UESTC": 0.0818, "D_Ottawa": 0.3173, "E_PU": 0.3755, "F_SEU": 0.2}
+group=shared_topic seed=2026 loading train/validation F_SEU
+group=shared_topic seed=2026 evaluating after_F on A_CWRU
+group=shared_topic seed=2026 evaluating after_F on B_JNU
+group=shared_topic seed=2026 evaluating after_F on C_UESTC
+group=shared_topic seed=2026 evaluating after_F on D_Ottawa
+group=shared_topic seed=2026 evaluating after_F on E_PU
+group=shared_topic seed=2026 evaluating after_F on F_SEU
+group=shared_topic seed=2026 after_F accuracy={"A_CWRU": 0.3948, "B_JNU": 0.1285, "C_UESTC": 0.2467, "D_Ottawa": 0.3695, "E_PU": 0.3856, "F_SEU": 0.7763}
+group=shared_topic seed=2027 loading train/validation A_CWRU
+group=shared_topic seed=2027 evaluating initial_A on A_CWRU
+group=shared_topic seed=2027 evaluating initial_A on B_JNU
+group=shared_topic seed=2027 evaluating initial_A on C_UESTC
+group=shared_topic seed=2027 evaluating initial_A on D_Ottawa
+group=shared_topic seed=2027 evaluating initial_A on E_PU
+group=shared_topic seed=2027 evaluating initial_A on F_SEU
+group=shared_topic seed=2027 initial_A accuracy={"A_CWRU": 0.8234, "B_JNU": 0.1486, "C_UESTC": 0.2771, "D_Ottawa": 0.1208, "E_PU": 0.2917, "F_SEU": 0.2038}
+group=shared_topic seed=2027 loading train/validation B_JNU
+group=shared_topic seed=2027 evaluating after_B on A_CWRU
+group=shared_topic seed=2027 evaluating after_B on B_JNU
+group=shared_topic seed=2027 evaluating after_B on C_UESTC
+group=shared_topic seed=2027 evaluating after_B on D_Ottawa
+group=shared_topic seed=2027 evaluating after_B on E_PU
+group=shared_topic seed=2027 evaluating after_B on F_SEU
+group=shared_topic seed=2027 after_B accuracy={"A_CWRU": 0.1671, "B_JNU": 0.3144, "C_UESTC": 0.0511, "D_Ottawa": 0.2266, "E_PU": 0.421, "F_SEU": 0.1886}
+group=shared_topic seed=2027 loading train/validation C_UESTC
+group=shared_topic seed=2027 evaluating after_C on A_CWRU
+group=shared_topic seed=2027 evaluating after_C on B_JNU
+group=shared_topic seed=2027 evaluating after_C on C_UESTC
+group=shared_topic seed=2027 evaluating after_C on D_Ottawa
+group=shared_topic seed=2027 evaluating after_C on E_PU
+group=shared_topic seed=2027 evaluating after_C on F_SEU
+group=shared_topic seed=2027 after_C accuracy={"A_CWRU": 0.2208, "B_JNU": 0.6167, "C_UESTC": 0.9473, "D_Ottawa": 0.1673, "E_PU": 0.1446, "F_SEU": 0.1993}
+group=shared_topic seed=2027 loading train/validation D_Ottawa
+group=shared_topic seed=2027 evaluating after_D on A_CWRU
+group=shared_topic seed=2027 evaluating after_D on B_JNU
+group=shared_topic seed=2027 evaluating after_D on C_UESTC
+group=shared_topic seed=2027 evaluating after_D on D_Ottawa
+group=shared_topic seed=2027 evaluating after_D on E_PU
+group=shared_topic seed=2027 evaluating after_D on F_SEU
+group=shared_topic seed=2027 after_D accuracy={"A_CWRU": 0.0758, "B_JNU": 0.3439, "C_UESTC": 0.3165, "D_Ottawa": 0.9593, "E_PU": 0.2717, "F_SEU": 0.0171}
+group=shared_topic seed=2027 loading train/validation E_PU
+group=shared_topic seed=2027 evaluating after_E on A_CWRU
+group=shared_topic seed=2027 evaluating after_E on B_JNU
+group=shared_topic seed=2027 evaluating after_E on C_UESTC
+group=shared_topic seed=2027 evaluating after_E on D_Ottawa
+group=shared_topic seed=2027 evaluating after_E on E_PU
+group=shared_topic seed=2027 evaluating after_E on F_SEU
+group=shared_topic seed=2027 after_E accuracy={"A_CWRU": 0.1199, "B_JNU": 0.1644, "C_UESTC": 0.0, "D_Ottawa": 0.3299, "E_PU": 0.3713, "F_SEU": 0.2037}
+group=shared_topic seed=2027 loading train/validation F_SEU
+group=shared_topic seed=2027 evaluating after_F on A_CWRU
+group=shared_topic seed=2027 evaluating after_F on B_JNU
+group=shared_topic seed=2027 evaluating after_F on C_UESTC
+group=shared_topic seed=2027 evaluating after_F on D_Ottawa
+group=shared_topic seed=2027 evaluating after_F on E_PU
+group=shared_topic seed=2027 evaluating after_F on F_SEU
+group=shared_topic seed=2027 after_F accuracy={"A_CWRU": 0.1985, "B_JNU": 0.0258, "C_UESTC": 0.1499, "D_Ottawa": 0.1673, "E_PU": 0.0165, "F_SEU": 0.7136}
+group=shared_topic seed=2028 loading train/validation A_CWRU
+group=shared_topic seed=2028 evaluating initial_A on A_CWRU
+group=shared_topic seed=2028 evaluating initial_A on B_JNU
+group=shared_topic seed=2028 evaluating initial_A on C_UESTC
+group=shared_topic seed=2028 evaluating initial_A on D_Ottawa
+group=shared_topic seed=2028 evaluating initial_A on E_PU
+group=shared_topic seed=2028 evaluating initial_A on F_SEU
+group=shared_topic seed=2028 initial_A accuracy={"A_CWRU": 0.8305, "B_JNU": 0.1321, "C_UESTC": 0.2556, "D_Ottawa": 0.1788, "E_PU": 0.3509, "F_SEU": 0.207}
+group=shared_topic seed=2028 loading train/validation B_JNU
+group=shared_topic seed=2028 evaluating after_B on A_CWRU
+group=shared_topic seed=2028 evaluating after_B on B_JNU
+group=shared_topic seed=2028 evaluating after_B on C_UESTC
+group=shared_topic seed=2028 evaluating after_B on D_Ottawa
+group=shared_topic seed=2028 evaluating after_B on E_PU
+group=shared_topic seed=2028 evaluating after_B on F_SEU
+group=shared_topic seed=2028 after_B accuracy={"A_CWRU": 0.3215, "B_JNU": 0.3604, "C_UESTC": 0.2078, "D_Ottawa": 0.1909, "E_PU": 0.3303, "F_SEU": 0.1482}
+group=shared_topic seed=2028 loading train/validation C_UESTC
+group=shared_topic seed=2028 evaluating after_C on A_CWRU
+group=shared_topic seed=2028 evaluating after_C on B_JNU
+group=shared_topic seed=2028 evaluating after_C on C_UESTC
+group=shared_topic seed=2028 evaluating after_C on D_Ottawa
+group=shared_topic seed=2028 evaluating after_C on E_PU
+group=shared_topic seed=2028 evaluating after_C on F_SEU
+group=shared_topic seed=2028 after_C accuracy={"A_CWRU": 0.3494, "B_JNU": 0.5808, "C_UESTC": 0.998, "D_Ottawa": 0.1682, "E_PU": 0.038, "F_SEU": 0.1802}
+group=shared_topic seed=2028 loading train/validation D_Ottawa
+group=shared_topic seed=2028 evaluating after_D on A_CWRU
+group=shared_topic seed=2028 evaluating after_D on B_JNU
+group=shared_topic seed=2028 evaluating after_D on C_UESTC
+group=shared_topic seed=2028 evaluating after_D on D_Ottawa
+group=shared_topic seed=2028 evaluating after_D on E_PU
+group=shared_topic seed=2028 evaluating after_D on F_SEU
+group=shared_topic seed=2028 after_D accuracy={"A_CWRU": 0.0398, "B_JNU": 0.1665, "C_UESTC": 0.232, "D_Ottawa": 0.958, "E_PU": 0.2193, "F_SEU": 0.0467}
+group=shared_topic seed=2028 loading train/validation E_PU
+group=shared_topic seed=2028 evaluating after_E on A_CWRU
+group=shared_topic seed=2028 evaluating after_E on B_JNU
+group=shared_topic seed=2028 evaluating after_E on C_UESTC
+group=shared_topic seed=2028 evaluating after_E on D_Ottawa
+group=shared_topic seed=2028 evaluating after_E on E_PU
+group=shared_topic seed=2028 evaluating after_E on F_SEU
+group=shared_topic seed=2028 after_E accuracy={"A_CWRU": 0.2039, "B_JNU": 0.1651, "C_UESTC": 0.1891, "D_Ottawa": 0.2071, "E_PU": 0.3405, "F_SEU": 0.1996}
+group=shared_topic seed=2028 loading train/validation F_SEU
+group=shared_topic seed=2028 evaluating after_F on A_CWRU
+group=shared_topic seed=2028 evaluating after_F on B_JNU
+group=shared_topic seed=2028 evaluating after_F on C_UESTC
+group=shared_topic seed=2028 evaluating after_F on D_Ottawa
+group=shared_topic seed=2028 evaluating after_F on E_PU
+group=shared_topic seed=2028 evaluating after_F on F_SEU
+group=shared_topic seed=2028 after_F accuracy={"A_CWRU": 0.179, "B_JNU": 0.1579, "C_UESTC": 0.1535, "D_Ottawa": 0.2292, "E_PU": 0.4646, "F_SEU": 0.777}
+Completed ABCDEF full-manifest run: 程序/模型与日志/ABCDEF_full_20261205_cuda_run2

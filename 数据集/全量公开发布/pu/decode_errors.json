@@ -1,0 +1,12 @@
+[
+  {
+    "bearing": "KA08",
+    "archive": "KA08.rar",
+    "archive_sha256": "aa5c16a379859f67018e23818d671bd12a5c820eb75d02d3a037a16b8a06fd7f",
+    "member": "KA08/N15_M01_F10_KA08_2.mat",
+    "member_sha256": "e137cbb2368caa8bd56889eff8609d2569d2c196a85107e16aa4740437f2ccb3",
+    "error_type": "TypeError",
+    "error": "Expecting matrix here",
+    "status": "unreadable_official_mat_member"
+  }
+]

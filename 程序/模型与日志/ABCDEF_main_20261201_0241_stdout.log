@@ -1,0 +1,156 @@
+Device diagnostics: {"python": "/home/w-ubuntu/python_env/Python-3.12.0/python", "python_version": "3.12.0", "torch": "2.14.0.dev20260803+cu130", "torch_cuda": "13.0", "cuda_available": true, "cuda_visible_devices": null, "device": "cuda", "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU"}
+Loading data on cuda
+A_CWRU: {'train': {'normal': 330, 'inner_race': 162, 'outer_race': 163}, 'validation': {'normal': 68, 'inner_race': 32, 'outer_race': 32}, 'test': {'normal': 68, 'inner_race': 32, 'outer_race': 32}}
+B_JNU: {'train': {'normal': 489, 'inner_race': 161, 'outer_race': 161}, 'validation': {'normal': 102, 'inner_race': 32, 'outer_race': 32}, 'test': {'normal': 102, 'inner_race': 32, 'outer_race': 32}}
+C_UESTC: {'train': {'normal': 212, 'inner_race': 212, 'outer_race': 212}, 'validation': {'normal': 43, 'inner_race': 43, 'outer_race': 43}, 'test': {'normal': 43, 'inner_race': 43, 'outer_race': 43}}
+D_Ottawa: {'train': {'normal': 924, 'inner_race': 924, 'outer_race': 924}, 'validation': {'normal': 924, 'inner_race': 924, 'outer_race': 924}, 'test': {'normal': 924, 'inner_race': 924, 'outer_race': 924}}
+E_PU: {'train': {'normal': 4971, 'inner_race': 4969, 'outer_race': 4964}, 'validation': {'normal': 880, 'inner_race': 880, 'outer_race': 880}, 'test': {'normal': 880, 'inner_race': 880, 'outer_race': 880}}
+F_SEU: {'train': {'normal': 3356, 'inner_race': 3356, 'outer_race': 3356}, 'validation': {'normal': 716, 'inner_race': 716, 'outer_race': 716}, 'test': {'normal': 716, 'inner_race': 716, 'outer_race': 716}}
+seed=2026 model_device=cuda:0
+seed=2026 stage=initial_A batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2026 initial_A 10/100 steps train_acc=0.881 val_acc=0.515
+seed=2026 initial_A 20/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A 30/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A 40/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A 50/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A 60/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A 70/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A 80/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A 90/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A 100/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 initial_A tests={'A_CWRU': 1.0, 'B_JNU': 0.6145, 'C_UESTC': 0.2016, 'D_Ottawa': 0.3095, 'E_PU': 0.1549, 'F_SEU': 0.2053}
+seed=2026 stage=after_B batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2026 after_B 12/100 steps train_acc=0.797 val_acc=0.970
+seed=2026 after_B 24/100 steps train_acc=0.993 val_acc=0.952
+seed=2026 after_B 36/100 steps train_acc=1.000 val_acc=0.988
+seed=2026 after_B 48/100 steps train_acc=1.000 val_acc=0.994
+seed=2026 after_B 60/100 steps train_acc=1.000 val_acc=0.994
+seed=2026 after_B 72/100 steps train_acc=1.000 val_acc=0.994
+seed=2026 after_B 84/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_B 96/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_B 100/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_B tests={'A_CWRU': 1.0, 'B_JNU': 1.0, 'C_UESTC': 0.3333, 'D_Ottawa': 0.3488, 'E_PU': 0.3265, 'F_SEU': 0.3934}
+seed=2026 stage=after_C batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2026 after_C 9/100 steps train_acc=0.896 val_acc=0.977
+seed=2026 after_C 18/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 27/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 36/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 45/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 54/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 63/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 72/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 81/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 90/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 99/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C 100/100 steps train_acc=1.000 val_acc=1.000
+seed=2026 after_C tests={'A_CWRU': 0.2576, 'B_JNU': 0.6988, 'C_UESTC': 1.0, 'D_Ottawa': 0.3333, 'E_PU': 0.3341, 'F_SEU': 0.3333}
+seed=2026 stage=after_D batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2026 after_D 43/100 steps train_acc=0.945 val_acc=0.980
+seed=2026 after_D 86/100 steps train_acc=0.999 val_acc=0.996
+seed=2026 after_D 100/100 steps train_acc=1.000 val_acc=0.995
+seed=2026 after_D tests={'A_CWRU': 0.4848, 'B_JNU': 0.3253, 'C_UESTC': 0.9845, 'D_Ottawa': 0.9964, 'E_PU': 0.4837, 'F_SEU': 0.3482}
+seed=2026 stage=after_E batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2026 after_E 100/100 steps train_acc=0.958 val_acc=0.994
+seed=2026 after_E tests={'A_CWRU': 0.4015, 'B_JNU': 0.3855, 'C_UESTC': 0.7442, 'D_Ottawa': 0.7565, 'E_PU': 0.9928, 'F_SEU': 0.5754}
+seed=2026 stage=after_F batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2026 after_F 100/100 steps train_acc=0.956 val_acc=0.998
+seed=2026 after_F tests={'A_CWRU': 0.2424, 'B_JNU': 0.1928, 'C_UESTC': 0.4806, 'D_Ottawa': 0.3939, 'E_PU': 0.4489, 'F_SEU': 0.9935}
+seed=2027 model_device=cuda:0
+seed=2027 stage=initial_A batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2027 initial_A 10/100 steps train_acc=0.859 val_acc=0.515
+seed=2027 initial_A 20/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A 30/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A 40/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A 50/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A 60/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A 70/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A 80/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A 90/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A 100/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 initial_A tests={'A_CWRU': 1.0, 'B_JNU': 0.3614, 'C_UESTC': 0.3333, 'D_Ottawa': 0.3333, 'E_PU': 0.2939, 'F_SEU': 0.3329}
+seed=2027 stage=after_B batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2027 after_B 12/100 steps train_acc=0.743 val_acc=0.639
+seed=2027 after_B 24/100 steps train_acc=0.991 val_acc=0.988
+seed=2027 after_B 36/100 steps train_acc=1.000 val_acc=0.994
+seed=2027 after_B 48/100 steps train_acc=1.000 val_acc=0.982
+seed=2027 after_B 60/100 steps train_acc=1.000 val_acc=0.982
+seed=2027 after_B 72/100 steps train_acc=1.000 val_acc=0.988
+seed=2027 after_B 84/100 steps train_acc=1.000 val_acc=0.988
+seed=2027 after_B 96/100 steps train_acc=1.000 val_acc=0.988
+seed=2027 after_B 100/100 steps train_acc=1.000 val_acc=0.988
+seed=2027 after_B tests={'A_CWRU': 0.7348, 'B_JNU': 1.0, 'C_UESTC': 0.2868, 'D_Ottawa': 0.3409, 'E_PU': 0.6136, 'F_SEU': 0.3515}
+seed=2027 stage=after_C batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2027 after_C 9/100 steps train_acc=0.861 val_acc=0.682
+seed=2027 after_C 18/100 steps train_acc=0.997 val_acc=0.984
+seed=2027 after_C 27/100 steps train_acc=1.000 val_acc=0.992
+seed=2027 after_C 36/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C 45/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C 54/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C 63/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C 72/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C 81/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C 90/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C 99/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C 100/100 steps train_acc=1.000 val_acc=1.000
+seed=2027 after_C tests={'A_CWRU': 0.25, 'B_JNU': 0.1928, 'C_UESTC': 1.0, 'D_Ottawa': 0.3333, 'E_PU': 0.4053, 'F_SEU': 0.2933}
+seed=2027 stage=after_D batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2027 after_D 43/100 steps train_acc=0.940 val_acc=0.996
+seed=2027 after_D 86/100 steps train_acc=1.000 val_acc=0.997
+seed=2027 after_D 100/100 steps train_acc=1.000 val_acc=0.997
+seed=2027 after_D tests={'A_CWRU': 0.2424, 'B_JNU': 0.1928, 'C_UESTC': 0.9225, 'D_Ottawa': 0.9968, 'E_PU': 0.758, 'F_SEU': 0.2644}
+seed=2027 stage=after_E batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2027 after_E 100/100 steps train_acc=0.970 val_acc=0.995
+seed=2027 after_E tests={'A_CWRU': 0.2273, 'B_JNU': 0.1928, 'C_UESTC': 0.8295, 'D_Ottawa': 0.6696, 'E_PU': 0.9917, 'F_SEU': 0.3608}
+seed=2027 stage=after_F batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2027 after_F 100/100 steps train_acc=0.960 val_acc=0.994
+seed=2027 after_F tests={'A_CWRU': 0.4394, 'B_JNU': 0.1928, 'C_UESTC': 0.5349, 'D_Ottawa': 0.4527, 'E_PU': 0.6814, 'F_SEU': 0.9944}
+seed=2028 model_device=cuda:0
+seed=2028 stage=initial_A batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2028 initial_A 10/100 steps train_acc=0.830 val_acc=0.515
+seed=2028 initial_A 20/100 steps train_acc=1.000 val_acc=0.939
+seed=2028 initial_A 30/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 initial_A 40/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 initial_A 50/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 initial_A 60/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 initial_A 70/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 initial_A 80/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 initial_A 90/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 initial_A 100/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 initial_A tests={'A_CWRU': 1.0, 'B_JNU': 0.2048, 'C_UESTC': 0.3721, 'D_Ottawa': 0.3333, 'E_PU': 0.3379, 'F_SEU': 0.3324}
+seed=2028 stage=after_B batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2028 after_B 12/100 steps train_acc=0.772 val_acc=0.783
+seed=2028 after_B 24/100 steps train_acc=0.992 val_acc=0.952
+seed=2028 after_B 36/100 steps train_acc=1.000 val_acc=0.994
+seed=2028 after_B 48/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_B 60/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_B 72/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_B 84/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_B 96/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_B 100/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_B tests={'A_CWRU': 0.7576, 'B_JNU': 1.0, 'C_UESTC': 0.6124, 'D_Ottawa': 0.4834, 'E_PU': 0.3731, 'F_SEU': 0.3613}
+seed=2028 stage=after_C batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2028 after_C 9/100 steps train_acc=0.944 val_acc=0.891
+seed=2028 after_C 18/100 steps train_acc=1.000 val_acc=0.969
+seed=2028 after_C 27/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 36/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 45/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 54/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 63/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 72/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 81/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 90/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 99/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C 100/100 steps train_acc=1.000 val_acc=1.000
+seed=2028 after_C tests={'A_CWRU': 0.5152, 'B_JNU': 0.2711, 'C_UESTC': 1.0, 'D_Ottawa': 0.3333, 'E_PU': 0.3345, 'F_SEU': 0.3333}
+seed=2028 stage=after_D batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2028 after_D 43/100 steps train_acc=0.950 val_acc=0.990
+seed=2028 after_D 86/100 steps train_acc=0.999 val_acc=0.993
+seed=2028 after_D 100/100 steps train_acc=1.000 val_acc=0.994
+seed=2028 after_D tests={'A_CWRU': 0.2424, 'B_JNU': 0.1928, 'C_UESTC': 0.5271, 'D_Ottawa': 0.9885, 'E_PU': 0.7049, 'F_SEU': 0.331}
+seed=2028 stage=after_E batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2028 after_E 100/100 steps train_acc=0.967 val_acc=0.996
+seed=2028 after_E tests={'A_CWRU': 0.5152, 'B_JNU': 0.6265, 'C_UESTC': 0.4806, 'D_Ottawa': 0.5188, 'E_PU': 0.9966, 'F_SEU': 0.3319}
+seed=2028 stage=after_F batch_device=cuda:0 batch_shape=(64, 2048)
+seed=2028 after_F 100/100 steps train_acc=0.929 val_acc=0.993
+seed=2028 after_F tests={'A_CWRU': 0.2424, 'B_JNU': 0.1928, 'C_UESTC': 0.5116, 'D_Ottawa': 0.4333, 'E_PU': 0.3977, 'F_SEU': 0.9926}
+Saved cross-dataset results to continual_forgetting/程序/模型与日志/ABCDEF_main_20261201_0241

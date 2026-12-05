@@ -1,0 +1,29 @@
+timestamp=2026-12-05T11:25:44+08:00
+Sat Dec  5 11:25:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5060 ...    Off |   00000000:01:00.0 Off |                  N/A |
+| N/A   39C    P2              9W /   70W |      13MiB /   8151MiB |     27%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A           12472      G   /usr/bin/gnome-shell                      2MiB |
++-----------------------------------------------------------------------------------------+
+python: 3.12.0 (main, May  6 2026, 19:25:21) [GCC 13.3.0]
+torch: 2.14.0.dev20260803+cu130 cuda_build: 13.0
+cuda_available: True device_count: 1
+device: NVIDIA GeForce RTX 5060 Laptop GPU
+forward_shape: (8, 5) loss: 1.489107370376587
+backward_and_optimizer_step: PASS elapsed_seconds: 22.298
+allocated_mib: 65.4
+exit: PASS

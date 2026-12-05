@@ -1,0 +1,413 @@
+{
+  "runner": "run_full_dataset_sequence.py",
+  "tasks": [
+    "A_CWRU",
+    "B_JNU",
+    "C_UESTC",
+    "D_Ottawa",
+    "E_PU",
+    "F_SEU"
+  ],
+  "stages": [
+    "initial_A",
+    "after_B",
+    "after_C",
+    "after_D",
+    "after_E",
+    "after_F"
+  ],
+  "datasets": [
+    "CWRU",
+    "JNU",
+    "UESTC",
+    "Ottawa",
+    "PU",
+    "SEU"
+  ],
+  "class_names": [
+    "normal",
+    "inner_race",
+    "outer_race",
+    "ball",
+    "combined"
+  ],
+  "groups": {
+    "condition_holdout": {
+      "description": "工况留出：每个数据源预先留出指定转速/负载/速度谱/工况作为测试集",
+      "split_policy": "test condition fixed before training; other conditions assigned to train/validation"
+    },
+    "shared_topic": {
+      "description": "同主题：跨六个轴承故障数据源，保持数据源独立分组后按共同故障语义评估",
+      "split_policy": "source record/specimen/trial groups are assigned wholly to train/validation/test; source limitations are recorded"
+    }
+  },
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "epochs": 1,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "training_budget": "one shuffled pass over all train windows per domain",
+  "model": {
+    "name": "WDCNN",
+    "trainable_parameters": 54005,
+    "baseline_class_matched_parameters": 54005,
+    "width": 16,
+    "layers": [
+      {
+        "name": "features.1.weight",
+        "shape": [
+          16,
+          1,
+          64
+        ],
+        "numel": 1024
+      },
+      {
+        "name": "features.1.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "features.2.weight",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "features.2.bias",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "features.5.weight",
+        "shape": [
+          32,
+          16,
+          3
+        ],
+        "numel": 1536
+      },
+      {
+        "name": "features.5.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "features.6.weight",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "features.6.bias",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "features.9.weight",
+        "shape": [
+          64,
+          32,
+          3
+        ],
+        "numel": 6144
+      },
+      {
+        "name": "features.9.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.10.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.10.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.13.weight",
+        "shape": [
+          64,
+          64,
+          3
+        ],
+        "numel": 12288
+      },
+      {
+        "name": "features.13.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.14.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.14.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.17.weight",
+        "shape": [
+          64,
+          64,
+          3
+        ],
+        "numel": 12288
+      },
+      {
+        "name": "features.17.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.18.weight",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.18.bias",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "classifier.1.weight",
+        "shape": [
+          100,
+          192
+        ],
+        "numel": 19200
+      },
+      {
+        "name": "classifier.1.bias",
+        "shape": [
+          100
+        ],
+        "numel": 100
+      },
+      {
+        "name": "classifier.2.weight",
+        "shape": [
+          100
+        ],
+        "numel": 100
+      },
+      {
+        "name": "classifier.2.bias",
+        "shape": [
+          100
+        ],
+        "numel": 100
+      },
+      {
+        "name": "classifier.4.weight",
+        "shape": [
+          5,
+          100
+        ],
+        "numel": 500
+      },
+      {
+        "name": "classifier.4.bias",
+        "shape": [
+          5
+        ],
+        "numel": 5
+      }
+    ],
+    "buffers": [
+      {
+        "name": "features.2.running_mean",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "features.2.running_var",
+        "shape": [
+          16
+        ],
+        "numel": 16
+      },
+      {
+        "name": "features.2.num_batches_tracked",
+        "shape": [],
+        "numel": 1
+      },
+      {
+        "name": "features.6.running_mean",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "features.6.running_var",
+        "shape": [
+          32
+        ],
+        "numel": 32
+      },
+      {
+        "name": "features.6.num_batches_tracked",
+        "shape": [],
+        "numel": 1
+      },
+      {
+        "name": "features.10.running_mean",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.10.running_var",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.10.num_batches_tracked",
+        "shape": [],
+        "numel": 1
+      },
+      {
+        "name": "features.14.running_mean",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.14.running_var",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.14.num_batches_tracked",
+        "shape": [],
+        "numel": 1
+      },
+      {
+        "name": "features.18.running_mean",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.18.running_var",
+        "shape": [
+          64
+        ],
+        "numel": 64
+      },
+      {
+        "name": "features.18.num_batches_tracked",
+        "shape": [],
+        "numel": 1
+      },
+      {
+        "name": "classifier.2.running_mean",
+        "shape": [
+          100
+        ],
+        "numel": 100
+      },
+      {
+        "name": "classifier.2.running_var",
+        "shape": [
+          100
+        ],
+        "numel": 100
+      },
+      {
+        "name": "classifier.2.num_batches_tracked",
+        "shape": [],
+        "numel": 1
+      }
+    ]
+  },
+  "preprocessing": {
+    "window": 2048,
+    "stride": 512,
+    "target_rate": 12000,
+    "zscore": "per-window",
+    "resampling": "scipy.signal.resample_poly"
+  },
+  "device": {
+    "python": "/home/w-ubuntu/python_env/Python-3.12.0/python",
+    "python_version": "3.12.0",
+    "torch": "2.14.0.dev20260803+cu130",
+    "torch_cuda": "13.0",
+    "cuda_available": true,
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "cudnn": 92400
+  },
+  "manifest": "数据集/abcdef_full_release_manifest.json",
+  "manifest_scope": "all locally available official source records; one unreadable official PU member is explicitly excluded",
+  "status": "interrupted_incomplete",
+  "source_completeness": {
+    "source_inventory_complete": true,
+    "signal_manifest_complete": false,
+    "integrity_exclusions": [
+      {
+        "id": "N15_M01_F10_KA08_2",
+        "dataset": "PU",
+        "kind": "unreadable_official_mat_member",
+        "archive": "KA08.rar",
+        "archive_sha256": "aa5c16a379859f67018e23818d671bd12a5c820eb75d02d3a037a16b8a06fd7f",
+        "member": "KA08/N15_M01_F10_KA08_2.mat",
+        "member_sha256": "e137cbb2368caa8bd56889eff8609d2569d2c196a85107e16aa4740437f2ccb3",
+        "reason": "Expecting matrix here"
+      }
+    ]
+  },
+  "interruption": {
+    "observed_at": "2026-12-05T11:37:29+08:00",
+    "evidence": "stdout ended while evaluating initial_A on E_PU; no stage_metrics.json or initial_A checkpoint; training_log.csv contains the completed initial_A training row",
+    "cause": "not established; do not infer an out-of-memory or CUDA failure from the available evidence",
+    "disposition": "preserved as an incomplete attempt; excluded from final result aggregation"
+  }
+}
