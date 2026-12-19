@@ -1,0 +1,4508 @@
+{
+  "A_CWRU": {
+    "test": {
+      "records": [
+        {
+          "path": "持续学习/signals/CWRU/100.mat",
+          "filename": "100.mat",
+          "id": "cwru-100",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-2c0c89282cc3e846034dee866fdd338247756f8a43d55825244020abd43f80a6",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 485643,
+          "time_ranges": null,
+          "windows": {
+            "test": 945
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/108.mat",
+          "filename": "108.mat",
+          "id": "cwru-108",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-4b2ec269995b9645f3e94e8423d7ccd316c71fc08f2d72db29c2534b93896ceb",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122917,
+          "time_ranges": null,
+          "windows": {
+            "test": 237
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/112.mat",
+          "filename": "112.mat",
+          "id": "cwru-112",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-60792baf12c2a5b6be9cc11ebeeb4e5e962e717be8994764c99780d66265fc6d",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 485643,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/121.mat",
+          "filename": "121.mat",
+          "id": "cwru-121",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-bfa929f8a7d7c4e41cd0f340515f3e06ff7eee5e21edca7dc567c82c041cde90",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121556,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/125.mat",
+          "filename": "125.mat",
+          "id": "cwru-125",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-a3101dd9d25b8198498123ed1c26afbaca8f18434105d5dbeecc70b1999995e5",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 488545,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/133.mat",
+          "filename": "133.mat",
+          "id": "cwru-133",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-92f3b7850473ac2212b00adfe53533882569dca07c5810a9defe9c1a1486d773",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122571,
+          "time_ranges": null,
+          "windows": {
+            "test": 236
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/138.mat",
+          "filename": "138.mat",
+          "id": "cwru-138",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-381b32a948d434f202d0fdb48f00f05ca9f231d4aa822f125d5a8ae6ee71ac6d",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 487964,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/147.mat",
+          "filename": "147.mat",
+          "id": "cwru-147",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-ffe465a50b476de8a33a04dfa21154b7f663a8f14f64fbda11a89d8ccd1d7d98",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122281,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/151.mat",
+          "filename": "151.mat",
+          "id": "cwru-151",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-a1b6d515e7ecd0f610c0c03f9f0124f04875e220442236933c71a1206011091c",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486224,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/160.mat",
+          "filename": "160.mat",
+          "id": "cwru-160",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-fb1422e152276291a6d69a35936862f005827da962b6436827fa9fe051c65568",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/164.mat",
+          "filename": "164.mat",
+          "id": "cwru-164",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-e0f8b603864dc81865da957d18ddfe120b50310a18918c515328111be28fdec9",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 484483,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/172.mat",
+          "filename": "172.mat",
+          "id": "cwru-172",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-35bc326eb24866c98ee170b7f2fbcdc5c2a15dbff7a9ddd71803b8734965088f",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121701,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/177.mat",
+          "filename": "177.mat",
+          "id": "cwru-177",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-06998120398077fcd9f627c9b606d2e87f45e2eee2ef2b6621c6b8e55c3ea5b1",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 485063,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/188.mat",
+          "filename": "188.mat",
+          "id": "cwru-188",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-bded2a5a7616dfd55b5c16a4bfdd585488cbe14d16f1cc7b4a51b2ae01cf980e",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/192.mat",
+          "filename": "192.mat",
+          "id": "cwru-192",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-d5fb68336ef4674f2d3d5821f1c289d6a3f03f7227f3a60d2e2589a972fe8f40",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486804,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/200.mat",
+          "filename": "200.mat",
+          "id": "cwru-200",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-ecaeec139ed21959751aadda706bdd26ab4b07e63b7f768883a818fe99de58b2",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/204.mat",
+          "filename": "204.mat",
+          "id": "cwru-204",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-f9bfef4f8bd96800a7fdb498ebf7327d7317429745ca9e407dc8671368c66e41",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 488545,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/212.mat",
+          "filename": "212.mat",
+          "id": "cwru-212",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-61045e8113f008aab22ea2c6ee0bc3e04ab8fd5a800ef4aafa2415d67950c60b",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/225.mat",
+          "filename": "225.mat",
+          "id": "cwru-225",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-db1f26a8632ebe5f5519a162217287754987ec4b06c82f8a09898baaa0da058e",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/229.mat",
+          "filename": "229.mat",
+          "id": "cwru-229",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-b5f20782380e035b25ff9d40641e28a7274d30ff8cb8bdd1e460b93f93661c45",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486804,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/237.mat",
+          "filename": "237.mat",
+          "id": "cwru-237",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-a59974d2d2daa74609ae68bdaa38efb045184c14fa2319f1d8841641853dd53e",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/241.mat",
+          "filename": "241.mat",
+          "id": "cwru-241",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-7d8e002db1212303a349f764f9fea78557ca05e3fa74b4f37f79dfe38e4b9098",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 489125,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/249.mat",
+          "filename": "249.mat",
+          "id": "cwru-249",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-2be4bcd22156650b086e3bbf0cb375b915909e42cd84078b47cbe013c399456a",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/253.mat",
+          "filename": "253.mat",
+          "id": "cwru-253",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-23fb18bd1b74f853477e136470dfb196096d9965680c5765dd9c46d74b1a368a",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 484483,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/261.mat",
+          "filename": "261.mat",
+          "id": "cwru-261",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-22c951efbdd05811cd7773c12f93e33422a9801cb06945e5ffb2d0e767c6060f",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121701,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/265.mat",
+          "filename": "265.mat",
+          "id": "cwru-265",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-ba18685a7ff00d035db497db493f3de896a663aa46684433ad3d867334463d91",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486224,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/273.mat",
+          "filename": "273.mat",
+          "id": "cwru-273",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-56fcdeb3a072e918aa6ea475ad206e8e35be43e1cd67c90f24bc6af52aac8355",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/277.mat",
+          "filename": "277.mat",
+          "id": "cwru-277",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-cce5e15d471fbb59ddde5e891fdd7ec72ffa4bcc19c57fcf253620b90012aa99",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/281.mat",
+          "filename": "281.mat",
+          "id": "cwru-281",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-89df52cb2cacba226597ab9d3f04907e6e3c223358facf3aa561b70e5547624f",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121535,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/285.mat",
+          "filename": "285.mat",
+          "id": "cwru-285",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-748bcefcb73a9a14bcba964629c37d0967fb7b622b3064794acffdff11ba15ea",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/289.mat",
+          "filename": "289.mat",
+          "id": "cwru-289",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-f3e0f3ec13750b91d2731fcfbeb1162874d55c08c59cb22bf5f4a8bc2022ced3",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/293.mat",
+          "filename": "293.mat",
+          "id": "cwru-293",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-ec960ece4f0619dcb104fec7a38b02f3753d4d8d51132b9cb35bc93d6afdb6aa",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120801,
+          "time_ranges": null,
+          "windows": {
+            "test": 232
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/297.mat",
+          "filename": "297.mat",
+          "id": "cwru-297",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-564da2f76ec517585179a48483336cbb6db5193cf32e2f0672b634e28e7c1ef9",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121902,
+          "time_ranges": null,
+          "windows": {
+            "test": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/301.mat",
+          "filename": "301.mat",
+          "id": "cwru-301",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-4992bd7a56cd82f8cb17e33dc8023cc9f5290c1c70b04fcb637d68425bdec41d",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121719,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/307.mat",
+          "filename": "307.mat",
+          "id": "cwru-307",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-eafeab5a4f920cb6376ae727b8ed517e863d9b4fc0f300e61832cc7c7d5dd17c",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/312.mat",
+          "filename": "312.mat",
+          "id": "cwru-312",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-68ac3106a55a2d10983f56a22a318e032f463bab58a593698b2d644dfb7c1c43",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120984,
+          "time_ranges": null,
+          "windows": {
+            "test": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/318.mat",
+          "filename": "318.mat",
+          "id": "cwru-318",
+          "split_group": "CWRU:load:3 HP:cwru-signal-sha256-c82de14840bd514b1f4d9df7efd60a905796663a86c9418e1644d3e8c4316a48",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121351,
+          "time_ranges": null,
+          "windows": {
+            "test": 234
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "test": {
+          "normal": 945,
+          "inner_race": 1873,
+          "outer_race": 4453,
+          "ball": 2105,
+          "combined": 0
+        }
+      }
+    },
+    "fit": {
+      "records": [
+        {
+          "path": "持续学习/signals/CWRU/105.mat",
+          "filename": "105.mat",
+          "id": "cwru-105",
+          "split_group": "CWRU:source:cwru-signal-sha256-4434354abec348a31f541557ef3bde6f3527cf954e422932f141e101b3b1c4f9",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121265,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/106.mat",
+          "filename": "106.mat",
+          "id": "cwru-106",
+          "split_group": "CWRU:source:cwru-signal-sha256-d7c55f1efd72d332316204583f4652a7da97980081732aa0d90d60385eb5483b",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/107.mat",
+          "filename": "107.mat",
+          "id": "cwru-107",
+          "split_group": "CWRU:source:cwru-signal-sha256-2a4f8eb23b340dfbeec33f91d88101af4e1568879350dc2a05b5196fd603bd4e",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "validation": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/109.mat",
+          "filename": "109.mat",
+          "id": "cwru-109",
+          "split_group": "CWRU:source:cwru-signal-sha256-2b9fc668b4ef0384355995eadef6c2bdb3d64d465cf760e7f01c0cd48db3e978",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 243938,
+          "time_ranges": null,
+          "windows": {
+            "train": 116
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/110.mat",
+          "filename": "110.mat",
+          "id": "cwru-110",
+          "split_group": "CWRU:source:cwru-signal-sha256-61bdacb9e580f890b849061dd9d73ce22fb633212908dce6ebe9326cd6e0c6b7",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486224,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/111.mat",
+          "filename": "111.mat",
+          "id": "cwru-111",
+          "split_group": "CWRU:source:cwru-signal-sha256-9e9c8137c4362f4eb4b5a67df68d87e4b4b2016b2e90e084c4be36cfb70f88fc",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 485643,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/118.mat",
+          "filename": "118.mat",
+          "id": "cwru-118",
+          "split_group": "CWRU:source:cwru-signal-sha256-6410b1813dcd7a2199322b486bda9951415b73072c7ccd827d8554d8c9abec64",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122571,
+          "time_ranges": null,
+          "windows": {
+            "train": 236
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/119.mat",
+          "filename": "119.mat",
+          "id": "cwru-119",
+          "split_group": "CWRU:source:cwru-signal-sha256-241367c5feefbf7a336627cf863186ed28d84e076512ff7236c3e6b55bbc1798",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121410,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/120.mat",
+          "filename": "120.mat",
+          "id": "cwru-120",
+          "split_group": "CWRU:source:cwru-signal-sha256-2ca18ea932ea8b0b209d4b1e7d2a31f8d0f57ba80a0d1940ef852c2cc1d8285b",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121556,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/122.mat",
+          "filename": "122.mat",
+          "id": "cwru-122",
+          "split_group": "CWRU:source:cwru-signal-sha256-cd18788cd52d2e06a86b84b4feb6c6c4c2900e217cf58e556b3c7d8f32090e57",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 244739,
+          "time_ranges": null,
+          "windows": {
+            "train": 116
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/123.mat",
+          "filename": "123.mat",
+          "id": "cwru-123",
+          "split_group": "CWRU:source:cwru-signal-sha256-f51b8758871932771efb26f9cc39ef1483461dab559e5ebc0d51ea857ff75c28",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 487384,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/124.mat",
+          "filename": "124.mat",
+          "id": "cwru-124",
+          "split_group": "CWRU:source:cwru-signal-sha256-e012f284d1ca51ac3adbe45020357d1605e317d1557cf74f1c3419465a83c51e",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486804,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/130.mat",
+          "filename": "130.mat",
+          "id": "cwru-130",
+          "split_group": "CWRU:source:cwru-signal-sha256-9fb9c867e75d007a3e66b5dc55f2f7e8ac13e317bfed204acf6817ecc84e7a7e",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "validation": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/131.mat",
+          "filename": "131.mat",
+          "id": "cwru-131",
+          "split_group": "CWRU:source:cwru-signal-sha256-0719e55c5ec504fdd088d95d85a888eb3b259f2cb7bf485936479b6db5cb4f5e",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122426,
+          "time_ranges": null,
+          "windows": {
+            "train": 236
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/132.mat",
+          "filename": "132.mat",
+          "id": "cwru-132",
+          "split_group": "CWRU:source:cwru-signal-sha256-b2ba154e5de7f921a61c4acf6c167a2ab6cd2d416c156a3c636225ed95102d8c",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121410,
+          "time_ranges": null,
+          "windows": {
+            "validation": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/135.mat",
+          "filename": "135.mat",
+          "id": "cwru-135",
+          "split_group": "CWRU:source:cwru-signal-sha256-a59e2946c7769f58e98ae171fb466596d3a05fc48f237dae65a135dc65d02ac5",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 243538,
+          "time_ranges": null,
+          "windows": {
+            "train": 115
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/136.mat",
+          "filename": "136.mat",
+          "id": "cwru-136",
+          "split_group": "CWRU:source:cwru-signal-sha256-e36d5e6b0e72c920340b6cd15377095519040eb2e97cc07bccae8555a7694ccf",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486804,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/137.mat",
+          "filename": "137.mat",
+          "id": "cwru-137",
+          "split_group": "CWRU:source:cwru-signal-sha256-fc7ee8959d711684d2f84c255246ab214fa2feb2e90b2f97ce70ccb6b40695b0",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486804,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/144.mat",
+          "filename": "144.mat",
+          "id": "cwru-144",
+          "split_group": "CWRU:source:cwru-signal-sha256-bb13d1eff1d05e15a776521033f93cbb59ab4614fb4f240b06fb3fc56c23c52e",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122281,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/145.mat",
+          "filename": "145.mat",
+          "id": "cwru-145",
+          "split_group": "CWRU:source:cwru-signal-sha256-ceb34deac13542fc889b3c4adcbd72b583233843e3ec6474a07f7df8496650e5",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "validation": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/146.mat",
+          "filename": "146.mat",
+          "id": "cwru-146",
+          "split_group": "CWRU:source:cwru-signal-sha256-8794e4c1bc241268304a4b126d4539fcce3d4ac0b4273eeae38842da4a265f63",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121556,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/148.mat",
+          "filename": "148.mat",
+          "id": "cwru-148",
+          "split_group": "CWRU:source:cwru-signal-sha256-6ed4e0f4252b06a65ffa8f5350e9fb74ea49c610f5a4cfdcecbd0e02145c97b4",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 124602,
+          "time_ranges": null,
+          "windows": {
+            "train": 57
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/149.mat",
+          "filename": "149.mat",
+          "id": "cwru-149",
+          "split_group": "CWRU:source:cwru-signal-sha256-2cdc11737b2b6e76ca24bee4020c08927d370240b40ef5a0743187de02cd3de9",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 485063,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/150.mat",
+          "filename": "150.mat",
+          "id": "cwru-150",
+          "split_group": "CWRU:source:cwru-signal-sha256-26b19623d615bf45204c42c3841b33266089f523dc1763eaac92a987c30bd92f",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 485643,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/156.mat",
+          "filename": "156.mat",
+          "id": "cwru-156",
+          "split_group": "CWRU:source:cwru-signal-sha256-d7ee9d4fd8f1c5808033290a01bd1c87954bd016d6c04de7a0866de8ff6f2630",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122281,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/158.mat",
+          "filename": "158.mat",
+          "id": "cwru-158",
+          "split_group": "CWRU:source:cwru-signal-sha256-39dc47fe1c40758f4e28cd1c98cf34970c35fc29a2d5325cfe7bdcd6a748b5e6",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "validation": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/159.mat",
+          "filename": "159.mat",
+          "id": "cwru-159",
+          "split_group": "CWRU:source:cwru-signal-sha256-a4f671a1d7295da980d825161668498941f17066cc32514fd15de3c8fc227f41",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122281,
+          "time_ranges": null,
+          "windows": {
+            "validation": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/161.mat",
+          "filename": "161.mat",
+          "id": "cwru-161",
+          "split_group": "CWRU:source:cwru-signal-sha256-7eaeadaac07dd7c781cbb8e7ce8699272bf535a6701168387aceb2ac1d02e3bf",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 129969,
+          "time_ranges": null,
+          "windows": {
+            "train": 60
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/162.mat",
+          "filename": "162.mat",
+          "id": "cwru-162",
+          "split_group": "CWRU:source:cwru-signal-sha256-de782462a065e809e99b67e192bd0f67ed9e13e9377d1430acdf1b8a18c3ce89",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 482742,
+          "time_ranges": null,
+          "windows": {
+            "train": 232
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/163.mat",
+          "filename": "163.mat",
+          "id": "cwru-163",
+          "split_group": "CWRU:source:cwru-signal-sha256-547b9f67ee0b1a84fe68c69d2550086f8f92bb7e034fd63a82e343e0fb0c895d",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 483323,
+          "time_ranges": null,
+          "windows": {
+            "train": 232
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/169.mat",
+          "filename": "169.mat",
+          "id": "cwru-169",
+          "split_group": "CWRU:source:cwru-signal-sha256-ea2671109fbb15b46195eea8873c7eef0858d1a652198a4e0bbff9551dd84233",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/170.mat",
+          "filename": "170.mat",
+          "id": "cwru-170",
+          "split_group": "CWRU:source:cwru-signal-sha256-33da94f4fa5703a33ba688e2f416093b3c460af78f81c3bb7469c1c8063366ae",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/171.mat",
+          "filename": "171.mat",
+          "id": "cwru-171",
+          "split_group": "CWRU:source:cwru-signal-sha256-cd5cfc1f098b041acaaf1540ea0745ba1a14c0385be8556509139387087d825c",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/176.mat",
+          "filename": "176.mat",
+          "id": "cwru-176",
+          "split_group": "CWRU:source:cwru-signal-sha256-acc18cf8bea819d191bdc874f618a64da4586807fb09becf26a6af458f3060c4",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 487964,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/185.mat",
+          "filename": "185.mat",
+          "id": "cwru-185",
+          "split_group": "CWRU:source:cwru-signal-sha256-ab707cbf47fbc21d3a7cf1fa5854db05e260c9dbffa3a91fa581715513636bf1",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/186.mat",
+          "filename": "186.mat",
+          "id": "cwru-186",
+          "split_group": "CWRU:source:cwru-signal-sha256-ba1a9bdc14695b8c875bb9eb7976d50e410202495e4c5943d1043f75fde5d6d9",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/187.mat",
+          "filename": "187.mat",
+          "id": "cwru-187",
+          "split_group": "CWRU:source:cwru-signal-sha256-acad5a77de3d0dd6af30212f6ed14a218ee644b023143203fc7511ae9a671527",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/189.mat",
+          "filename": "189.mat",
+          "id": "cwru-189",
+          "split_group": "CWRU:source:cwru-signal-sha256-5bfe133cab13e1bee0e59b24ce4b23dd43350d484f8a21162eb7378b8d3c6b95",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 249146,
+          "time_ranges": null,
+          "windows": {
+            "train": 118
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/190.mat",
+          "filename": "190.mat",
+          "id": "cwru-190",
+          "split_group": "CWRU:source:cwru-signal-sha256-c46140f9506c0ddbf3dc07ed168ece0068cafb6e8ed0ae11ccd6657a0b88813c",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486224,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/191.mat",
+          "filename": "191.mat",
+          "id": "cwru-191",
+          "split_group": "CWRU:source:cwru-signal-sha256-1ed62d6da2cadcfca95eeb4774af00924cc219248e1b8049ef16ea3ee565705f",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 487384,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/197.mat",
+          "filename": "197.mat",
+          "id": "cwru-197",
+          "split_group": "CWRU:source:cwru-signal-sha256-68e0fb1c9bb16e4bc0b347a5546d053547ed67095926bd5c5104e1b757d54b8e",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/198.mat",
+          "filename": "198.mat",
+          "id": "cwru-198",
+          "split_group": "CWRU:source:cwru-signal-sha256-0bb2257cdfd54763ea685d0c1b7b04d6255bd69f96e3c6272959196c39619461",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/199.mat",
+          "filename": "199.mat",
+          "id": "cwru-199",
+          "split_group": "CWRU:source:cwru-signal-sha256-e94e49ef93ba42761c4e91588484beb7a00bc67c9163595269111310b4d43799",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/201.mat",
+          "filename": "201.mat",
+          "id": "cwru-201",
+          "split_group": "CWRU:source:cwru-signal-sha256-b5a690fe3278ae148dd7945c91c19322147c1c6a2ef97366c4224ec72292fc6b",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 245140,
+          "time_ranges": null,
+          "windows": {
+            "train": 116
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/202.mat",
+          "filename": "202.mat",
+          "id": "cwru-202",
+          "split_group": "CWRU:source:cwru-signal-sha256-c73944b7a4a76e99b2ed87a2a0edf326438cc5e90c93778f8d52b3bd603997c8",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 484483,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/203.mat",
+          "filename": "203.mat",
+          "id": "cwru-203",
+          "split_group": "CWRU:source:cwru-signal-sha256-debdddb141ef42b542604cd7ba74098a05dc78b7318ebed2b29257034b954876",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486804,
+          "time_ranges": null,
+          "windows": {
+            "validation": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/209.mat",
+          "filename": "209.mat",
+          "id": "cwru-209",
+          "split_group": "CWRU:source:cwru-signal-sha256-ce527dc8f10784f89f8125be2fa9776c83e0713d5920a7e152bd7a391c9cb814",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/210.mat",
+          "filename": "210.mat",
+          "id": "cwru-210",
+          "split_group": "CWRU:source:cwru-signal-sha256-c80e691877bd338efb523c7451032fe9e9e2b5784623afb3cd9a4dc091c582f1",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121556,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/211.mat",
+          "filename": "211.mat",
+          "id": "cwru-211",
+          "split_group": "CWRU:source:cwru-signal-sha256-c61aeb5037fc64f6a72820469028e1e944996a1c86fdb8fa8d804a528a994ed6",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/213.mat",
+          "filename": "213.mat",
+          "id": "cwru-213",
+          "split_group": "CWRU:source:cwru-signal-sha256-e2ac7b9a11f9733512d9cebc3be62aad049256ee39833380b9e11ff91b6a52d0",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 244339,
+          "time_ranges": null,
+          "windows": {
+            "train": 116
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/214.mat",
+          "filename": "214.mat",
+          "id": "cwru-214",
+          "split_group": "CWRU:source:cwru-signal-sha256-c7d20108311d6fa08dc25f674f5e72eb7ba06f2b8ead4c9cb186980627d425b7",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 485063,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/215.mat",
+          "filename": "215.mat",
+          "id": "cwru-215",
+          "split_group": "CWRU:source:cwru-signal-sha256-73f741f4e4b164fc9f31fbcd1326ae881988250c9c8ea28433a2ccfb549e366d",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 491446,
+          "time_ranges": null,
+          "windows": {
+            "train": 236
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/222.mat",
+          "filename": "222.mat",
+          "id": "cwru-222",
+          "split_group": "CWRU:source:cwru-signal-sha256-57950bd6db11b4960a732be17befc2943243a754cb5ddf08867877dcf3e198c9",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "validation": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/223.mat",
+          "filename": "223.mat",
+          "id": "cwru-223",
+          "split_group": "CWRU:source:cwru-signal-sha256-b2f1e3bd3929731c80bababee7b6722c86f379cddd248ccb244c35580e101742",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121701,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/224.mat",
+          "filename": "224.mat",
+          "id": "cwru-224",
+          "split_group": "CWRU:source:cwru-signal-sha256-8ec659ab0bd010884247f50db1a84d7479f03b9af8861832a1d3d48511af6463",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122136,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/226.mat",
+          "filename": "226.mat",
+          "id": "cwru-226",
+          "split_group": "CWRU:source:cwru-signal-sha256-fff21b861f850c74ce86e5b0585918524f1e3c8c033d65cbb41993b1fa8dff47",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 243938,
+          "time_ranges": null,
+          "windows": {
+            "train": 116
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/227.mat",
+          "filename": "227.mat",
+          "id": "cwru-227",
+          "split_group": "CWRU:source:cwru-signal-sha256-88ca873e5722242950a1647e0944c62a32567a7fdb5dbe3a66db94cc83d60905",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486804,
+          "time_ranges": null,
+          "windows": {
+            "validation": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/228.mat",
+          "filename": "228.mat",
+          "id": "cwru-228",
+          "split_group": "CWRU:source:cwru-signal-sha256-387e10588adf16b484d200e429f9e58437acd3647121a557486b11a56f2b9c0a",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 487384,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/234.mat",
+          "filename": "234.mat",
+          "id": "cwru-234",
+          "split_group": "CWRU:source:cwru-signal-sha256-44096ae1984c71042d6f8964c57f9216d9f4546f6197f41384b2682a807c9920",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122426,
+          "time_ranges": null,
+          "windows": {
+            "train": 236
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/235.mat",
+          "filename": "235.mat",
+          "id": "cwru-235",
+          "split_group": "CWRU:source:cwru-signal-sha256-40fb6d35747a54cdae26039b38c7626893457a13a0e783e6cbddc1e69a6cdf3b",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/236.mat",
+          "filename": "236.mat",
+          "id": "cwru-236",
+          "split_group": "CWRU:source:cwru-signal-sha256-9bbb00f71f6c47b70f1e038e69acba3102150c501f2f7ff889ca7f1b05257c80",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122281,
+          "time_ranges": null,
+          "windows": {
+            "validation": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/238.mat",
+          "filename": "238.mat",
+          "id": "cwru-238",
+          "split_group": "CWRU:source:cwru-signal-sha256-4a70474054f4a7bd2e081f41dabc9c87f967b07039c5882edabfbcfb65b8b9e0",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 246342,
+          "time_ranges": null,
+          "windows": {
+            "train": 117
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/239.mat",
+          "filename": "239.mat",
+          "id": "cwru-239",
+          "split_group": "CWRU:source:cwru-signal-sha256-f972ba65663c6228b1085613d178996f869f2d4d17af433a284655c3bcdd2dab",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 489125,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/240.mat",
+          "filename": "240.mat",
+          "id": "cwru-240",
+          "split_group": "CWRU:source:cwru-signal-sha256-ba72939b78ffe9b81cec47fe0df2c1d99e0720a8b56b0fd7f31273f3e50ab548",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 487964,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/246.mat",
+          "filename": "246.mat",
+          "id": "cwru-246",
+          "split_group": "CWRU:source:cwru-signal-sha256-9eb7083f9b60d9a3b0ebd58b26d2bf06fb0c4def5fe8980d7b046b74d9189833",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121701,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/247.mat",
+          "filename": "247.mat",
+          "id": "cwru-247",
+          "split_group": "CWRU:source:cwru-signal-sha256-3d9ae72fb8ef11899bc25f9130cbf4cfafe2038e275dc46c005e2cca267bcfac",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121991,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/248.mat",
+          "filename": "248.mat",
+          "id": "cwru-248",
+          "split_group": "CWRU:source:cwru-signal-sha256-ca10917ad8fe8e2d2436a5bf07c257f6b2b296c150f2ccfd2add42b990eaa2e6",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122281,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/250.mat",
+          "filename": "250.mat",
+          "id": "cwru-250",
+          "split_group": "CWRU:source:cwru-signal-sha256-742b26062348bc3dcd138e7272642fc9f57de87bfe7a3332531fb29acd323184",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 128663,
+          "time_ranges": null,
+          "windows": {
+            "train": 59
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/251.mat",
+          "filename": "251.mat",
+          "id": "cwru-251",
+          "split_group": "CWRU:source:cwru-signal-sha256-8fd00e8c73ea6f5186b384326b55990f2e17cee89c36e294294b81a44a4ec97b",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 489705,
+          "time_ranges": null,
+          "windows": {
+            "train": 236
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/252.mat",
+          "filename": "252.mat",
+          "id": "cwru-252",
+          "split_group": "CWRU:source:cwru-signal-sha256-726890cc6ced2d980f92ba91a071a98ac975eb2894402f35654a38ebb72aacf8",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 487384,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/258.mat",
+          "filename": "258.mat",
+          "id": "cwru-258",
+          "split_group": "CWRU:source:cwru-signal-sha256-b6135110c9564b17afc9c2f45e9fc9acae08bced4b3bbc0032941fdab7212745",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121846,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/259.mat",
+          "filename": "259.mat",
+          "id": "cwru-259",
+          "split_group": "CWRU:source:cwru-signal-sha256-de3e2f1c5b14a46ab211eb398d5e10a25345b078d92404700e3ca857a2fc8b2f",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122426,
+          "time_ranges": null,
+          "windows": {
+            "train": 236
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/260.mat",
+          "filename": "260.mat",
+          "id": "cwru-260",
+          "split_group": "CWRU:source:cwru-signal-sha256-80e485045136429ac26ff10e349ea68175aa686cbae58594d524972dda332349",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122716,
+          "time_ranges": null,
+          "windows": {
+            "train": 236
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/262.mat",
+          "filename": "262.mat",
+          "id": "cwru-262",
+          "split_group": "CWRU:source:cwru-signal-sha256-5677bbfc6eb777eb62e3c9c310f2171fef1cee2ba4ba9aeb465d825b350d13fe",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 130549,
+          "time_ranges": null,
+          "windows": {
+            "train": 60
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/263.mat",
+          "filename": "263.mat",
+          "id": "cwru-263",
+          "split_group": "CWRU:source:cwru-signal-sha256-05d6992d1bf69be9a420332d37bba24b3ae4788f67f7a277f3916cb0d3dbf073",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486224,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/264.mat",
+          "filename": "264.mat",
+          "id": "cwru-264",
+          "split_group": "CWRU:source:cwru-signal-sha256-be12d873db139a6ef67ecf1405ada49f5e015f3a8d8ec1bdc7dc7ed6dbabbe6e",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 48000,
+          "target_rate_hz": 12000,
+          "native_samples": 486804,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/270.mat",
+          "filename": "270.mat",
+          "id": "cwru-270",
+          "split_group": "CWRU:source:cwru-signal-sha256-5bf83388a388e5507af3fcd22baa480f5f0d25dec1005568693d1237b2cd64fd",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "validation": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/271.mat",
+          "filename": "271.mat",
+          "id": "cwru-271",
+          "split_group": "CWRU:source:cwru-signal-sha256-37e0ffea6671cebb6761b237a19827d8f156d1c749bd6af44b7e525291645e1f",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/272.mat",
+          "filename": "272.mat",
+          "id": "cwru-272",
+          "split_group": "CWRU:source:cwru-signal-sha256-670abfbe3ffe558c6d1f489179f71aec94906c2c891e847e8ce5b8f9b42161c6",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120984,
+          "time_ranges": null,
+          "windows": {
+            "validation": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/274.mat",
+          "filename": "274.mat",
+          "id": "cwru-274",
+          "split_group": "CWRU:source:cwru-signal-sha256-8faa4a3dd68e27a8e64603d15c28c9c2e14308c6191845ba12222d790ffcf20c",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121351,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/275.mat",
+          "filename": "275.mat",
+          "id": "cwru-275",
+          "split_group": "CWRU:source:cwru-signal-sha256-dba82f3c0b39df6c51391af52fe0f8eb2ccef3dc92f87491e95691bfe5fafdef",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121351,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/276.mat",
+          "filename": "276.mat",
+          "id": "cwru-276",
+          "split_group": "CWRU:source:cwru-signal-sha256-3c23289c32f6cfb41535b0b197445bb9373d4596c9fb827b82542462bd782d61",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121351,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/278.mat",
+          "filename": "278.mat",
+          "id": "cwru-278",
+          "split_group": "CWRU:source:cwru-signal-sha256-0e39f13e3bb5eb957ffaba4b36919d5e9ad479c1b522652f9dd311b8b5698960",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121535,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/279.mat",
+          "filename": "279.mat",
+          "id": "cwru-279",
+          "split_group": "CWRU:source:cwru-signal-sha256-9244b7815a3a1421e5d23bb36268107e6afd1a32fd314147c4e48243c561c4a1",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121351,
+          "time_ranges": null,
+          "windows": {
+            "validation": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/280.mat",
+          "filename": "280.mat",
+          "id": "cwru-280",
+          "split_group": "CWRU:source:cwru-signal-sha256-545bd59f9e01b11e0988765733770de51fe02c4f76f09ee20600501d2c4a4674",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121351,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/282.mat",
+          "filename": "282.mat",
+          "id": "cwru-282",
+          "split_group": "CWRU:source:cwru-signal-sha256-b1c73f031e93f6d0e9b774d1cb289432915e94dac55666df574fc49c50605eaf",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/283.mat",
+          "filename": "283.mat",
+          "id": "cwru-283",
+          "split_group": "CWRU:source:cwru-signal-sha256-71999282424869a79a29c957ca0e2410bdc63e69e67140cf287103c032afbf21",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120801,
+          "time_ranges": null,
+          "windows": {
+            "train": 232
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/284.mat",
+          "filename": "284.mat",
+          "id": "cwru-284",
+          "split_group": "CWRU:source:cwru-signal-sha256-d341e8cabc766d978a732a8cf08ab60588baf250c0d5d4e5df67be57db463b1f",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121719,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/286.mat",
+          "filename": "286.mat",
+          "id": "cwru-286",
+          "split_group": "CWRU:source:cwru-signal-sha256-f5721dd569621289a567bd76acf89212d166f740d821e592615ef0746283bba2",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122086,
+          "time_ranges": null,
+          "windows": {
+            "validation": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/287.mat",
+          "filename": "287.mat",
+          "id": "cwru-287",
+          "split_group": "CWRU:source:cwru-signal-sha256-43700ac9d827cee4002514a750883195e7c7f99b11c489cd93f94f5fe6d10024",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121719,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/288.mat",
+          "filename": "288.mat",
+          "id": "cwru-288",
+          "split_group": "CWRU:source:cwru-signal-sha256-f7098359d1fb46d7caf5eacbc1223be9697a7a9eeae4333e6becb0bfe27fabd7",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 122269,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/290.mat",
+          "filename": "290.mat",
+          "id": "cwru-290",
+          "split_group": "CWRU:source:cwru-signal-sha256-b4cff006d3bc231cea9e167eaef4e9e67c640b4297ad5a638e223d17e17cf035",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121351,
+          "time_ranges": null,
+          "windows": {
+            "validation": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/291.mat",
+          "filename": "291.mat",
+          "id": "cwru-291",
+          "split_group": "CWRU:source:cwru-signal-sha256-c0fb387aee798827e67128a96a94589a797cfa72381b97cbf77ea8c71259a650",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121351,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/292.mat",
+          "filename": "292.mat",
+          "id": "cwru-292",
+          "split_group": "CWRU:source:cwru-signal-sha256-bcaa3ed8ab3cc8e8cf2809b8f31a9f97cd02c127ce1f77429f37bc7846fa44dd",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121535,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/294.mat",
+          "filename": "294.mat",
+          "id": "cwru-294",
+          "split_group": "CWRU:source:cwru-signal-sha256-31628b1aab963422fc7b22a73d31cb29a36e5d00117d7df88e3845fdc1e79fc5",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "validation": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/295.mat",
+          "filename": "295.mat",
+          "id": "cwru-295",
+          "split_group": "CWRU:source:cwru-signal-sha256-6eb71fad22bed2ce4d9f790e7271ed03c28d4564a882468618cd093b7becc2e2",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121535,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/296.mat",
+          "filename": "296.mat",
+          "id": "cwru-296",
+          "split_group": "CWRU:source:cwru-signal-sha256-8f9e50dda4c3544b7a7d14ea8de332d8bc7f109718aa3513b5de35faf65cd860",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/298.mat",
+          "filename": "298.mat",
+          "id": "cwru-298",
+          "split_group": "CWRU:source:cwru-signal-sha256-ee1bf164526f37a94b54c857b9d483398e870a570d06c52103b5657aa91a5b24",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120984,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/299.mat",
+          "filename": "299.mat",
+          "id": "cwru-299",
+          "split_group": "CWRU:source:cwru-signal-sha256-719574e4847ef78a9a1b4d7728840ec8930da8d507e99fb0c8f10a245dc5accc",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/300.mat",
+          "filename": "300.mat",
+          "id": "cwru-300",
+          "split_group": "CWRU:source:cwru-signal-sha256-9a51ad489a50756dc99412f27595e919496ccccf276c02b72e5a5eba5cee2578",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121902,
+          "time_ranges": null,
+          "windows": {
+            "train": 235
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/302.mat",
+          "filename": "302.mat",
+          "id": "cwru-302",
+          "split_group": "CWRU:source:cwru-signal-sha256-e5fdcba382ca942b358c4b775dad74bae761b86b0c680299d40aaef19705dbcc",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/305.mat",
+          "filename": "305.mat",
+          "id": "cwru-305",
+          "split_group": "CWRU:source:cwru-signal-sha256-1dd1e9249f041f1731fd2c0171c44f89c1f0567336f937c2d8001e4725605347",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120984,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/306.mat",
+          "filename": "306.mat",
+          "id": "cwru-306",
+          "split_group": "CWRU:source:cwru-signal-sha256-9bfe0405ed92094d00c17eeec510e4fa93ed68ce2ae0a589cd247d00289f16fc",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121719,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/309.mat",
+          "filename": "309.mat",
+          "id": "cwru-309",
+          "split_group": "CWRU:source:cwru-signal-sha256-991b6264225e2188a8070756c2b289e6078ac5c832d4a508bdbf775c4a04fbfe",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121168,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/310.mat",
+          "filename": "310.mat",
+          "id": "cwru-310",
+          "split_group": "CWRU:source:cwru-signal-sha256-c2fcca5036126c23e14a959335d9e190fbeade9077f65e9137c5243e23eb6451",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 121535,
+          "time_ranges": null,
+          "windows": {
+            "train": 234
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/311.mat",
+          "filename": "311.mat",
+          "id": "cwru-311",
+          "split_group": "CWRU:source:cwru-signal-sha256-e813ab77570b0dfecd4a6666515a4a7dbf4a59af3f4cc9f7e1a842389dc8e269",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120984,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/313.mat",
+          "filename": "313.mat",
+          "id": "cwru-313",
+          "split_group": "CWRU:source:cwru-signal-sha256-b88d1e4d9593aa9dfcdab6e9420271290644b8428c136689245768d4e51a007c",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120984,
+          "time_ranges": null,
+          "windows": {
+            "train": 233
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/315.mat",
+          "filename": "315.mat",
+          "id": "cwru-315",
+          "split_group": "CWRU:source:cwru-signal-sha256-2ca55cd5c29fb640f4ff54e423b6b84f3831d0e118d0305995d5c41a8dea68c7",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120617,
+          "time_ranges": null,
+          "windows": {
+            "train": 232
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/316.mat",
+          "filename": "316.mat",
+          "id": "cwru-316",
+          "split_group": "CWRU:source:cwru-signal-sha256-a14ce8d7f5a82cd0c230525d91f81a1a2aced1ba17246d9a6085204c53fc7832",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120617,
+          "time_ranges": null,
+          "windows": {
+            "validation": 232
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/317.mat",
+          "filename": "317.mat",
+          "id": "cwru-317",
+          "split_group": "CWRU:source:cwru-signal-sha256-42b8b816d7823c46abfe1b728e9550e824ac3a3e2340a95ec1c072a5332e3388",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 120617,
+          "time_ranges": null,
+          "windows": {
+            "train": 232
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/97.mat",
+          "filename": "97.mat",
+          "id": "cwru-97",
+          "split_group": "CWRU:source:cwru-signal-sha256-fdc4cfa19e86507a1abf26e07a60b7d0576faed9d21bbf0df070df3e97623b88",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 243938,
+          "time_ranges": null,
+          "windows": {
+            "validation": 473
+          }
+        },
+        {
+          "path": "持续学习/signals/CWRU/98.mat",
+          "filename": "98.mat",
+          "id": "cwru-98",
+          "split_group": "CWRU:source:cwru-signal-sha256-c6849294ba401cf2f6d8126069f67d06ece00273412b555d4ad842638fb42c5d",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 12000,
+          "target_rate_hz": 12000,
+          "native_samples": 483903,
+          "time_ranges": null,
+          "windows": {
+            "train": 942
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 942,
+          "inner_race": 4680,
+          "outer_race": 10413,
+          "ball": 5033,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 473,
+          "inner_race": 935,
+          "outer_race": 2107,
+          "ball": 938,
+          "combined": 0
+        },
+        "test": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        }
+      }
+    }
+  },
+  "B_JNU": {
+    "test": {
+      "records": [
+        {
+          "path": "持续学习/signals/JNU/ib1000_2.csv",
+          "filename": "ib1000_2.csv",
+          "id": "ib1000_2",
+          "split_group": "JNU:file:ib1000_2",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "test": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/n1000_3_2.csv",
+          "filename": "n1000_3_2.csv",
+          "id": "n1000_3_2",
+          "split_group": "JNU:file:n1000_3_2",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 1501500,
+          "time_ranges": null,
+          "windows": {
+            "test": 700
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/ob1000_2.csv",
+          "filename": "ob1000_2.csv",
+          "id": "ob1000_2",
+          "split_group": "JNU:file:ob1000_2",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "test": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/tb1000_2.csv",
+          "filename": "tb1000_2.csv",
+          "id": "tb1000_2",
+          "split_group": "JNU:file:tb1000_2",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "test": 231
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "test": {
+          "normal": 700,
+          "inner_race": 231,
+          "outer_race": 231,
+          "ball": 231,
+          "combined": 0
+        }
+      }
+    },
+    "fit": {
+      "records": [
+        {
+          "path": "持续学习/signals/JNU/ib600_2.csv",
+          "filename": "ib600_2.csv",
+          "id": "ib600_2",
+          "split_group": "JNU:file:ib600_2",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "train": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/ib800_2.csv",
+          "filename": "ib800_2.csv",
+          "id": "ib800_2",
+          "split_group": "JNU:file:ib800_2",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "validation": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/n600_3_2.csv",
+          "filename": "n600_3_2.csv",
+          "id": "n600_3_2",
+          "split_group": "JNU:file:n600_3_2",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 1501500,
+          "time_ranges": null,
+          "windows": {
+            "train": 700
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/n800_3_2.csv",
+          "filename": "n800_3_2.csv",
+          "id": "n800_3_2",
+          "split_group": "JNU:file:n800_3_2",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 1501500,
+          "time_ranges": null,
+          "windows": {
+            "validation": 700
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/ob600_2.csv",
+          "filename": "ob600_2.csv",
+          "id": "ob600_2",
+          "split_group": "JNU:file:ob600_2",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "train": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/ob800_2.csv",
+          "filename": "ob800_2.csv",
+          "id": "ob800_2",
+          "split_group": "JNU:file:ob800_2",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "validation": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/tb600_2.csv",
+          "filename": "tb600_2.csv",
+          "id": "tb600_2",
+          "split_group": "JNU:file:tb600_2",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "train": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/tb800_2.csv",
+          "filename": "tb800_2.csv",
+          "id": "tb800_2",
+          "split_group": "JNU:file:tb800_2",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "validation": 231
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 700,
+          "inner_race": 231,
+          "outer_race": 231,
+          "ball": 231,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 700,
+          "inner_race": 231,
+          "outer_race": 231,
+          "ball": 231,
+          "combined": 0
+        },
+        "test": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        }
+      }
+    }
+  },
+  "C_UESTC": {
+    "test": {
+      "records": [
+        {
+          "path": "持续学习/signals/UESTC/B_1400_1.mat",
+          "filename": "B_1400_1.mat",
+          "id": "B_1400_1",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1400_2.mat",
+          "filename": "B_1400_2.mat",
+          "id": "B_1400_2",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1400_3.mat",
+          "filename": "B_1400_3.mat",
+          "id": "B_1400_3",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1400_4.mat",
+          "filename": "B_1400_4.mat",
+          "id": "B_1400_4",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1400_5.mat",
+          "filename": "B_1400_5.mat",
+          "id": "B_1400_5",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "test": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_1.mat",
+          "filename": "I_1400_1.mat",
+          "id": "I_1400_1",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_2.mat",
+          "filename": "I_1400_2.mat",
+          "id": "I_1400_2",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_3.mat",
+          "filename": "I_1400_3.mat",
+          "id": "I_1400_3",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_4.mat",
+          "filename": "I_1400_4.mat",
+          "id": "I_1400_4",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_5.mat",
+          "filename": "I_1400_5.mat",
+          "id": "I_1400_5",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "test": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_1.mat",
+          "filename": "N_1400_1.mat",
+          "id": "N_1400_1",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_2.mat",
+          "filename": "N_1400_2.mat",
+          "id": "N_1400_2",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_3.mat",
+          "filename": "N_1400_3.mat",
+          "id": "N_1400_3",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_4.mat",
+          "filename": "N_1400_4.mat",
+          "id": "N_1400_4",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_5.mat",
+          "filename": "N_1400_5.mat",
+          "id": "N_1400_5",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "test": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_1.mat",
+          "filename": "O_1400_1.mat",
+          "id": "O_1400_1",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_2.mat",
+          "filename": "O_1400_2.mat",
+          "id": "O_1400_2",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_3.mat",
+          "filename": "O_1400_3.mat",
+          "id": "O_1400_3",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_4.mat",
+          "filename": "O_1400_4.mat",
+          "id": "O_1400_4",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_5.mat",
+          "filename": "O_1400_5.mat",
+          "id": "O_1400_5",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "test": 160
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "test": {
+          "normal": 1376,
+          "inner_race": 1376,
+          "outer_race": 1376,
+          "ball": 1376,
+          "combined": 0
+        }
+      }
+    },
+    "fit": {
+      "records": [
+        {
+          "path": "持续学习/signals/UESTC/B_1000_1.mat",
+          "filename": "B_1000_1.mat",
+          "id": "B_1000_1",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1000_2.mat",
+          "filename": "B_1000_2.mat",
+          "id": "B_1000_2",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1000_3.mat",
+          "filename": "B_1000_3.mat",
+          "id": "B_1000_3",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1000_4.mat",
+          "filename": "B_1000_4.mat",
+          "id": "B_1000_4",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1000_5.mat",
+          "filename": "B_1000_5.mat",
+          "id": "B_1000_5",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "validation": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_1.mat",
+          "filename": "B_1200_1.mat",
+          "id": "B_1200_1",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_2.mat",
+          "filename": "B_1200_2.mat",
+          "id": "B_1200_2",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_3.mat",
+          "filename": "B_1200_3.mat",
+          "id": "B_1200_3",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_4.mat",
+          "filename": "B_1200_4.mat",
+          "id": "B_1200_4",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_5.mat",
+          "filename": "B_1200_5.mat",
+          "id": "B_1200_5",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_1.mat",
+          "filename": "B_800_1.mat",
+          "id": "B_800_1",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_2.mat",
+          "filename": "B_800_2.mat",
+          "id": "B_800_2",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_3.mat",
+          "filename": "B_800_3.mat",
+          "id": "B_800_3",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_4.mat",
+          "filename": "B_800_4.mat",
+          "id": "B_800_4",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_5.mat",
+          "filename": "B_800_5.mat",
+          "id": "B_800_5",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_1.mat",
+          "filename": "I_1000_1.mat",
+          "id": "I_1000_1",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_2.mat",
+          "filename": "I_1000_2.mat",
+          "id": "I_1000_2",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_3.mat",
+          "filename": "I_1000_3.mat",
+          "id": "I_1000_3",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_4.mat",
+          "filename": "I_1000_4.mat",
+          "id": "I_1000_4",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_5.mat",
+          "filename": "I_1000_5.mat",
+          "id": "I_1000_5",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "validation": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_1.mat",
+          "filename": "I_1200_1.mat",
+          "id": "I_1200_1",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_2.mat",
+          "filename": "I_1200_2.mat",
+          "id": "I_1200_2",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_3.mat",
+          "filename": "I_1200_3.mat",
+          "id": "I_1200_3",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_4.mat",
+          "filename": "I_1200_4.mat",
+          "id": "I_1200_4",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_5.mat",
+          "filename": "I_1200_5.mat",
+          "id": "I_1200_5",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_1.mat",
+          "filename": "I_800_1.mat",
+          "id": "I_800_1",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_2.mat",
+          "filename": "I_800_2.mat",
+          "id": "I_800_2",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_3.mat",
+          "filename": "I_800_3.mat",
+          "id": "I_800_3",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_4.mat",
+          "filename": "I_800_4.mat",
+          "id": "I_800_4",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_5.mat",
+          "filename": "I_800_5.mat",
+          "id": "I_800_5",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_1.mat",
+          "filename": "N_1000_1.mat",
+          "id": "N_1000_1",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_2.mat",
+          "filename": "N_1000_2.mat",
+          "id": "N_1000_2",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_3.mat",
+          "filename": "N_1000_3.mat",
+          "id": "N_1000_3",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_4.mat",
+          "filename": "N_1000_4.mat",
+          "id": "N_1000_4",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_5.mat",
+          "filename": "N_1000_5.mat",
+          "id": "N_1000_5",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "validation": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_1.mat",
+          "filename": "N_1200_1.mat",
+          "id": "N_1200_1",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_2.mat",
+          "filename": "N_1200_2.mat",
+          "id": "N_1200_2",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_3.mat",
+          "filename": "N_1200_3.mat",
+          "id": "N_1200_3",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_4.mat",
+          "filename": "N_1200_4.mat",
+          "id": "N_1200_4",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_5.mat",
+          "filename": "N_1200_5.mat",
+          "id": "N_1200_5",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_1.mat",
+          "filename": "N_800_1.mat",
+          "id": "N_800_1",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_2.mat",
+          "filename": "N_800_2.mat",
+          "id": "N_800_2",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_3.mat",
+          "filename": "N_800_3.mat",
+          "id": "N_800_3",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_4.mat",
+          "filename": "N_800_4.mat",
+          "id": "N_800_4",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_5.mat",
+          "filename": "N_800_5.mat",
+          "id": "N_800_5",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_1.mat",
+          "filename": "O_1000_1.mat",
+          "id": "O_1000_1",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_2.mat",
+          "filename": "O_1000_2.mat",
+          "id": "O_1000_2",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_3.mat",
+          "filename": "O_1000_3.mat",
+          "id": "O_1000_3",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_4.mat",
+          "filename": "O_1000_4.mat",
+          "id": "O_1000_4",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_5.mat",
+          "filename": "O_1000_5.mat",
+          "id": "O_1000_5",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "validation": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_1.mat",
+          "filename": "O_1200_1.mat",
+          "id": "O_1200_1",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_2.mat",
+          "filename": "O_1200_2.mat",
+          "id": "O_1200_2",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_3.mat",
+          "filename": "O_1200_3.mat",
+          "id": "O_1200_3",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_4.mat",
+          "filename": "O_1200_4.mat",
+          "id": "O_1200_4",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_5.mat",
+          "filename": "O_1200_5.mat",
+          "id": "O_1200_5",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_1.mat",
+          "filename": "O_800_1.mat",
+          "id": "O_800_1",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_2.mat",
+          "filename": "O_800_2.mat",
+          "id": "O_800_2",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_3.mat",
+          "filename": "O_800_3.mat",
+          "id": "O_800_3",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_4.mat",
+          "filename": "O_800_4.mat",
+          "id": "O_800_4",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_5.mat",
+          "filename": "O_800_5.mat",
+          "id": "O_800_5",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 2752,
+          "inner_race": 2752,
+          "outer_race": 2752,
+          "ball": 2752,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 1376,
+          "inner_race": 1376,
+          "outer_race": 1376,
+          "ball": 1376,
+          "combined": 0
+        },
+        "test": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1770 @@
+{
+  "B_JNU": {
+    "test": {
+      "records": [
+        {
+          "path": "持续学习/signals/JNU/ib1000_2.csv",
+          "filename": "ib1000_2.csv",
+          "id": "ib1000_2",
+          "split_group": "JNU:file:ib1000_2",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "test": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/n1000_3_2.csv",
+          "filename": "n1000_3_2.csv",
+          "id": "n1000_3_2",
+          "split_group": "JNU:file:n1000_3_2",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 1501500,
+          "time_ranges": null,
+          "windows": {
+            "test": 700
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/ob1000_2.csv",
+          "filename": "ob1000_2.csv",
+          "id": "ob1000_2",
+          "split_group": "JNU:file:ob1000_2",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "test": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/tb1000_2.csv",
+          "filename": "tb1000_2.csv",
+          "id": "tb1000_2",
+          "split_group": "JNU:file:tb1000_2",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "test": 231
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "test": {
+          "normal": 700,
+          "inner_race": 231,
+          "outer_race": 231,
+          "ball": 231,
+          "combined": 0
+        }
+      }
+    },
+    "fit": {
+      "records": [
+        {
+          "path": "持续学习/signals/JNU/ib600_2.csv",
+          "filename": "ib600_2.csv",
+          "id": "ib600_2",
+          "split_group": "JNU:file:ib600_2",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "train": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/ib800_2.csv",
+          "filename": "ib800_2.csv",
+          "id": "ib800_2",
+          "split_group": "JNU:file:ib800_2",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "validation": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/n600_3_2.csv",
+          "filename": "n600_3_2.csv",
+          "id": "n600_3_2",
+          "split_group": "JNU:file:n600_3_2",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 1501500,
+          "time_ranges": null,
+          "windows": {
+            "train": 700
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/n800_3_2.csv",
+          "filename": "n800_3_2.csv",
+          "id": "n800_3_2",
+          "split_group": "JNU:file:n800_3_2",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 1501500,
+          "time_ranges": null,
+          "windows": {
+            "validation": 700
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/ob600_2.csv",
+          "filename": "ob600_2.csv",
+          "id": "ob600_2",
+          "split_group": "JNU:file:ob600_2",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "train": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/ob800_2.csv",
+          "filename": "ob800_2.csv",
+          "id": "ob800_2",
+          "split_group": "JNU:file:ob800_2",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "validation": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/tb600_2.csv",
+          "filename": "tb600_2.csv",
+          "id": "tb600_2",
+          "split_group": "JNU:file:tb600_2",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "train": 231
+          }
+        },
+        {
+          "path": "持续学习/signals/JNU/tb800_2.csv",
+          "filename": "tb800_2.csv",
+          "id": "tb800_2",
+          "split_group": "JNU:file:tb800_2",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 50000,
+          "target_rate_hz": 12000,
+          "native_samples": 500500,
+          "time_ranges": null,
+          "windows": {
+            "validation": 231
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 700,
+          "inner_race": 231,
+          "outer_race": 231,
+          "ball": 231,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 700,
+          "inner_race": 231,
+          "outer_race": 231,
+          "ball": 231,
+          "combined": 0
+        },
+        "test": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        }
+      }
+    }
+  },
+  "C_UESTC": {
+    "test": {
+      "records": [
+        {
+          "path": "持续学习/signals/UESTC/B_1400_1.mat",
+          "filename": "B_1400_1.mat",
+          "id": "B_1400_1",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1400_2.mat",
+          "filename": "B_1400_2.mat",
+          "id": "B_1400_2",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1400_3.mat",
+          "filename": "B_1400_3.mat",
+          "id": "B_1400_3",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1400_4.mat",
+          "filename": "B_1400_4.mat",
+          "id": "B_1400_4",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1400_5.mat",
+          "filename": "B_1400_5.mat",
+          "id": "B_1400_5",
+          "split_group": "UESTC:ball:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "test": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_1.mat",
+          "filename": "I_1400_1.mat",
+          "id": "I_1400_1",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_2.mat",
+          "filename": "I_1400_2.mat",
+          "id": "I_1400_2",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_3.mat",
+          "filename": "I_1400_3.mat",
+          "id": "I_1400_3",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_4.mat",
+          "filename": "I_1400_4.mat",
+          "id": "I_1400_4",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1400_5.mat",
+          "filename": "I_1400_5.mat",
+          "id": "I_1400_5",
+          "split_group": "UESTC:inner_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "test": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_1.mat",
+          "filename": "N_1400_1.mat",
+          "id": "N_1400_1",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_2.mat",
+          "filename": "N_1400_2.mat",
+          "id": "N_1400_2",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_3.mat",
+          "filename": "N_1400_3.mat",
+          "id": "N_1400_3",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_4.mat",
+          "filename": "N_1400_4.mat",
+          "id": "N_1400_4",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1400_5.mat",
+          "filename": "N_1400_5.mat",
+          "id": "N_1400_5",
+          "split_group": "UESTC:normal:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "test": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_1.mat",
+          "filename": "O_1400_1.mat",
+          "id": "O_1400_1",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_2.mat",
+          "filename": "O_1400_2.mat",
+          "id": "O_1400_2",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_3.mat",
+          "filename": "O_1400_3.mat",
+          "id": "O_1400_3",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_4.mat",
+          "filename": "O_1400_4.mat",
+          "id": "O_1400_4",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "test": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1400_5.mat",
+          "filename": "O_1400_5.mat",
+          "id": "O_1400_5",
+          "split_group": "UESTC:outer_race:1400rpm",
+          "splits": [
+            "test"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "test": 160
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        },
+        "test": {
+          "normal": 1376,
+          "inner_race": 1376,
+          "outer_race": 1376,
+          "ball": 1376,
+          "combined": 0
+        }
+      }
+    },
+    "fit": {
+      "records": [
+        {
+          "path": "持续学习/signals/UESTC/B_1000_1.mat",
+          "filename": "B_1000_1.mat",
+          "id": "B_1000_1",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1000_2.mat",
+          "filename": "B_1000_2.mat",
+          "id": "B_1000_2",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1000_3.mat",
+          "filename": "B_1000_3.mat",
+          "id": "B_1000_3",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1000_4.mat",
+          "filename": "B_1000_4.mat",
+          "id": "B_1000_4",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1000_5.mat",
+          "filename": "B_1000_5.mat",
+          "id": "B_1000_5",
+          "split_group": "UESTC:ball:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "validation": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_1.mat",
+          "filename": "B_1200_1.mat",
+          "id": "B_1200_1",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_2.mat",
+          "filename": "B_1200_2.mat",
+          "id": "B_1200_2",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_3.mat",
+          "filename": "B_1200_3.mat",
+          "id": "B_1200_3",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_4.mat",
+          "filename": "B_1200_4.mat",
+          "id": "B_1200_4",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_1200_5.mat",
+          "filename": "B_1200_5.mat",
+          "id": "B_1200_5",
+          "split_group": "UESTC:ball:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_1.mat",
+          "filename": "B_800_1.mat",
+          "id": "B_800_1",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_2.mat",
+          "filename": "B_800_2.mat",
+          "id": "B_800_2",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_3.mat",
+          "filename": "B_800_3.mat",
+          "id": "B_800_3",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_4.mat",
+          "filename": "B_800_4.mat",
+          "id": "B_800_4",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/B_800_5.mat",
+          "filename": "B_800_5.mat",
+          "id": "B_800_5",
+          "split_group": "UESTC:ball:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "ball",
+          "class_id": 3,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_1.mat",
+          "filename": "I_1000_1.mat",
+          "id": "I_1000_1",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_2.mat",
+          "filename": "I_1000_2.mat",
+          "id": "I_1000_2",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_3.mat",
+          "filename": "I_1000_3.mat",
+          "id": "I_1000_3",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_4.mat",
+          "filename": "I_1000_4.mat",
+          "id": "I_1000_4",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1000_5.mat",
+          "filename": "I_1000_5.mat",
+          "id": "I_1000_5",
+          "split_group": "UESTC:inner_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "validation": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_1.mat",
+          "filename": "I_1200_1.mat",
+          "id": "I_1200_1",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_2.mat",
+          "filename": "I_1200_2.mat",
+          "id": "I_1200_2",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_3.mat",
+          "filename": "I_1200_3.mat",
+          "id": "I_1200_3",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_4.mat",
+          "filename": "I_1200_4.mat",
+          "id": "I_1200_4",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_1200_5.mat",
+          "filename": "I_1200_5.mat",
+          "id": "I_1200_5",
+          "split_group": "UESTC:inner_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_1.mat",
+          "filename": "I_800_1.mat",
+          "id": "I_800_1",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_2.mat",
+          "filename": "I_800_2.mat",
+          "id": "I_800_2",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_3.mat",
+          "filename": "I_800_3.mat",
+          "id": "I_800_3",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_4.mat",
+          "filename": "I_800_4.mat",
+          "id": "I_800_4",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/I_800_5.mat",
+          "filename": "I_800_5.mat",
+          "id": "I_800_5",
+          "split_group": "UESTC:inner_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "inner_race",
+          "class_id": 1,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_1.mat",
+          "filename": "N_1000_1.mat",
+          "id": "N_1000_1",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_2.mat",
+          "filename": "N_1000_2.mat",
+          "id": "N_1000_2",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_3.mat",
+          "filename": "N_1000_3.mat",
+          "id": "N_1000_3",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_4.mat",
+          "filename": "N_1000_4.mat",
+          "id": "N_1000_4",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1000_5.mat",
+          "filename": "N_1000_5.mat",
+          "id": "N_1000_5",
+          "split_group": "UESTC:normal:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "validation": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_1.mat",
+          "filename": "N_1200_1.mat",
+          "id": "N_1200_1",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_2.mat",
+          "filename": "N_1200_2.mat",
+          "id": "N_1200_2",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_3.mat",
+          "filename": "N_1200_3.mat",
+          "id": "N_1200_3",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_4.mat",
+          "filename": "N_1200_4.mat",
+          "id": "N_1200_4",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_1200_5.mat",
+          "filename": "N_1200_5.mat",
+          "id": "N_1200_5",
+          "split_group": "UESTC:normal:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_1.mat",
+          "filename": "N_800_1.mat",
+          "id": "N_800_1",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_2.mat",
+          "filename": "N_800_2.mat",
+          "id": "N_800_2",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_3.mat",
+          "filename": "N_800_3.mat",
+          "id": "N_800_3",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_4.mat",
+          "filename": "N_800_4.mat",
+          "id": "N_800_4",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/N_800_5.mat",
+          "filename": "N_800_5.mat",
+          "id": "N_800_5",
+          "split_group": "UESTC:normal:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "normal",
+          "class_id": 0,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_1.mat",
+          "filename": "O_1000_1.mat",
+          "id": "O_1000_1",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_2.mat",
+          "filename": "O_1000_2.mat",
+          "id": "O_1000_2",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_3.mat",
+          "filename": "O_1000_3.mat",
+          "id": "O_1000_3",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_4.mat",
+          "filename": "O_1000_4.mat",
+          "id": "O_1000_4",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "validation": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1000_5.mat",
+          "filename": "O_1000_5.mat",
+          "id": "O_1000_5",
+          "split_group": "UESTC:outer_race:1000rpm",
+          "splits": [
+            "validation"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "validation": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_1.mat",
+          "filename": "O_1200_1.mat",
+          "id": "O_1200_1",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_2.mat",
+          "filename": "O_1200_2.mat",
+          "id": "O_1200_2",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_3.mat",
+          "filename": "O_1200_3.mat",
+          "id": "O_1200_3",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_4.mat",
+          "filename": "O_1200_4.mat",
+          "id": "O_1200_4",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_1200_5.mat",
+          "filename": "O_1200_5.mat",
+          "id": "O_1200_5",
+          "split_group": "UESTC:outer_race:1200rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_1.mat",
+          "filename": "O_800_1.mat",
+          "id": "O_800_1",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_2.mat",
+          "filename": "O_800_2.mat",
+          "id": "O_800_2",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_3.mat",
+          "filename": "O_800_3.mat",
+          "id": "O_800_3",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_4.mat",
+          "filename": "O_800_4.mat",
+          "id": "O_800_4",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 262144,
+          "time_ranges": null,
+          "windows": {
+            "train": 304
+          }
+        },
+        {
+          "path": "持续学习/signals/UESTC/O_800_5.mat",
+          "filename": "O_800_5.mat",
+          "id": "O_800_5",
+          "split_group": "UESTC:outer_race:800rpm",
+          "splits": [
+            "train"
+          ],
+          "label": "outer_race",
+          "class_id": 2,
+          "native_rate_hz": 20000,
+          "target_rate_hz": 12000,
+          "native_samples": 139264,
+          "time_ranges": null,
+          "windows": {
+            "train": 160
+          }
+        }
+      ],
+      "counts": {
+        "train": {
+          "normal": 2752,
+          "inner_race": 2752,
+          "outer_race": 2752,
+          "ball": 2752,
+          "combined": 0
+        },
+        "validation": {
+          "normal": 1376,
+          "inner_race": 1376,
+          "outer_race": 1376,
+          "ball": 1376,
+          "combined": 0
+        },
+        "test": {
+          "normal": 0,
+          "inner_race": 0,
+          "outer_race": 0,
+          "ball": 0,
+          "combined": 0
+        }
+      }
+    }
+  }
+}

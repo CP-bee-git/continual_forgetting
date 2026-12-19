@@ -1,0 +1,7 @@
+# Small tabular logs should remain directly readable on GitHub.
+*.csv -filter !diff !merge -text whitespace=cr-at-eol
+# Preserve exact bytes for archived code digests.
+experiment.py -text whitespace=cr-at-eol
+sensitivity.py -text whitespace=cr-at-eol
+distance.py -text whitespace=cr-at-eol
+reverse.py -text whitespace=cr-at-eol

@@ -1,0 +1,30 @@
+{
+  "condition_holdout": {
+    "seed": 2026,
+    "method": "down16",
+    "stage": "F",
+    "same_cm": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "F": true
+    },
+    "max_f1_diff": 0.0,
+    "max_loss_diff": 9.899109878475087e-07
+  },
+  "shared_topic": {
+    "seed": 2026,
+    "method": "down16",
+    "stage": "F",
+    "same_cm": {
+      "A": true,
+      "B": true,
+      "C": true,
+      "D": true,
+      "F": true
+    },
+    "max_f1_diff": 0.0,
+    "max_loss_diff": 1.789226489190554e-07
+  }
+}

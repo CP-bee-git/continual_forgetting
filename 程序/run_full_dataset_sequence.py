@@ -74,10 +74,11 @@ def _default_mat_variable(dataset: str, filename: str) -> str | None:
     return None
 
 
-def prepare_specs(manifest: dict[str, Any], root: Path, protocol: str | None = None) -> dict[str, list[dict[str, Any]]]:
+def prepare_specs(manifest: dict[str, Any], root: Path, protocol: str | None = None, tasks=TASKS) -> dict[str, list[dict[str, Any]]]:
     sections, specs, problems = manifest.get("datasets", {}), {}, []
     if not isinstance(sections, dict): raise ValueError("manifest must contain a datasets object")
     for task, dataset in zip(TASKS, DATASETS):
+        if task not in tasks: continue
         records = sections.get(dataset, {}).get("records", [])
         if not records: problems.append(f"{dataset}: manifest contains no data records"); continue
         specs[task] = []

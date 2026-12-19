@@ -1,0 +1,1856 @@
+[
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.853321984784687,
+    "seconds": 0.625,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.3779872940841205,
+      "accuracy": 0.5692749461593682,
+      "macro_recall": 0.355,
+      "macro_f1": 0.32804002052334524,
+      "per_class_recall": {
+        "normal": 0.9914285714285714,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.42857142857142855,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.7121600820933811,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.6,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          694,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          196,
+          35,
+          0,
+          0,
+          0
+        ],
+        [
+          128,
+          3,
+          1,
+          99,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "seq",
+    "seed": 2026
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.853321984784687,
+    "seconds": 0.6100000000005821,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.3779872940841205,
+      "accuracy": 0.5692749461593682,
+      "macro_recall": 0.355,
+      "macro_f1": 0.32804002052334524,
+      "per_class_recall": {
+        "normal": 0.9914285714285714,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.42857142857142855,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.7121600820933811,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.6,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          694,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          196,
+          35,
+          0,
+          0,
+          0
+        ],
+        [
+          128,
+          3,
+          1,
+          99,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "extra",
+    "seed": 2026
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.853321984784687,
+    "seconds": 0.6090000000003783,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.3779872940841205,
+      "accuracy": 0.5692749461593682,
+      "macro_recall": 0.355,
+      "macro_f1": 0.32804002052334524,
+      "per_class_recall": {
+        "normal": 0.9914285714285714,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.42857142857142855,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.7121600820933811,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.6,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          694,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          196,
+          35,
+          0,
+          0,
+          0
+        ],
+        [
+          128,
+          3,
+          1,
+          99,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "random",
+    "seed": 2026
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.853321984784687,
+    "seconds": 0.5779999999977008,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.3779872940841205,
+      "accuracy": 0.5692749461593682,
+      "macro_recall": 0.355,
+      "macro_f1": 0.32804002052334524,
+      "per_class_recall": {
+        "normal": 0.9914285714285714,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.42857142857142855,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.7121600820933811,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.6,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          694,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          196,
+          35,
+          0,
+          0,
+          0
+        ],
+        [
+          128,
+          3,
+          1,
+          99,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "balanced",
+    "seed": 2026
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.8572911954961573,
+    "seconds": 0.5780000000013388,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.4430025912666185,
+      "accuracy": 0.5506101938262742,
+      "macro_recall": 0.32541125541125543,
+      "macro_f1": 0.29441796969452727,
+      "per_class_recall": {
+        "normal": 0.9942857142857143,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.30735930735930733,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.7105666156202145,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.4671052631578947,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          696,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          226,
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          106,
+          0,
+          54,
+          71,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "seq",
+    "seed": 2027
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.8572911954961573,
+    "seconds": 0.625,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.4430025912666185,
+      "accuracy": 0.5506101938262742,
+      "macro_recall": 0.32541125541125543,
+      "macro_f1": 0.29441796969452727,
+      "per_class_recall": {
+        "normal": 0.9942857142857143,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.30735930735930733,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.7105666156202145,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.4671052631578947,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          696,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          226,
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          106,
+          0,
+          54,
+          71,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "extra",
+    "seed": 2027
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.8572911954961573,
+    "seconds": 0.5629999999982829,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.4430025912666185,
+      "accuracy": 0.5506101938262742,
+      "macro_recall": 0.32541125541125543,
+      "macro_f1": 0.29441796969452727,
+      "per_class_recall": {
+        "normal": 0.9942857142857143,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.30735930735930733,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.7105666156202145,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.4671052631578947,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          696,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          226,
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          106,
+          0,
+          54,
+          71,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "random",
+    "seed": 2027
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.8572911954961573,
+    "seconds": 0.5780000000013388,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.4430025912666185,
+      "accuracy": 0.5506101938262742,
+      "macro_recall": 0.32541125541125543,
+      "macro_f1": 0.29441796969452727,
+      "per_class_recall": {
+        "normal": 0.9942857142857143,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.30735930735930733,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.7105666156202145,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.4671052631578947,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          696,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          231,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          226,
+          3,
+          0,
+          2,
+          0
+        ],
+        [
+          106,
+          0,
+          54,
+          71,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "balanced",
+    "seed": 2027
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.8511719931524089,
+    "seconds": 0.6399999999994179,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.366125579198658,
+      "accuracy": 0.5778894472361809,
+      "macro_recall": 0.3919155844155844,
+      "macro_f1": 0.36364676243731253,
+      "per_class_recall": {
+        "normal": 0.9442857142857143,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.6233766233766234,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.6946925906463479,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.7598944591029023,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          661,
+          39,
+          0,
+          0,
+          0
+        ],
+        [
+          227,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          229,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          86,
+          0,
+          1,
+          144,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "seq",
+    "seed": 2028
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.8511719931524089,
+    "seconds": 1.264999999999418,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.366125579198658,
+      "accuracy": 0.5778894472361809,
+      "macro_recall": 0.3919155844155844,
+      "macro_f1": 0.36364676243731253,
+      "per_class_recall": {
+        "normal": 0.9442857142857143,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.6233766233766234,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.6946925906463479,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.7598944591029023,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          661,
+          39,
+          0,
+          0,
+          0
+        ],
+        [
+          227,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          229,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          86,
+          0,
+          1,
+          144,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "extra",
+    "seed": 2028
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.8511719931524089,
+    "seconds": 0.5779999999977008,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.366125579198658,
+      "accuracy": 0.5778894472361809,
+      "macro_recall": 0.3919155844155844,
+      "macro_f1": 0.36364676243731253,
+      "per_class_recall": {
+        "normal": 0.9442857142857143,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.6233766233766234,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.6946925906463479,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.7598944591029023,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          661,
+          39,
+          0,
+          0,
+          0
+        ],
+        [
+          227,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          229,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          86,
+          0,
+          1,
+          144,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "random",
+    "seed": 2028
+  },
+  {
+    "steps": 22,
+    "current": 1393,
+    "additional": 0,
+    "loss": 0.8511719931524089,
+    "seconds": 0.6090000000003783,
+    "memory_before": {},
+    "validation": {
+      "loss": 1.366125579198658,
+      "accuracy": 0.5778894472361809,
+      "macro_recall": 0.3919155844155844,
+      "macro_f1": 0.36364676243731253,
+      "per_class_recall": {
+        "normal": 0.9442857142857143,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.6233766233766234,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.6946925906463479,
+        "inner_race": 0.0,
+        "outer_race": 0.0,
+        "ball": 0.7598944591029023,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 700,
+        "inner_race": 231,
+        "outer_race": 231,
+        "ball": 231,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          661,
+          39,
+          0,
+          0,
+          0
+        ],
+        [
+          227,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          229,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          86,
+          0,
+          1,
+          144,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 1393
+    },
+    "task": "B_JNU",
+    "method": "balanced",
+    "seed": 2028
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 0,
+    "loss": 0.1350038372992733,
+    "seconds": 4.5,
+    "memory_before": {},
+    "validation": {
+      "loss": 0.028171249096779975,
+      "accuracy": 0.997093023255814,
+      "macro_recall": 0.997093023255814,
+      "macro_f1": 0.9970963202564171,
+      "per_class_recall": {
+        "normal": 0.9912790697674418,
+        "inner_race": 0.9992732558139535,
+        "outer_race": 0.9978197674418605,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9956204379562044,
+        "inner_race": 0.9996364958197019,
+        "outer_race": 0.9989086940705711,
+        "ball": 0.9942196531791908,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1364,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          1375,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1373,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "seq",
+    "seed": 2026
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.12561890630993647,
+    "seconds": 5.28099999999904,
+    "memory_before": {},
+    "validation": {
+      "loss": 0.033049185706172574,
+      "accuracy": 0.9958212209302325,
+      "macro_recall": 0.9958212209302326,
+      "macro_f1": 0.9958262085691753,
+      "per_class_recall": {
+        "normal": 0.9861918604651163,
+        "inner_race": 0.9992732558139535,
+        "outer_race": 0.9978197674418605,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9930479326747165,
+        "inner_race": 0.9996364958197019,
+        "outer_race": 0.9989086940705711,
+        "ball": 0.9917117117117118,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1357,
+          0,
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          1375,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1373,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "extra",
+    "seed": 2026
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.12961911753924607,
+    "seconds": 5.562000000001717,
+    "memory_before": {
+      "B_JNU:normal": 115,
+      "B_JNU:inner_race": 45,
+      "B_JNU:outer_race": 51,
+      "B_JNU:ball": 45
+    },
+    "validation": {
+      "loss": 0.04038766025413954,
+      "accuracy": 0.9941860465116279,
+      "macro_recall": 0.9941860465116279,
+      "macro_f1": 0.9941868961888192,
+      "per_class_recall": {
+        "normal": 0.9818313953488372,
+        "inner_race": 0.9949127906976745,
+        "outer_race": 1.0,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9908324165749908,
+        "inner_race": 0.9974499089253188,
+        "outer_race": 0.9978245105148659,
+        "ball": 0.9906407487401008,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1351,
+          0,
+          2,
+          23,
+          0
+        ],
+        [
+          0,
+          1369,
+          4,
+          3,
+          0
+        ],
+        [
+          0,
+          0,
+          1376,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "random",
+    "seed": 2026
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.13541606860235333,
+    "seconds": 5.968000000000757,
+    "memory_before": {
+      "B_JNU:normal": 64,
+      "B_JNU:inner_race": 64,
+      "B_JNU:outer_race": 64,
+      "B_JNU:ball": 64
+    },
+    "validation": {
+      "loss": 0.04339859956810468,
+      "accuracy": 0.9929142441860465,
+      "macro_recall": 0.9929142441860466,
+      "macro_f1": 0.9929132981524337,
+      "per_class_recall": {
+        "normal": 0.9752906976744186,
+        "inner_race": 0.9963662790697675,
+        "outer_race": 1.0,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9874908020603386,
+        "inner_race": 0.9981798325445942,
+        "outer_race": 0.9981864345302865,
+        "ball": 0.9877961234745154,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1342,
+          0,
+          2,
+          32,
+          0
+        ],
+        [
+          0,
+          1371,
+          3,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1376,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "balanced",
+    "seed": 2026
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 0,
+    "loss": 0.11736091978707199,
+    "seconds": 5.03099999999904,
+    "memory_before": {},
+    "validation": {
+      "loss": 0.028135007377280745,
+      "accuracy": 0.9967296511627907,
+      "macro_recall": 0.9967296511627908,
+      "macro_f1": 0.9967286529205386,
+      "per_class_recall": {
+        "normal": 0.9890988372093024,
+        "inner_race": 0.9978197674418605,
+        "outer_race": 1.0,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9945195469492145,
+        "inner_race": 0.9985454545454546,
+        "outer_race": 0.9989110707803992,
+        "ball": 0.9949385394070861,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1361,
+          1,
+          0,
+          14,
+          0
+        ],
+        [
+          0,
+          1373,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1376,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "seq",
+    "seed": 2027
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.11123428814557143,
+    "seconds": 5.485000000000582,
+    "memory_before": {},
+    "validation": {
+      "loss": 0.027922743682338054,
+      "accuracy": 0.9965479651162791,
+      "macro_recall": 0.9965479651162791,
+      "macro_f1": 0.9965478662034468,
+      "per_class_recall": {
+        "normal": 0.9883720930232558,
+        "inner_race": 0.9978197674418605,
+        "outer_race": 1.0,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9941520467836257,
+        "inner_race": 0.9989086940705711,
+        "outer_race": 0.9989110707803992,
+        "ball": 0.9942196531791908,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1360,
+          0,
+          0,
+          16,
+          0
+        ],
+        [
+          0,
+          1373,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1376,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "extra",
+    "seed": 2027
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.11007443061477483,
+    "seconds": 5.421999999998661,
+    "memory_before": {
+      "B_JNU:normal": 132,
+      "B_JNU:inner_race": 38,
+      "B_JNU:outer_race": 49,
+      "B_JNU:ball": 37
+    },
+    "validation": {
+      "loss": 0.03278394644202794,
+      "accuracy": 0.9943677325581395,
+      "macro_recall": 0.9943677325581395,
+      "macro_f1": 0.9943674283723113,
+      "per_class_recall": {
+        "normal": 0.9832848837209303,
+        "inner_race": 0.9941860465116279,
+        "outer_race": 1.0,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9915720043972152,
+        "inner_race": 0.9970845481049563,
+        "outer_race": 0.9971014492753623,
+        "ball": 0.9917117117117118,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1353,
+          0,
+          0,
+          23,
+          0
+        ],
+        [
+          0,
+          1368,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1376,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "random",
+    "seed": 2027
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.11591910688087431,
+    "seconds": 5.109000000000378,
+    "memory_before": {
+      "B_JNU:normal": 64,
+      "B_JNU:inner_race": 64,
+      "B_JNU:outer_race": 64,
+      "B_JNU:ball": 64
+    },
+    "validation": {
+      "loss": 0.03251869002963568,
+      "accuracy": 0.9949127906976745,
+      "macro_recall": 0.9949127906976745,
+      "macro_f1": 0.9949139272473583,
+      "per_class_recall": {
+        "normal": 0.9869186046511628,
+        "inner_race": 0.9927325581395349,
+        "outer_race": 1.0,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9934162399414778,
+        "inner_race": 0.9963530269876003,
+        "outer_race": 0.9971014492753623,
+        "ball": 0.9927849927849928,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1358,
+          0,
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          1366,
+          8,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1376,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "balanced",
+    "seed": 2027
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 0,
+    "loss": 0.11453246133845993,
+    "seconds": 6.265999999999622,
+    "memory_before": {},
+    "validation": {
+      "loss": 0.025468638738032515,
+      "accuracy": 0.998546511627907,
+      "macro_recall": 0.998546511627907,
+      "macro_f1": 0.9985469635050959,
+      "per_class_recall": {
+        "normal": 0.9949127906976745,
+        "inner_race": 1.0,
+        "outer_race": 0.9992732558139535,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9974499089253188,
+        "inner_race": 1.0,
+        "outer_race": 0.9996364958197019,
+        "ball": 0.9971014492753623,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1369,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          0,
+          1376,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1375,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "seq",
+    "seed": 2028
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.10714932636704383,
+    "seconds": 5.639999999999418,
+    "memory_before": {},
+    "validation": {
+      "loss": 0.025506143907604868,
+      "accuracy": 0.9983648255813954,
+      "macro_recall": 0.9983648255813954,
+      "macro_f1": 0.9983648080927211,
+      "per_class_recall": {
+        "normal": 0.9934593023255814,
+        "inner_race": 1.0,
+        "outer_race": 1.0,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.996718920889537,
+        "inner_race": 1.0,
+        "outer_race": 1.0,
+        "ball": 0.9967403114813475,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1367,
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          0,
+          1376,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1376,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "extra",
+    "seed": 2028
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.10828101885949024,
+    "seconds": 5.688000000001921,
+    "memory_before": {
+      "B_JNU:normal": 116,
+      "B_JNU:inner_race": 47,
+      "B_JNU:outer_race": 51,
+      "B_JNU:ball": 42
+    },
+    "validation": {
+      "loss": 0.03041839032693831,
+      "accuracy": 0.9965479651162791,
+      "macro_recall": 0.9965479651162791,
+      "macro_f1": 0.9965508254719727,
+      "per_class_recall": {
+        "normal": 0.9890988372093024,
+        "inner_race": 0.9978197674418605,
+        "outer_race": 0.9992732558139535,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9945195469492145,
+        "inner_race": 0.9989086940705711,
+        "outer_race": 0.9992732558139535,
+        "ball": 0.9935018050541516,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1361,
+          0,
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          1373,
+          1,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1375,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "random",
+    "seed": 2028
+  },
+  {
+    "steps": 172,
+    "current": 11008,
+    "additional": 2752,
+    "loss": 0.11765419011719006,
+    "seconds": 5.078000000001339,
+    "memory_before": {
+      "B_JNU:normal": 64,
+      "B_JNU:inner_race": 64,
+      "B_JNU:outer_race": 64,
+      "B_JNU:ball": 64
+    },
+    "validation": {
+      "loss": 0.03951562779040487,
+      "accuracy": 0.9934593023255814,
+      "macro_recall": 0.9934593023255813,
+      "macro_f1": 0.9934649787382737,
+      "per_class_recall": {
+        "normal": 0.9796511627906976,
+        "inner_race": 0.9941860465116279,
+        "outer_race": 1.0,
+        "ball": 1.0,
+        "combined": null
+      },
+      "per_class_f1": {
+        "normal": 0.9897209985315712,
+        "inner_race": 0.9970845481049563,
+        "outer_race": 0.9985486211901305,
+        "ball": 0.9885057471264368,
+        "combined": null
+      },
+      "class_support": {
+        "normal": 1376,
+        "inner_race": 1376,
+        "outer_race": 1376,
+        "ball": 1376,
+        "combined": 0
+      },
+      "confusion_matrix": [
+        [
+          1348,
+          0,
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          1368,
+          4,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          1376,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1376,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "n": 5504
+    },
+    "task": "C_UESTC",
+    "method": "balanced",
+    "seed": 2028
+  }
+]

@@ -1,0 +1,15 @@
+SHA-256 CWRU 149
+condition_holdout A [21068, 4453, 9376]
+shared_topic A [23347, 5445, 6105]
+SHA-256 JNU 12
+condition_holdout B [1393, 1393, 1393]
+shared_topic B [1393, 1393, 1393]
+SHA-256 UESTC 80
+condition_holdout C [11008, 5504, 5504]
+shared_topic C [11008, 5504, 5504]
+SHA-256 SEU 10
+condition_holdout F [16780, 7180, 23980]
+shared_topic F [16780, 7180, 23980]
+SHA-256 Ottawa 60
+condition_holdout D [6930, 3465, 3465]
+shared_topic D [4620, 4620, 4620]

@@ -1,0 +1,2493 @@
+{
+  "manifest": "5b59e944b733e6f3b7ba306014894f95e62fc0cc805eadc042d5afd6e0fdc0e3",
+  "records": [
+    {
+      "path": "持续学习/signals/CWRU/100.mat",
+      "filename": "100.mat",
+      "sha256": "88a5990cb541320e91505a1d72139e1993500ffe6e292a451011667f4138ca78",
+      "dataset": "CWRU",
+      "label": "normal",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/105.mat",
+      "filename": "105.mat",
+      "sha256": "f80b0ea04fd06b372a0eaec7c056543ea37e4bb4727a5b173d2a5bacd2aa9cab",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/106.mat",
+      "filename": "106.mat",
+      "sha256": "e5cec7cdd138e6cd1deb9ed8634e5aaa9bc1bd7094ddc075bff606580eb6e883",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/107.mat",
+      "filename": "107.mat",
+      "sha256": "111ba8996a115684661a13c913bd74d8029a59294492f88aec7b03e175fdd388",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/108.mat",
+      "filename": "108.mat",
+      "sha256": "d415f0e65128bfa0b118c2051c988fb0dc6ce3e4c8aa45fdc5ad1d0967462e7d",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/109.mat",
+      "filename": "109.mat",
+      "sha256": "daddef5f784879becdf8fefbe2453f11c3cfc8d061a2a671da2f546d1bb48460",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/110.mat",
+      "filename": "110.mat",
+      "sha256": "9e2bc579af6f4e6d9d26bf63b7ed84ecba7775740d56a3737cc8f04f73c22d1a",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/111.mat",
+      "filename": "111.mat",
+      "sha256": "a2e64a397a990efb91ba55252a84796f755bda3eb097c4b47cc0730a08dab309",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/112.mat",
+      "filename": "112.mat",
+      "sha256": "1775db11999f268c6ccf04b3ee19857f90a3636f4a582f1abd9a627f991e72d4",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/118.mat",
+      "filename": "118.mat",
+      "sha256": "b00628f8dd8d1d930af77fa465d1e5cdb385fe259489053f91f3680bda7f640e",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/119.mat",
+      "filename": "119.mat",
+      "sha256": "bc72d9df7668219e004a0f711232b23ec0aed393eb9bd8f9f5483426f6b51330",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/120.mat",
+      "filename": "120.mat",
+      "sha256": "e0b7a584c49af52335ff0904a97d4afcf02d045625c582de63a7c85ce10b489c",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/121.mat",
+      "filename": "121.mat",
+      "sha256": "52f686e984ba8e9b04a047a57416271cdb322cee57ee105dce58926a24b966cb",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/122.mat",
+      "filename": "122.mat",
+      "sha256": "f392129bf3b43360b964d4e5b3479d0797d1647af8359934b0f56b9abab4739a",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/123.mat",
+      "filename": "123.mat",
+      "sha256": "a1932ec4bad2460238088ca523fdcec6498e562e91f86255863d3987d9fcd558",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/124.mat",
+      "filename": "124.mat",
+      "sha256": "88719243f1b7dbe795c108acaf67ca0115c51517ac35a3fe3460eb07917b2a9a",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/125.mat",
+      "filename": "125.mat",
+      "sha256": "2607d0c291ed9a6138aed3eed7015e133f1cf866ac5cdf2251921f08d058f362",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/130.mat",
+      "filename": "130.mat",
+      "sha256": "35a095307d0971477049b343a1b5981dde465a58fb7f233ad89b035068c1717d",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/131.mat",
+      "filename": "131.mat",
+      "sha256": "7883f7b83beadc54b2f301767f9145ce07055707182fb0278fdf0a6bb53ce3cb",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/132.mat",
+      "filename": "132.mat",
+      "sha256": "17a69ed5d2270b42532e678e35bbe2fa04a2cc413cf2bf9e88c7692de8662d18",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/133.mat",
+      "filename": "133.mat",
+      "sha256": "53f076cb0d905cf46bffaee7736abce8224ffed777deed03c0c863d762a90c71",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/135.mat",
+      "filename": "135.mat",
+      "sha256": "5a1c3ceec1f2b58af9e01051e425aa9d31dd018f58a8d31cda25bbdb1ac6dca9",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/136.mat",
+      "filename": "136.mat",
+      "sha256": "37f259eebbc92afa8bd1b445d02af14e83608a48cd7a3cf5c323515ddc2d0f24",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/137.mat",
+      "filename": "137.mat",
+      "sha256": "a81b621153e426aa32848be8157c42bcd81065a28ac7655a9a6597f3889fa3ef",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/138.mat",
+      "filename": "138.mat",
+      "sha256": "b43eeb67badeb129047ddd3658bf673815dc4bd445facb4217eb04653bb2e11d",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/144.mat",
+      "filename": "144.mat",
+      "sha256": "f1f51d8c3b66e90fcdd8de15be95c2d4d3e9bac018dbba57f3006e930eec6b22",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/145.mat",
+      "filename": "145.mat",
+      "sha256": "2ea3b3e021ec0024a6b85573035e4ca76856180c875fed7740a2ee7216ad84a2",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/146.mat",
+      "filename": "146.mat",
+      "sha256": "1be984f637243ce8e0bf801a6a82b0b024abd6d0f71aa9d759330ccc898d7b7b",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/147.mat",
+      "filename": "147.mat",
+      "sha256": "cb8a4440866359a664200b5cf774c567accdbf12a56a4854d137a4638cfe43fb",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/148.mat",
+      "filename": "148.mat",
+      "sha256": "917d93670a6de924298c8e393d079495bfb2f8d6dd3ade60871b1aede9f9bef4",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/149.mat",
+      "filename": "149.mat",
+      "sha256": "6b94cdfeedfbd21c58e201c33f6d9af9f2eb9692445dbf6910b3755efc6e15c9",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/150.mat",
+      "filename": "150.mat",
+      "sha256": "7dcfad2d179ad9272704e0cdf9f118452ebdf4e6ba73c571f9ffd7ae71272bc2",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/151.mat",
+      "filename": "151.mat",
+      "sha256": "e0339d60f58930fe419981f412965b8bd597aabe7a7b03dac0aa2f0459235496",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/156.mat",
+      "filename": "156.mat",
+      "sha256": "d6ebef8850c114f136018381f6d3fa1c700073a784fffac72c0c8a3e21a227e3",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/158.mat",
+      "filename": "158.mat",
+      "sha256": "9ca1d5954e2ab970d3e8e87d069a1a468151f177071b4b7dc6f9ca1acfd0dfcd",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/159.mat",
+      "filename": "159.mat",
+      "sha256": "a0544e211cda781e06c70a29fbbc34ff871625dd9929917cfb5367b8bc59d236",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/160.mat",
+      "filename": "160.mat",
+      "sha256": "e3385b0ba00274a35405205622b9513cbd0b2a3e62116d50adf477a1def0e8d2",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/161.mat",
+      "filename": "161.mat",
+      "sha256": "bd426b6fb9501b5d29de17dd85a1e31b06031c4b018b5bb6ce1ec87895d60ce2",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/162.mat",
+      "filename": "162.mat",
+      "sha256": "c61dfb2600ac9cbadea425d45c72025ed7432a1b99f1989c6870b714d8fd92c9",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/163.mat",
+      "filename": "163.mat",
+      "sha256": "77e38a8b8e67d82012700607d47e79718dd039f230853e8652a21778b1d2e374",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/164.mat",
+      "filename": "164.mat",
+      "sha256": "baf59b7f7052bde9c64af8e83a8453ae3f207029f790efd45556e112c673be7a",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/169.mat",
+      "filename": "169.mat",
+      "sha256": "f5448673725c4ea2735fe7d3fe4b16ad82b217eac6b62c4bf351c4549b0a5229",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/170.mat",
+      "filename": "170.mat",
+      "sha256": "bcb73a5208b67265468232a2e342f53719850901671d0ee28494f3af97621f46",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/171.mat",
+      "filename": "171.mat",
+      "sha256": "63d0fdc1a68e64610ddfaf56a9c224d6137ab7b5c0d318eea1d542b9e5ffc029",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/172.mat",
+      "filename": "172.mat",
+      "sha256": "f75170ceef70d5da475671de0d2e52a0acd9b3883ad422b6deaf2907d888ba24",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/176.mat",
+      "filename": "176.mat",
+      "sha256": "569c7b292018e7e88cf4b375b091433c7566b9503545188979e93f6428427247",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/177.mat",
+      "filename": "177.mat",
+      "sha256": "5cffc5aa2b1e5cc65a97ebcfaa369b886ad8db8b8840e0e0095e97b8b9be4c16",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/185.mat",
+      "filename": "185.mat",
+      "sha256": "5bea2c60f177215ba3ec4ae287faf745d7e14aed1a12efe9e37b27c27044bafc",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/186.mat",
+      "filename": "186.mat",
+      "sha256": "1b3b6f3ad38e891feaa8026fe957b34f62f9082785089cc74f6878acdfe88ec5",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/187.mat",
+      "filename": "187.mat",
+      "sha256": "0f1338cce89beb5c8d8e5e154579bc576354e7c7d1617ebd1759662c6f3100b2",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/188.mat",
+      "filename": "188.mat",
+      "sha256": "1981614324d653c2522bea68fd4fd87e337495b117d12596db67abd1e10e7443",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/189.mat",
+      "filename": "189.mat",
+      "sha256": "6fd84310f781e1ab54a9a746b8626c73a863f2b02cea4c86229ca2444cb20a9a",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/190.mat",
+      "filename": "190.mat",
+      "sha256": "ae5fb00ce1eeefa5e21013197b186c0496f52820bdff00b385c58dfcb64a5b2f",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/191.mat",
+      "filename": "191.mat",
+      "sha256": "bb39df077745821a3917e432ab1bc2f5d7c4e01a6e2338d1271b6994ec68dc7f",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/192.mat",
+      "filename": "192.mat",
+      "sha256": "099b7f3399d0ea81aedfab20667a9517059441c10f2a9d52130687cc9643e2c7",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/197.mat",
+      "filename": "197.mat",
+      "sha256": "fa571b47cd942f9514a920b403fb7c053cd442bb2963a360a96d0f61432f03e9",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/198.mat",
+      "filename": "198.mat",
+      "sha256": "dbd58e4585ca8f8332c708b15936987ec0990ca701359fd2483dae2719df5b49",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/199.mat",
+      "filename": "199.mat",
+      "sha256": "ca4e6407fdb68845a6973da6028477911a62d018580063749fe956441be95cf2",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/200.mat",
+      "filename": "200.mat",
+      "sha256": "2526483d2701220a700df8e6c9db0c527641b0887225907f4096610dd7120f4b",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/201.mat",
+      "filename": "201.mat",
+      "sha256": "6c27615a61f19f05f65cf2cc2aa4bca5bda051c9d93a708d0ee8baf5138834fa",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/202.mat",
+      "filename": "202.mat",
+      "sha256": "16f1a7eadbd6703a7a1ab1a32f8d7b97b6b85c1b31b1e760c123a9e175d8ae63",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/203.mat",
+      "filename": "203.mat",
+      "sha256": "3cad2848f4c96cde04fc06ca0f541ad663298ecb50eb7fc74e25b72ab29e1c5a",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/204.mat",
+      "filename": "204.mat",
+      "sha256": "f3b1736698a580c2ea44cce78045833a9e76476d9153da8af5275c2e30e38a10",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/209.mat",
+      "filename": "209.mat",
+      "sha256": "9f723d6d9d2eba714c6dc50f99321dffa73d8b1e4d3605675b2c2251511eff80",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/210.mat",
+      "filename": "210.mat",
+      "sha256": "596692397e77e129a00f7b7a61c4c3ffd6c7a59979b89039e7f70a7431cce1c7",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/211.mat",
+      "filename": "211.mat",
+      "sha256": "8296a02ee489c2d16cbd9fc278ca2e29b22475cec70ebe840558c78b6b743dc1",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/212.mat",
+      "filename": "212.mat",
+      "sha256": "bfe13761f545a26b217db897a12d27e16fec74306aa86ade8dbdc8ebe587c253",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/213.mat",
+      "filename": "213.mat",
+      "sha256": "6afb81f36a9efcdd370a52166d71c13cb42278c7de22752c81d4b2a22fa133f0",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/214.mat",
+      "filename": "214.mat",
+      "sha256": "a8fe29f358b7f9c140f38e0cd7fbafdd7441c44e30a5b704ecb9be64cbb841ed",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/215.mat",
+      "filename": "215.mat",
+      "sha256": "1e3d65088782a29aa70004896db4b9836499dd12edd3c58fb496f4befca6f746",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/222.mat",
+      "filename": "222.mat",
+      "sha256": "fcc0ee740fa123b1f4683f555458891719efb2857afd9fdee63e8fde0ed14469",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/223.mat",
+      "filename": "223.mat",
+      "sha256": "7287410fd2217e3b332c5ab4732a68963be046d7d17bd40efa41cabe6a0514e5",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/224.mat",
+      "filename": "224.mat",
+      "sha256": "8a16894c2ff4d6bcdb9f4c345c0d5f13737b3bd6d15015d6b566c86e7a3ee7b7",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/225.mat",
+      "filename": "225.mat",
+      "sha256": "ece92fa141af03473fdfca80d00d9112472a20340224514e79979c6ddc97a6cf",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/226.mat",
+      "filename": "226.mat",
+      "sha256": "fc78f08085760f2e17bcf7efe486b3a278e108093cd184acf278daecad6765e4",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/227.mat",
+      "filename": "227.mat",
+      "sha256": "c5c7aa64243ecd1428999aae4be29ba5d4de9235fee9731352c6cce7de604675",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/228.mat",
+      "filename": "228.mat",
+      "sha256": "ea819eb0404f76ccdbe6074463469bda8fbbe04b7c0c75cf1443d2b5ac3484f6",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/229.mat",
+      "filename": "229.mat",
+      "sha256": "4fc20e3eeef375dc1a8ac577f04b4b0e0fa9e319ec51a61f7a02e756b0069499",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/234.mat",
+      "filename": "234.mat",
+      "sha256": "ebcbdb96612e8085bbdbf81f0e5e8e8a8d1a693d1ec559c4894f7792771aa9b2",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/235.mat",
+      "filename": "235.mat",
+      "sha256": "667e4bf1f213f92d10dca71d494ad002d8fd22bfd8004b31a4c71ccf0d764b66",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/236.mat",
+      "filename": "236.mat",
+      "sha256": "c411d6d9826cba8073430555dc833e05fcbe4c38535f3eb7f03c525ea6797589",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/237.mat",
+      "filename": "237.mat",
+      "sha256": "233d1edb2daa963658369119e389e30f02aca551dd7bb028ab33e7ba63edfd20",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/238.mat",
+      "filename": "238.mat",
+      "sha256": "63209a4057f199beb42beedf5b4481987fdb3ac746c46777dd385d689bc481df",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/239.mat",
+      "filename": "239.mat",
+      "sha256": "4ba7dc55258359577a68f6de5c0ff6675776d2b2c30d691dd4d71640e34834af",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/240.mat",
+      "filename": "240.mat",
+      "sha256": "c5d8b4db09880b660da88865fff0e81afef0f5ad68bdf0ad7b75c722ae3e7e1c",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/241.mat",
+      "filename": "241.mat",
+      "sha256": "cb64eed96d401837c25df63598b7d1a00868368e1ed503a8dcef1e5226ec9caa",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/246.mat",
+      "filename": "246.mat",
+      "sha256": "9e02c5e5785f51cc9a60bf31ccb14e6869ff7d452e4aedefa325aa8a6d9da4e9",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/247.mat",
+      "filename": "247.mat",
+      "sha256": "83ed7f952bd0e1c412ca490e1757a36c4f91ffdef75ce359daaeec4a5b0466fa",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/248.mat",
+      "filename": "248.mat",
+      "sha256": "d3418e8f9884493548bdddb5406f84a4fd0e73ec153b8f3dfd4633525685ff10",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/249.mat",
+      "filename": "249.mat",
+      "sha256": "2468c6faf7d93483ffba1f2a10b17820f024d5a34037256e7ee38dfde541e974",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/250.mat",
+      "filename": "250.mat",
+      "sha256": "0c4a4f6eab7745dac244a118aed50b7a2c57f95759aa91ed2f2428fb8b2c538d",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/251.mat",
+      "filename": "251.mat",
+      "sha256": "5d88b77ea2d24a5f9ee1c9cb52a85fcb8b925c81534f2c1021cde21c1b3bc53b",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/252.mat",
+      "filename": "252.mat",
+      "sha256": "5f41f6ad32cfab90259a82bf814434a88e55f548eeac9ceb8eeae25bf43c57b4",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/253.mat",
+      "filename": "253.mat",
+      "sha256": "9039c52a922d6fd8a15192d4615401b15e6752b85b47d3b5ec2168f13f878c99",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/258.mat",
+      "filename": "258.mat",
+      "sha256": "0b9c84acca45c3ee6ecbd697eb186a903293809625fda231a18da8c588e34383",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/259.mat",
+      "filename": "259.mat",
+      "sha256": "7d9f99e3a85d10d9c9548d09a2990f5dd35dd8a634d2f71ac1192a03ffadf1f2",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/260.mat",
+      "filename": "260.mat",
+      "sha256": "75b92225df9bdc8053809d9732fec4a5eac27e770bb78f9796998f8b7f6a15df",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/261.mat",
+      "filename": "261.mat",
+      "sha256": "d89e31d7ba9f08e183e9acdea10f814a89837e38e6762a7dde4d871a976437a1",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/262.mat",
+      "filename": "262.mat",
+      "sha256": "aacd79e77bc712768ed7062e6c893257e2f8daf95ef0da40a80532d657c5d461",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/263.mat",
+      "filename": "263.mat",
+      "sha256": "7f9b92bb538bbddadc0a000dec739dc814e329a5a5183f4dabe30bf13b3f57ad",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/264.mat",
+      "filename": "264.mat",
+      "sha256": "0a2c21b416386a7d7f7e69ca4b863172359eeca37276d092ffb2e72377b75a7c",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/265.mat",
+      "filename": "265.mat",
+      "sha256": "de8e9f58f73b75c0a4be6df43435ccc67fa7bce5e237eeed0d90ccedf283c479",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 48000
+    },
+    {
+      "path": "持续学习/signals/CWRU/270.mat",
+      "filename": "270.mat",
+      "sha256": "fd7c20f53af7ccaf7ab6b08b885fbe4bf27ce44d9739af2725dc94c8130af953",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/271.mat",
+      "filename": "271.mat",
+      "sha256": "2362b0f50519001004b6167b6344deae2c1387121c532366855ce0df51c1a872",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/272.mat",
+      "filename": "272.mat",
+      "sha256": "7b9b455d79d696d1fc5762ef058a6363cb153dabdf404100cb4247af767acbd1",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/273.mat",
+      "filename": "273.mat",
+      "sha256": "990bd16b90bf70650f102962331b066242792f285612d5081c2ba80053b2e637",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/274.mat",
+      "filename": "274.mat",
+      "sha256": "f39ea799aeffceb012dbfb7b58fbe52c80df4cdab64da9ad96eed03e5118e9a6",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/275.mat",
+      "filename": "275.mat",
+      "sha256": "6677df8434d4dc6f5130bdd4c07e25be562b5b93a49ff867a724f424fb11c577",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/276.mat",
+      "filename": "276.mat",
+      "sha256": "d1558eb6bd464e2a9e515bb4b2251814d53d61ab9c1f67ba25fbffe8dad47b5d",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/277.mat",
+      "filename": "277.mat",
+      "sha256": "6abdf2d5dc823f50d95814c488735ca2083def087233608e2f2cd718782985a6",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/278.mat",
+      "filename": "278.mat",
+      "sha256": "1ad584953158dcdf4eb1ceba71dee781e5596163aad37a2619b0649213f9e3dd",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/279.mat",
+      "filename": "279.mat",
+      "sha256": "6bfa8b958280248fbec06b0d543f532b3571e03550f6ac466de59cc215264595",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/280.mat",
+      "filename": "280.mat",
+      "sha256": "9ba0712567e9bc2a43ccb8d37e8f1c594cf671babcee7313150ae145a15c365d",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/281.mat",
+      "filename": "281.mat",
+      "sha256": "0f1a41d62797039139cf27c6f8b823fe87de44dfb4b2ef03fc6e0ef4d3734992",
+      "dataset": "CWRU",
+      "label": "inner_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/282.mat",
+      "filename": "282.mat",
+      "sha256": "e7447bf84ff363c0e49f651f76b502ab34b58653d53156faa852033cef8da947",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/283.mat",
+      "filename": "283.mat",
+      "sha256": "ec58fd361b56b645ce3811352ec4ae947fbdfc053cede581738129d02ea8928b",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/284.mat",
+      "filename": "284.mat",
+      "sha256": "f6179084903e78126b7728f267125f0d387f79eb69742145fc1047fdfc938d8b",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/285.mat",
+      "filename": "285.mat",
+      "sha256": "0536eee89c111af8c4ecbf8dd580bc63a35df480795d837d1e9a0d036c62ed4b",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/286.mat",
+      "filename": "286.mat",
+      "sha256": "ffef67be62c7f4395c3c0d69684ee7b7772d5c6f6c4f5f67b6791fa66d2489ea",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/287.mat",
+      "filename": "287.mat",
+      "sha256": "11838a991ec50b1f34f786ca8431e0ef1ff81df072a66e9740e6488da5be8627",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/288.mat",
+      "filename": "288.mat",
+      "sha256": "1c16e412208b2f7d43779ba6654fdc76781bd118071a27442338cae781a22bd5",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/289.mat",
+      "filename": "289.mat",
+      "sha256": "5fb1247048f7773b2bc023afed156f7708d6a03fe78f7aa33f0a202beef6b2de",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/290.mat",
+      "filename": "290.mat",
+      "sha256": "53146773c3f3b844a6aaaf57fbbe4a821c4e887bb9ad20af49c4bf904e4d9096",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/291.mat",
+      "filename": "291.mat",
+      "sha256": "1511ae3611d67c9cfa697ba2b204332ab52337a95e22eba9ebde172e3385d69d",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/292.mat",
+      "filename": "292.mat",
+      "sha256": "09d10a867b780b4d214453a31c6c85963b7a5c67eb51a70e382902f37b202123",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/293.mat",
+      "filename": "293.mat",
+      "sha256": "9133e6cdc952670aca0a1a5576c24b1075c7701c956f43083bc38a3505af0271",
+      "dataset": "CWRU",
+      "label": "ball",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/294.mat",
+      "filename": "294.mat",
+      "sha256": "6b774ffb83a046a6a4402221c2bc02c84c8e4494ea8457452e366ccc048c7d5e",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/295.mat",
+      "filename": "295.mat",
+      "sha256": "13f7052f2422f19858f4136aa645dcfefc28f474c6b7e54b6ffcc4abedee8e26",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/296.mat",
+      "filename": "296.mat",
+      "sha256": "00785405cb36ab8c96a63b43d77e5016477e276154f7bd0a5f74f13825030150",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/297.mat",
+      "filename": "297.mat",
+      "sha256": "858c409a74f0dcbd31af28f79175daf5e494fe194269909c18c579851aaf3c1d",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/298.mat",
+      "filename": "298.mat",
+      "sha256": "a954b389feafb8c60e3ba1d04226d0511a340aad8fce082ab920c564b2012423",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/299.mat",
+      "filename": "299.mat",
+      "sha256": "503fc5bd97d151ee053eb89562a4e2f2b24095b15c798600b66e17c87a48a29e",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/300.mat",
+      "filename": "300.mat",
+      "sha256": "0b4ac23bbd279760fe3b8873ea257eab562718b5de44c4c617d309fb792550a1",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/301.mat",
+      "filename": "301.mat",
+      "sha256": "c709cd9f9ddf4a074850bce3384b14fad7f210b188da32d23cc6e6ab68f7a616",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/302.mat",
+      "filename": "302.mat",
+      "sha256": "c82d3ac43ed7d4e5dc41d6e0498e43754f7326f1c80d983afbfec2a8dfc3299e",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/305.mat",
+      "filename": "305.mat",
+      "sha256": "1e31694e7b03e57f45bcd49dddbfb1a36b6e7237c32505c9333a3f2bb3ef10ed",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/306.mat",
+      "filename": "306.mat",
+      "sha256": "66ff410ca987b3561a121cb67d154a85057760bc6a72f30bafda8ee163712fd4",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/307.mat",
+      "filename": "307.mat",
+      "sha256": "8e5a47da86128668332fa6d17736515fcb1101c4e5a1e890cdb11e662a0573ca",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/309.mat",
+      "filename": "309.mat",
+      "sha256": "af7f88db380cc666a06d14c465f7e2bb9b6c5db53daf2fbcfc966654f01577ce",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/310.mat",
+      "filename": "310.mat",
+      "sha256": "09e94ad346b84bbeb4cd172d5d66aacd08857369b23547a540cd266f71a18c17",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/311.mat",
+      "filename": "311.mat",
+      "sha256": "8b5f2efba1c9d45cc88b9ced3bb02a2963ecbcc4ed15034f91e1295bf19db4fb",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/312.mat",
+      "filename": "312.mat",
+      "sha256": "e4f22d6012d316f62f9a46add474af6f956a8365a3eb2115904be0a9abc29f7f",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/313.mat",
+      "filename": "313.mat",
+      "sha256": "74adda10ce37f133a16d1caf62f2a2c17434a56c18db5af2612eaf127897bc1f",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/315.mat",
+      "filename": "315.mat",
+      "sha256": "e1f6acfe79b622a24bf2ed3d092b83342c9a280a0e443df480c7220a49fff392",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/316.mat",
+      "filename": "316.mat",
+      "sha256": "4b0730d494cdf33b8aea1ab2195be5fcd408f37c0fe12d0a2644c88bc59657ff",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/317.mat",
+      "filename": "317.mat",
+      "sha256": "ed46ca719883b337f75cffcf5d0024386f26c1591dd4163892b48f02d25b40e0",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/318.mat",
+      "filename": "318.mat",
+      "sha256": "307d56daeffb9e45a0aee649031e83b4165adb8a32cefabb925e540ca51aad8e",
+      "dataset": "CWRU",
+      "label": "outer_race",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/97.mat",
+      "filename": "97.mat",
+      "sha256": "16bf48babcf1c7ac224bc1a81cd9eafdb27e42d5cf559761907e067e8eeadf3c",
+      "dataset": "CWRU",
+      "label": "normal",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/CWRU/98.mat",
+      "filename": "98.mat",
+      "sha256": "37e6612c05e65c415dcfa2ab27a3fda648a5863160fa898b884a14743044e045",
+      "dataset": "CWRU",
+      "label": "normal",
+      "rate": 12000
+    },
+    {
+      "path": "持续学习/signals/JNU/ib1000_2.csv",
+      "filename": "ib1000_2.csv",
+      "sha256": "819c3ccba3356ce7f16b9caaccc1b87d049d45d994984f3f84af27badbc791a1",
+      "dataset": "JNU",
+      "label": "inner_race",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/ib600_2.csv",
+      "filename": "ib600_2.csv",
+      "sha256": "6d52fab3bb5f9275c879ac5431a452101fc053604c4269d029e134c8e1835d94",
+      "dataset": "JNU",
+      "label": "inner_race",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/ib800_2.csv",
+      "filename": "ib800_2.csv",
+      "sha256": "f6893fdbbc1849deacb2a192d78af4b75fa4d63847d9b223e5bce10122b743ef",
+      "dataset": "JNU",
+      "label": "inner_race",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/n1000_3_2.csv",
+      "filename": "n1000_3_2.csv",
+      "sha256": "4e6fd5f7b58e83ac319368315c1f930cb2113b48030a49eaea5c03c14cdf5ef0",
+      "dataset": "JNU",
+      "label": "normal",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/n600_3_2.csv",
+      "filename": "n600_3_2.csv",
+      "sha256": "7ab667e5ad4054f25469f032a0927b69569e7eeec9986054962cbdb2125a0617",
+      "dataset": "JNU",
+      "label": "normal",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/n800_3_2.csv",
+      "filename": "n800_3_2.csv",
+      "sha256": "be5ae5d4e8c0cc54d430de8ffa77ff2cd5914888da8935dac2612da6d4caf855",
+      "dataset": "JNU",
+      "label": "normal",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/ob1000_2.csv",
+      "filename": "ob1000_2.csv",
+      "sha256": "c57211993f4ab0636b357668032d1f6bd1b9cf43e50ba3a4b496c7dfef82022f",
+      "dataset": "JNU",
+      "label": "outer_race",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/ob600_2.csv",
+      "filename": "ob600_2.csv",
+      "sha256": "91bc1b69b440b72c73556ca9919b54d66c763cff37a8b91cfcf5287c9c27baa5",
+      "dataset": "JNU",
+      "label": "outer_race",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/ob800_2.csv",
+      "filename": "ob800_2.csv",
+      "sha256": "4209a1b773ccae4b368b53503a148e355963127483de542c29002e77d6f93f06",
+      "dataset": "JNU",
+      "label": "outer_race",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/tb1000_2.csv",
+      "filename": "tb1000_2.csv",
+      "sha256": "36d6b9a301e7f6891d052199bea77371793405d9b402caa897e8cc928ddaec73",
+      "dataset": "JNU",
+      "label": "ball",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/tb600_2.csv",
+      "filename": "tb600_2.csv",
+      "sha256": "39f615667a8c806390122239e688aa54a70d0c22639692e70ae68855c923f126",
+      "dataset": "JNU",
+      "label": "ball",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/JNU/tb800_2.csv",
+      "filename": "tb800_2.csv",
+      "sha256": "c0e40040138ac8e51373392da272a207050b86d109c91d0a812b0df02c57ed60",
+      "dataset": "JNU",
+      "label": "ball",
+      "rate": 50000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1000_1.mat",
+      "filename": "B_1000_1.mat",
+      "sha256": "e05224ccf783494c3fe63514001ec96d6b59bb322bc8a5ea97550ea7d8672bba",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1000_2.mat",
+      "filename": "B_1000_2.mat",
+      "sha256": "8ff4cb5e4249c7c3b3f401cd8c7d9b4322d17cb7e9633de951ed01a22196d7da",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1000_3.mat",
+      "filename": "B_1000_3.mat",
+      "sha256": "62aa8f53ad9b62e5ea74b6428e16c6575667a3742693fe5329b82f3d3546c2ee",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1000_4.mat",
+      "filename": "B_1000_4.mat",
+      "sha256": "4c4a4681f589914bbaa1425c420334985aef9746016da32b9fe98a3de4bc0bf1",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1000_5.mat",
+      "filename": "B_1000_5.mat",
+      "sha256": "18829b8b6b8c01fd3c8fd9657bfded1b73284648cfb010ea3127d1cd57a5e415",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1200_1.mat",
+      "filename": "B_1200_1.mat",
+      "sha256": "5ec02ef15e4346fc98021e2f75d3f840527fb7e6b13e03093d3158b1cb7c6535",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1200_2.mat",
+      "filename": "B_1200_2.mat",
+      "sha256": "20f6bff4a70bc7aeaf2bedc29765c552ac779934c1fe7fa9f8a03b298b4f2d56",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1200_3.mat",
+      "filename": "B_1200_3.mat",
+      "sha256": "a73f24a8391ce8c9e2079ed37727c6cacc52712f64e92412a69476fb7e5d3b15",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1200_4.mat",
+      "filename": "B_1200_4.mat",
+      "sha256": "a41981add9101ca096ff5260a5a8e3f78bb1b437f21a311e5c295ba2ef56cb17",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1200_5.mat",
+      "filename": "B_1200_5.mat",
+      "sha256": "e068b08edd63931a18f2d12901fefd7066ffacdc8a4818e9892ca2e19c77f86d",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1400_1.mat",
+      "filename": "B_1400_1.mat",
+      "sha256": "eebbb612156d665cfcc939953c1bb7ed2d5f7045a96ea4211ee4e5cf326ac867",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1400_2.mat",
+      "filename": "B_1400_2.mat",
+      "sha256": "336a12363832e312bc29d58778f481be65db368f48f899c3509f0f0054a5d993",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1400_3.mat",
+      "filename": "B_1400_3.mat",
+      "sha256": "8be7c72b68cfba71051ba0cbb578a7c4d0eb7b4ac704e883f04a7c35101ad877",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1400_4.mat",
+      "filename": "B_1400_4.mat",
+      "sha256": "db87b412cbf60061eac2ecab86328eb403236cb9ea88fae9e242fb66fdad7314",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_1400_5.mat",
+      "filename": "B_1400_5.mat",
+      "sha256": "8a5c3002316aeee4eb5044a2cb7b618bc0ef4b25d22d5b4155145e1b568c0890",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_800_1.mat",
+      "filename": "B_800_1.mat",
+      "sha256": "191bd9c8af058beb0612ce7a1025aa2b520e782471f1437f31bcb522af97bb45",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_800_2.mat",
+      "filename": "B_800_2.mat",
+      "sha256": "697d671b73ea0961b07a023db3c78265dd1bdf65c956eac6abed353fcad47911",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_800_3.mat",
+      "filename": "B_800_3.mat",
+      "sha256": "1754ddd477118b165f0e3ec7894e4420c3e1b651c3d4bee247d73972440469b0",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_800_4.mat",
+      "filename": "B_800_4.mat",
+      "sha256": "2f357bfeec505c9cfbe0bf8acc33ccaf6d3dbce4108f2fd21fd761f1d9baaf18",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/B_800_5.mat",
+      "filename": "B_800_5.mat",
+      "sha256": "823bfbe4fc0d0a4a9f8e6ae8b0f0b0490ab27d593e961f3fc0c7551e2264527b",
+      "dataset": "UESTC",
+      "label": "ball",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1000_1.mat",
+      "filename": "I_1000_1.mat",
+      "sha256": "ec053b2de01834367fe43c83d1be9b3a1d6c846fd50941e1131aa3676d63e043",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1000_2.mat",
+      "filename": "I_1000_2.mat",
+      "sha256": "f4565158f81597824ab665fa44494a416e8f4af3e15147ad58af9c70ea5bb065",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1000_3.mat",
+      "filename": "I_1000_3.mat",
+      "sha256": "83f25632541ac070fe348895db694be5ad6d5e3b6b1658e51cfac2f1af617c9f",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1000_4.mat",
+      "filename": "I_1000_4.mat",
+      "sha256": "6d084643711262f2eeb1c7f303dfb2b496acad7665801d91bcf5fe08e1fe943c",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1000_5.mat",
+      "filename": "I_1000_5.mat",
+      "sha256": "6a39c5b06dd83bf091adeb0652616381c66e0354bd01b0750b1b529c74d22276",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1200_1.mat",
+      "filename": "I_1200_1.mat",
+      "sha256": "cafc531a6a944adaed8c097ebf7369ca103109713f27b34368b275e30edbaf19",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1200_2.mat",
+      "filename": "I_1200_2.mat",
+      "sha256": "f057e5ca1e76f36dae3b5999ae2fa2393576acc7f5bc01fa8d4934762c3db040",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1200_3.mat",
+      "filename": "I_1200_3.mat",
+      "sha256": "7e3dae9ae636d28f078a172902be9cf24eba87c8fdccfc9b3e8fb0c982da284c",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1200_4.mat",
+      "filename": "I_1200_4.mat",
+      "sha256": "10db32af29bfea3c78652b90171ee80f38c34faf06dcff691bbaa7a6a9b0fa43",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1200_5.mat",
+      "filename": "I_1200_5.mat",
+      "sha256": "8d4d5cad8b44e54cd9db920bc91124f08504c567d1e76191108f9890ff1c2b45",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1400_1.mat",
+      "filename": "I_1400_1.mat",
+      "sha256": "787d04c5c976ad00f17a9c2c21f0f8f62ac9bcf7c84d9b0ffed6f2db21ba5b90",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1400_2.mat",
+      "filename": "I_1400_2.mat",
+      "sha256": "41104019d577bf8e91a10725ebdd7f1dc28fece011576bd0e3c92ebd75bc9be3",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1400_3.mat",
+      "filename": "I_1400_3.mat",
+      "sha256": "8dcc3f6d53aea99c175807862e6b96f00e7cf806c366b68f8ff1fbe8c68b4e77",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1400_4.mat",
+      "filename": "I_1400_4.mat",
+      "sha256": "3185d97d6cb3f3aad01a454a46f2a32f22360a54279838000b48b5f8986519ae",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_1400_5.mat",
+      "filename": "I_1400_5.mat",
+      "sha256": "55a31c70ee7123973845a16fcca5a89d347173682b788688c609bc4802e29db4",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_800_1.mat",
+      "filename": "I_800_1.mat",
+      "sha256": "2401c0e6546e1286ba918a8df4ea1e9fb30e15b3ca2f068f287e5d4023a80dd5",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_800_2.mat",
+      "filename": "I_800_2.mat",
+      "sha256": "454805c82430db26fbd1b2225d19d53a464cb9b205eecaf6e2deec00bdcf2b1a",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_800_3.mat",
+      "filename": "I_800_3.mat",
+      "sha256": "fcc7bdd4a97850f24f99827a58edbf813b204b1f612dff1f9e6881133947bd10",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_800_4.mat",
+      "filename": "I_800_4.mat",
+      "sha256": "19332cc34c475734acbb01b9a3f7d06f157310669db95b0e81d966cdda0a37c6",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/I_800_5.mat",
+      "filename": "I_800_5.mat",
+      "sha256": "4b248a30cfb4f7e89d7748acc6d676a0458023cd9b909a8bd00ad97c934697f1",
+      "dataset": "UESTC",
+      "label": "inner_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1000_1.mat",
+      "filename": "N_1000_1.mat",
+      "sha256": "e791529b67582a29e421d37ba576c607efd398841a2dbe088f21adcb53b6c437",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1000_2.mat",
+      "filename": "N_1000_2.mat",
+      "sha256": "fec64ee40960041f5271238623b1b5ce338c3ce3b00648225ab634dac7bb8f8f",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1000_3.mat",
+      "filename": "N_1000_3.mat",
+      "sha256": "ed1cc13fa1d8f761bc12fbd19123987faec61282eb2dae533dbf27b6f20a5890",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1000_4.mat",
+      "filename": "N_1000_4.mat",
+      "sha256": "54b4e7fc7925581d1a648bb13fbe1d806aa38cb2659f935be22bcbb08745d8ef",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1000_5.mat",
+      "filename": "N_1000_5.mat",
+      "sha256": "76b7b44fd50c9acb0f105aa227d33a6b22b38bbe15d4d8b859b2e00f37e38c39",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1200_1.mat",
+      "filename": "N_1200_1.mat",
+      "sha256": "5a3cfc32c62b105d2c95608471d2e4c9ffd758dcbc140c3d7127ef7773a76c95",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1200_2.mat",
+      "filename": "N_1200_2.mat",
+      "sha256": "fc710afee6fd2b130f3bdf046cec12af682eb3187308acbaca2652589c17264b",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1200_3.mat",
+      "filename": "N_1200_3.mat",
+      "sha256": "243cacc08087d4e5976cf544afce8f41ff774941e66cc2d07637b3e577f6df1b",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1200_4.mat",
+      "filename": "N_1200_4.mat",
+      "sha256": "86ae849c45f53cce686ad2134c31377935bccf1fd9b26b2775ed73b32ec886d7",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1200_5.mat",
+      "filename": "N_1200_5.mat",
+      "sha256": "f6d2fd685a63ab219500bdeb3ecc4a79d6ee02c883eeb5ae5038d6a35d20f848",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1400_1.mat",
+      "filename": "N_1400_1.mat",
+      "sha256": "93de079c543b744440ca27f77398b8c8d6791b7e104fcd08c3950d67788bd09e",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1400_2.mat",
+      "filename": "N_1400_2.mat",
+      "sha256": "55b5e9fb8d006d159c8a42a6d6dab8276556b882b98cbab36cc90d7d5855da8e",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1400_3.mat",
+      "filename": "N_1400_3.mat",
+      "sha256": "49286eea929bf3a83d6975a42f6113bf2b5b87571deb50cd920565995113784f",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1400_4.mat",
+      "filename": "N_1400_4.mat",
+      "sha256": "fd2605a45c530ca1a64e55a7546d6e0bf8024b5481fc155f052d0da8989f7d8c",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_1400_5.mat",
+      "filename": "N_1400_5.mat",
+      "sha256": "ce90c5043cf7bef3d6d374b6abac4743e4f5b9a90aad68af3d7e706b5692eb20",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_800_1.mat",
+      "filename": "N_800_1.mat",
+      "sha256": "26f14f33a0d1af4dccbb10e6e3f2c47269d50668b48e23c487dcf7d7783ce5c9",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_800_2.mat",
+      "filename": "N_800_2.mat",
+      "sha256": "a25584ce792c5d9395dc9d63df43d56a788be69433419b46f67d6717a8df10c7",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_800_3.mat",
+      "filename": "N_800_3.mat",
+      "sha256": "445dc08c98c363339965c44927bf565037b2b5384917aad761a26c23e5525fd2",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_800_4.mat",
+      "filename": "N_800_4.mat",
+      "sha256": "837e152cc5795d949eb0b7bf840ba56fab0b03ea7ee5e1a67fe1c887b908752a",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/N_800_5.mat",
+      "filename": "N_800_5.mat",
+      "sha256": "71bf3ae04ce05ccceafe6c04384c1d49951fd5dcf110fa670531c274608d40e3",
+      "dataset": "UESTC",
+      "label": "normal",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1000_1.mat",
+      "filename": "O_1000_1.mat",
+      "sha256": "67304995d0a2857e8763d61222cb3d362a0ef9783e719a03bec09f98bbfd2d8a",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1000_2.mat",
+      "filename": "O_1000_2.mat",
+      "sha256": "4abf0fdec615d09fa7cfe70fafe9f01f79e53fbeda4d002551abaf5ec67bf274",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1000_3.mat",
+      "filename": "O_1000_3.mat",
+      "sha256": "782382ae3109953493a4d4aebbda9774daafe191b5dd33c3112e5e9fd9198683",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1000_4.mat",
+      "filename": "O_1000_4.mat",
+      "sha256": "381a685220b54a15ed22e080bccb8b75e00a136ec5389fe602aeb8339444e20f",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1000_5.mat",
+      "filename": "O_1000_5.mat",
+      "sha256": "267e527132460425006b6c31425b413b1bb4907a90ced145687f9e7c89cd9d60",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1200_1.mat",
+      "filename": "O_1200_1.mat",
+      "sha256": "c150a199a271505b772ea0a08e2db07b9994fa1f0df6830f07d713c9acfa7055",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1200_2.mat",
+      "filename": "O_1200_2.mat",
+      "sha256": "5d86618ff353132f7b62b577d0a0eef262b813a5902d7480f8fa564ef9d0f606",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1200_3.mat",
+      "filename": "O_1200_3.mat",
+      "sha256": "52252c9db495a9a341e225d52296afde7d5ce8e925f773c29769d273ba59e1cb",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1200_4.mat",
+      "filename": "O_1200_4.mat",
+      "sha256": "0d11a3833dc182fced4fd91c52e68d0a85331a157f49940bfd408cac106f511a",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1200_5.mat",
+      "filename": "O_1200_5.mat",
+      "sha256": "f1512bfce705e30f84c4d83d28f8602a200081c140ca7ed25bea26dc57f5dd7d",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1400_1.mat",
+      "filename": "O_1400_1.mat",
+      "sha256": "55f4d634557ae200b059efa30656c9033986365ab9a22a540817957ae607a284",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1400_2.mat",
+      "filename": "O_1400_2.mat",
+      "sha256": "dee23ba8c1c6f77ab9804fced3d30eb7b86602699d5bda64c676d423b4d68bfb",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1400_3.mat",
+      "filename": "O_1400_3.mat",
+      "sha256": "62bfafc6c7116be33425b4ef5dd89b09923a40dfa2a37d3cdba646d5b550ff00",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1400_4.mat",
+      "filename": "O_1400_4.mat",
+      "sha256": "80460e1ce71d5a59199d65fb954f9a054d0eefd37a0c704f7a9304533b406414",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_1400_5.mat",
+      "filename": "O_1400_5.mat",
+      "sha256": "7296cd8b3423a20df47874686a5de69a08ebae68453cceb7fdea2efbd7aafd9d",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_800_1.mat",
+      "filename": "O_800_1.mat",
+      "sha256": "e90b9db6726929d6a19907d48326d5c65d2049aa4e3018b1e8b7337fb360cff3",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_800_2.mat",
+      "filename": "O_800_2.mat",
+      "sha256": "038b6f5f8d3501727c6d792e36bd79e9fd1d2c21f5868ba19aedfbd6637ec8b9",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_800_3.mat",
+      "filename": "O_800_3.mat",
+      "sha256": "4eb09dae8cd74b7ec383c3517b703233d0dbb260a9c0d916f2777a9da138e5b6",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_800_4.mat",
+      "filename": "O_800_4.mat",
+      "sha256": "857dc08d4c084aaef0ac70e35cea3dcffed77b86edb92bddc0683fddcb372be3",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "持续学习/signals/UESTC/O_800_5.mat",
+      "filename": "O_800_5.mat",
+      "sha256": "432f897160ea2857f3b9bd2da7a8bb2316b4d94f114622e3ce5578f8cb51c12b",
+      "dataset": "UESTC",
+      "label": "outer_race",
+      "rate": 20000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-A-1.mat",
+      "filename": "H-A-1.mat",
+      "sha256": "a113089dac7969eaf3e2adc563aa724a523f5d7ef4b3dd957bdf111ac1d84257",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-A-2.mat",
+      "filename": "H-A-2.mat",
+      "sha256": "fe103e4777f0a8bc964d05079180de56c3ba0fdbaf492879deee9d5b7e547372",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-A-3.mat",
+      "filename": "H-A-3.mat",
+      "sha256": "9f8b6a3f4b80ef479f8a522d4d04f150174de777b27e8bc5cc35c3f61c8dc187",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-B-1.mat",
+      "filename": "H-B-1.mat",
+      "sha256": "c32bdb51290ccde19adca328b2c17944acabdcf4ee977ff7358892502795d1ab",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-B-2.mat",
+      "filename": "H-B-2.mat",
+      "sha256": "993fed480dc7f5b9f24da8670f94a0bf15804e292de61e6590adb5773bf0b1a6",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-B-3.mat",
+      "filename": "H-B-3.mat",
+      "sha256": "7c4fa4a9babe8eba73b6cfe9f6c1005a2b2ddd54f53f63e4817f959e94c06db4",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-C-1.mat",
+      "filename": "H-C-1.mat",
+      "sha256": "1467325c6d257bdbc1680370d73795ddaa23602f5065b24f79a8e293071fc038",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-C-2.mat",
+      "filename": "H-C-2.mat",
+      "sha256": "af9257068f271d10b57b3edaa866997abeadc0e6f7a093ba051d66171832b010",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-C-3.mat",
+      "filename": "H-C-3.mat",
+      "sha256": "7c9563fb685fbaeb4f0f7564f2a2854ba28c33e0ce8e6901a4ad05e4ea6d6b40",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-D-1.mat",
+      "filename": "H-D-1.mat",
+      "sha256": "668b7a9d5790e3c2585dd7b4dbaf8377e57338299787c44518a21df7070086c5",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-D-2.mat",
+      "filename": "H-D-2.mat",
+      "sha256": "2c177cc27e773ef854e5638673249a150861ef2bd7a693e0cee8b5c7844815a8",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/1 Data collected from a healthy bearing/H-D-3.mat",
+      "filename": "H-D-3.mat",
+      "sha256": "dcce9be19f89f56dc2dda6928e982c6617a6c9d5b6262c7714c0a1fb9e568e86",
+      "dataset": "Ottawa",
+      "label": "normal",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-A-1.mat",
+      "filename": "I-A-1.mat",
+      "sha256": "496a14c3caf62d28169ff2567e9aaf5c7913c03c648ad73651b410cd09316ea7",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-A-2.mat",
+      "filename": "I-A-2.mat",
+      "sha256": "38ab920d5c92fd085949b877b9d1aac2251bf0ddc247ce1afac7df6b62df1c44",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-A-3.mat",
+      "filename": "I-A-3.mat",
+      "sha256": "22ffb437f4d491df11abad868c998385f8c86a4ed5ad82c3e8755675d20b0a74",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-B-1.mat",
+      "filename": "I-B-1.mat",
+      "sha256": "b6d2d338c839e48ca2c16d8f16885bc7508ce7b5e5c90ead9738c4357c19cab8",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-B-2.mat",
+      "filename": "I-B-2.mat",
+      "sha256": "92f4e49aeef4cb2d093583d2e2632fc08f62f4ddc1e97a4b955a45611262d781",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-B-3.mat",
+      "filename": "I-B-3.mat",
+      "sha256": "a252adc89b65cb51febf055d14945e740b9790ba345db4c58c317804b5582f60",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-C-1.mat",
+      "filename": "I-C-1.mat",
+      "sha256": "c053ce37a9378e891c9d8818e3e1220dc38c778275a87fd72379b7c6720d82d1",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-C-2.mat",
+      "filename": "I-C-2.mat",
+      "sha256": "fb584ba8cdd3edcdec142117f773a38a0bb4aac67a8d58e578ec063b6de96892",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-C-3.mat",
+      "filename": "I-C-3.mat",
+      "sha256": "0d28d3d928eb14bb6fd3734791c080079d91ca3f5fb88a8e8befa95f19103538",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-D-1.mat",
+      "filename": "I-D-1.mat",
+      "sha256": "fd7eeec30039496bb59ecf37f1bd1738baa0f8154530e152c1efe8a64a7ff86c",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-D-2.mat",
+      "filename": "I-D-2.mat",
+      "sha256": "7c4df92ab3c1012589395016ad315f770f4886ba719962a9f1b08963dc057b78",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/2 Data collected from a bearing with inner race fault/I-D-3.mat",
+      "filename": "I-D-3.mat",
+      "sha256": "2fc484d86ed53745207dd541e160a1d0d433adff511f3e7f49a53af79d09e6fb",
+      "dataset": "Ottawa",
+      "label": "inner_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-A-1.mat",
+      "filename": "O-A-1.mat",
+      "sha256": "f07716f39f8fb93ea73465e40dc415b0252eefcf5797591b079139ce66ff1040",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-A-2.mat",
+      "filename": "O-A-2.mat",
+      "sha256": "b44dd1494f344841799d9988fbae7e59c3eb263c64547f48643552edac8aec84",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-A-3.mat",
+      "filename": "O-A-3.mat",
+      "sha256": "e569af9fe9c7acfa9ba072841b365ca33e8db4b7eb875ba07fa5a8b3c4aa1f6c",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-B-1.mat",
+      "filename": "O-B-1.mat",
+      "sha256": "8bd90233c8c4ae24c45d29394ca432eeca609dc9cb8c4935ea0a07b229e1fab9",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-B-2.mat",
+      "filename": "O-B-2.mat",
+      "sha256": "017a8546aef8658ebfd29902eb53c7c4f6f4f1b99e5b4c624dfc525f4584fb32",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-B-3.mat",
+      "filename": "O-B-3.mat",
+      "sha256": "500492f1724631661eaafc199993276cb8f6c43d5cd233ae1291bbd824857a20",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-C-1.mat",
+      "filename": "O-C-1.mat",
+      "sha256": "5974da12daaf36de2706d4b770b7e5e22fd3a4100c106895a0bb1b85f327a5e4",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-C-2.mat",
+      "filename": "O-C-2.mat",
+      "sha256": "1417f07c7b71378d668aac3055f042b4ce64e375a4ca8b8dcd532e5641f2b80a",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-C-3.mat",
+      "filename": "O-C-3.mat",
+      "sha256": "1767194ad9c39e9832ddcc02457e2869500e47444fb4687735937ca6ee0266a0",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-D-1.mat",
+      "filename": "O-D-1.mat",
+      "sha256": "e20e4bfccf548d9f22e65443fb27b9695233d7328d28cbaa02d236b86f1a4fc1",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-D-2.mat",
+      "filename": "O-D-2.mat",
+      "sha256": "2fdf58eb7e11734eb69b9e2c62518ccb57908c3fe0a558dfb4d3ce8028399858",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/3 Data collected from a bearing with outer race fault/O-D-3.mat",
+      "filename": "O-D-3.mat",
+      "sha256": "3946be312a5420186a40452eba16e447b7bbfe041a017c303c2239d47a5862cf",
+      "dataset": "Ottawa",
+      "label": "outer_race",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-A-1.mat",
+      "filename": "B-A-1.mat",
+      "sha256": "2d6ed6f02289faaadb4a4a7f52ac4167245673f1a9156c9bcdc7040c28bda42b",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-A-2.mat",
+      "filename": "B-A-2.mat",
+      "sha256": "7d33d188aee76f8cdc5a67ec1ee5654616e4a89d5ef0be82b0c6708ada06189a",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-A-3.mat",
+      "filename": "B-A-3.mat",
+      "sha256": "38438ab22af5a6ffcccfe8c1b77329155b68f14a93f8be5ef1e719bf2541df44",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-B-1.mat",
+      "filename": "B-B-1.mat",
+      "sha256": "a32dd2e7fc513dc14214667a54c8faa381de65625cdff7fc8bcf82a480c244aa",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-B-2.mat",
+      "filename": "B-B-2.mat",
+      "sha256": "ed5b0231d96c89b5ccc845e39f4d40ea174d130b16516196f573c5cebf0a4dbb",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-B-3.mat",
+      "filename": "B-B-3.mat",
+      "sha256": "6b1b0a7aaa8f6997e1d43a52633bbf777501c16a806b2ced635398eebfcf5a63",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-C-1.mat",
+      "filename": "B-C-1.mat",
+      "sha256": "0880e80ec993faa2a6c1ea7597c67eed35ee481443e8b3921d9e7fd81aa8bb22",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-C-2.mat",
+      "filename": "B-C-2.mat",
+      "sha256": "6cb0bc5bd708272f8565df9961582a3821b616c49013a0e32d674e7d3936d85a",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-C-3.mat",
+      "filename": "B-C-3.mat",
+      "sha256": "1a7656b7977ca63a9fc140a8f3cb86d489bbf5c08b1f9ddf1ae4e799ea067a7e",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-D-1.mat",
+      "filename": "B-D-1.mat",
+      "sha256": "929a4b8acd8cc15c57f749ebdbca8d32fdf9058d85ffdf58d2ded52212063171",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-D-2.mat",
+      "filename": "B-D-2.mat",
+      "sha256": "7e4c3b7eb2c14de860685810d3b514fe54937f4f50f25b3fce53a98512300061",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/4 Data collected from a bearing with ball fault/B-D-3.mat",
+      "filename": "B-D-3.mat",
+      "sha256": "2e4294a537de9f1279233ac8ec7bc3f22ca67bc25aff98cf2d506e90cddd1891",
+      "dataset": "Ottawa",
+      "label": "ball",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-A-1.mat",
+      "filename": "C-A-1.mat",
+      "sha256": "146525ae4ab79120278184663c93a8dc259e30de20a456e4783cd6187099d9e1",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-A-2.mat",
+      "filename": "C-A-2.mat",
+      "sha256": "28ee571643faff6c9ea9bd9047401a54478f0fc483ed09bc390aadf12f78644d",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-A-3.mat",
+      "filename": "C-A-3.mat",
+      "sha256": "9a3de68901a45c5fbeb6e209f3569d19d9f3d4302bc277475c88d1ca8a104227",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-B-1.mat",
+      "filename": "C-B-1.mat",
+      "sha256": "7ec911e4838ef636d66a1cca5a95e29dd957c68689cda49438e68492624a5a57",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-B-2.mat",
+      "filename": "C-B-2.mat",
+      "sha256": "0565a6bab7d7b9d8289acde79d879808dd7efa1f9ba3d058f8b5bd0307d0980a",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-B-3.mat",
+      "filename": "C-B-3.mat",
+      "sha256": "36791f7e0733c5b5e4c69b8936cd5b41c5b39041d715cc6e568c8f203566db23",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-C-1.mat",
+      "filename": "C-C-1.mat",
+      "sha256": "db470192db1bd260530adff672caee691058e3d5538e6ba2b3b48404203b2985",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-C-2.mat",
+      "filename": "C-C-2.mat",
+      "sha256": "922adaa6e070e053b09273dcb3369cacb2754d849aa4d2a058f1acf6ce13dff6",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-C-3.mat",
+      "filename": "C-C-3.mat",
+      "sha256": "1006e4f1bdd18be00ca66602146aa124bf18fa8587b0621993a0150054bc276a",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-D-1.mat",
+      "filename": "C-D-1.mat",
+      "sha256": "86dedf18476cace5ae913d92201fa88a40feb6ac747625f3c0f559979e057dc8",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-D-2.mat",
+      "filename": "C-D-2.mat",
+      "sha256": "d7701c35f51dbd3c9be18e31a61a7d510014ca873ffe8d4b194e23d85c3975d6",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "数据集/ottawa/raw/extracted/5 Data collected from a bearing with a combination of faults/C-D-3.mat",
+      "filename": "C-D-3.mat",
+      "sha256": "37bb3a2c0d444f70f5df82d57f37e71b91159b6a45c74b8f992fa6e268dc6026",
+      "dataset": "Ottawa",
+      "label": "combined",
+      "rate": 200000
+    },
+    {
+      "path": "持续学习/signals/SEU/ball_20_0.csv",
+      "filename": "ball_20_0.csv",
+      "sha256": "9f76bcf11ef2817405eb47de020044adaf5e7f35f0496e6a42f7fb4784a0f0ee",
+      "dataset": "SEU",
+      "label": "ball",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/ball_30_2.csv",
+      "filename": "ball_30_2.csv",
+      "sha256": "6845b3b866420a11a9616c99abbcfe8e7b3d1a231698580c8c7cb65a102b06f9",
+      "dataset": "SEU",
+      "label": "ball",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/comb_20_0.csv",
+      "filename": "comb_20_0.csv",
+      "sha256": "ce78c42a51d302e7c856153807efcd0d9f5c0f975726c466eb97c8199276afb4",
+      "dataset": "SEU",
+      "label": "combined",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/comb_30_2.csv",
+      "filename": "comb_30_2.csv",
+      "sha256": "83b7f9616a1d7c17b63f6846d717d7e31a858788c52a37392fca410fc952fb4f",
+      "dataset": "SEU",
+      "label": "combined",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/health_20_0.csv",
+      "filename": "health_20_0.csv",
+      "sha256": "12b9e98ecd8b29e23c8c931710f7031620382796e37022e6b7a147b6c502dc8a",
+      "dataset": "SEU",
+      "label": "normal",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/health_30_2.csv",
+      "filename": "health_30_2.csv",
+      "sha256": "23404ca73e7b848c8d7afdbcb349ac4b8d04bea59c93fd48da5525ff5204584e",
+      "dataset": "SEU",
+      "label": "normal",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/inner_20_0.csv",
+      "filename": "inner_20_0.csv",
+      "sha256": "eace9f1e15bb0a8e02ad06eb2e12c9f660dcd806824430b8a9137f1d583c0a3a",
+      "dataset": "SEU",
+      "label": "inner_race",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/inner_30_2.csv",
+      "filename": "inner_30_2.csv",
+      "sha256": "fd2402b8e63cfeb446b8ee15915849fffde522cfa70adb4a2fa044dd04738560",
+      "dataset": "SEU",
+      "label": "inner_race",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/outer_20_0.csv",
+      "filename": "outer_20_0.csv",
+      "sha256": "340103613c44a6572933e8396f8369472a007f55bce0622fe3b1b64f88c775b6",
+      "dataset": "SEU",
+      "label": "outer_race",
+      "rate": 5120
+    },
+    {
+      "path": "持续学习/signals/SEU/outer_30_2.csv",
+      "filename": "outer_30_2.csv",
+      "sha256": "bd742b6c2e6656b89ca1334a2d929026b22de6d5a2e06e2ae9a976c3299c91f5",
+      "dataset": "SEU",
+      "label": "outer_race",
+      "rate": 5120
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "order": "FDCBA",
+  "device": "cuda",
+  "model": "WDCNN",
+  "batch_size": 64,
+  "lr": 0.001,
+  "epochs": 1,
+  "optimizer": "Adam",
+  "capacity": 256,
+  "groups": [
+    "condition_holdout",
+    "shared_topic"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+  "torch": "2.5.1",
+  "numpy": "2.0.1",
+  "scipy": "1.13.1",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda": "11.8",
+  "methods": [
+    "r0",
+    "r64",
+    "down16",
+    "equal"
+  ],
+  "criterion": "mean of final and diagonal macro F1, equal protocols and seeds",
+  "code": "742cd4dd2fc3fa6a0d1c157611a503d178754a573c7ab7d6a7d83af2b343776b",
+  "distance": "8293b53c88c94322cc7ee8b624550c73ba6643c55c9e89003871f5aa333a8efa",
+  "date": "2026-12-13T11:47:48.242558",
+  "code_reverse": "af9fbd9b0ae5bc69404b3a48646e411a4192baf864d1470ed7e0f9e14b7112fe"
+}

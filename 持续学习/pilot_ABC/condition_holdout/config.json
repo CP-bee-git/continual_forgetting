@@ -1,0 +1,44 @@
+{
+  "order": "ABC",
+  "cache": "持续学习/signals",
+  "output": "持续学习\\pilot_ABC",
+  "protocols": [
+    "condition_holdout"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "methods": [
+    "seq",
+    "random",
+    "balanced"
+  ],
+  "capacity": 256,
+  "replay": 16,
+  "device": "cpu",
+  "threads": 4,
+  "save_models": false,
+  "tasks": [
+    "A_CWRU",
+    "B_JNU",
+    "C_UESTC"
+  ],
+  "classes": [
+    "normal",
+    "inner_race",
+    "outer_race",
+    "ball",
+    "combined"
+  ],
+  "python": "3.9.25 (main, Nov  3 2025, 22:44:01) [MSC v.1929 64 bit (AMD64)]",
+  "torch": "2.5.1",
+  "numpy": "2.0.1",
+  "scipy": "1.13.1",
+  "manifest_sha256": "5b59e944b733e6f3b7ba306014894f95e62fc0cc805eadc042d5afd6e0fdc0e3",
+  "batch": 64,
+  "lr": 0.001,
+  "epochs": 1,
+  "status": "completed"
+}

@@ -1,0 +1,10 @@
+{
+  "posthoc": true,
+  "time": "2026-12-13T11:55:17.233452",
+  "code": "d8235660f09d25c90e5d482120b5172a2b808a4225f31509b2d966e7b9ede0ef",
+  "rule": "up16 weights scaled to the exact down16 total, cumulative rounding",
+  "orders": [
+    "ABCDF",
+    "FDCBA"
+  ]
+}

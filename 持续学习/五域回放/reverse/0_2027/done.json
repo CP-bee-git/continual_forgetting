@@ -1,0 +1,9 @@
+{
+  "order": "FDCBA",
+  "methods": [
+    "r0",
+    "r64",
+    "down16",
+    "equal"
+  ]
+}
