@@ -1,0 +1,9 @@
+{
+  "steps": 42741,
+  "checkpoints": 264,
+  "stage_rows": 300,
+  "evaluations": 3000,
+  "first_entry_groups": 210,
+  "matched_matrices": 24,
+  "baseline_matrices": 24
+}

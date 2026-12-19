@@ -1,0 +1,19 @@
+torch\cuda\__init__.py:235: UserWarning:
+NVIDIA GeForce RTX 5060 Laptop GPU with CUDA capability sm_120 is not compatible with the current PyTorch installation.
+The current PyTorch install supports CUDA capabilities sm_50 sm_60 sm_61 sm_70 sm_75 sm_80 sm_86 sm_90 sm_37 compute_37.
+If you want to use the NVIDIA GeForce RTX 5060 Laptop GPU GPU with PyTorch, please check the instructions at https://pytorch.org/get-started/locally/
+
+  warnings.warn(
+2026-12-19T10:09:24 ABCDF 0 2026
+2026-12-19T10:09:37 ABCDF 1 2026
+2026-12-19T10:09:49 ABCDF 0 2027
+2026-12-19T10:10:01 ABCDF 1 2027
+2026-12-19T10:10:13 ABCDF 0 2028
+2026-12-19T10:10:26 ABCDF 1 2028
+2026-12-19T10:10:38 FDCBA 0 2026
+2026-12-19T10:10:50 FDCBA 1 2026
+2026-12-19T10:11:03 FDCBA 0 2027
+2026-12-19T10:11:17 FDCBA 1 2027
+2026-12-19T10:11:30 FDCBA 0 2028
+2026-12-19T10:11:44 FDCBA 1 2028
+DONE

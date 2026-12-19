@@ -1,0 +1,30 @@
+{
+  "methods": [
+    "random100",
+    "random025",
+    "herd100",
+    "herd025"
+  ],
+  "orders": [
+    "ABCDF",
+    "FDCBA"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "protocols": [
+    "condition_holdout",
+    "shared_topic"
+  ],
+  "selection": "ABCDF validation, mean final and diagonal Macro-F1",
+  "capacity": 256,
+  "batch": 64,
+  "old": 64,
+  "epochs": 1,
+  "torch": "2.5.1",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "sha256": "8475e3a10f292168d6552c8b0f0afeddd51e5965ebd5f6c67731e69c232a8337",
+  "parent": "742cd4dd2fc3fa6a0d1c157611a503d178754a573c7ab7d6a7d83af2b343776b"
+}

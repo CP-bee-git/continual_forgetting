@@ -1,0 +1,3 @@
+*.csv -filter !diff !merge -text whitespace=cr-at-eol
+train.py -text whitespace=cr-at-eol
+extra.py -text whitespace=cr-at-eol

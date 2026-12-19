@@ -1,0 +1,5 @@
+{
+  "posthoc": true,
+  "rule": "greedy mean nearest spectral L2, up to 256 candidates per group, alpha=0.50",
+  "code": "08081bf498a82e311b44fea2d1c2590ea580b2786b7dea5284c3fa9e8442cd8e"
+}
