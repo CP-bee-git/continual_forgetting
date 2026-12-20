@@ -1,0 +1,32 @@
+{
+  "order": "ABCDF",
+  "methods": [
+    "fixed",
+    "coin",
+    "feedback",
+    "features",
+    "distill"
+  ],
+  "protocols": [
+    "condition_holdout",
+    "shared_topic"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "capacity": 256,
+  "old": 16,
+  "new": 64,
+  "epoch": 1,
+  "lr": 0.001,
+  "temp": 2,
+  "threshold": 0.1,
+  "block": 8,
+  "torch": "2.5.1",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "sha": "1c89a0a758f6d9bbfab1a655241dbe94a8466b8defdf3f906fe41dcebf3301af",
+  "parent": "742cd4dd2fc3fa6a0d1c157611a503d178754a573c7ab7d6a7d83af2b343776b",
+  "criterion": "ABCDF validation score = (final + learned)/2"
+}

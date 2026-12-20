@@ -1,0 +1,11 @@
+{
+  "posthoc": true,
+  "sha": "844c6ca231951b795672640b4a381332b0ae532b1caf617debba116e177bce77",
+  "train": "1c89a0a758f6d9bbfab1a655241dbe94a8466b8defdf3f906fe41dcebf3301af",
+  "fresh": [
+    2029,
+    2030,
+    2031
+  ],
+  "ablate": "delete KL only"
+}
